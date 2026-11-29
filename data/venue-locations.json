@@ -23,7 +23,7 @@
     "lon": -105.2782692,
     "address": "298 Morning Glory Rd., Boulder, CO 80302",
     "from": "zip",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "agricultural-heritage-center": {
     "lat": 40.20296469,
@@ -62,7 +62,7 @@
   },
   "boulder-bookaholics": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-country-club": {
     "lat": 40.065384808949,
@@ -73,7 +73,7 @@
   },
   "boulder-county": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-county-courthouse": {
     "lat": 40.01813179574,
@@ -84,11 +84,11 @@
   },
   "boulder-location-to-be-determined": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-photo-center-darkroom": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-public-library": {
     "lat": 40.013715379739,
@@ -106,21 +106,21 @@
   },
   "boulder-startups": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-theater": {
     "lat": 40.0191944,
     "lon": -105.2772358,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-university-womens-club": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "boulder-wilderness-hiking": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "cafe-luna": {
     "lat": 40.172380305404,
@@ -133,7 +133,7 @@
     "lat": 39.9601158,
     "lon": -105.5100033,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "carsen-theater": {
     "lat": 40.0193115,
@@ -167,7 +167,7 @@
     "lat": 40.1644594,
     "lon": -105.1005744,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "commissioners-hearing-room": {
     "lat": 40.018877,
@@ -192,7 +192,7 @@
   },
   "davidson-mesa-trailhead": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "dog-house-music-studios": {
     "lat": 39.98413027446,
@@ -207,7 +207,7 @@
   },
   "downtown-superior-on-main-street-and-superior-drive": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "eagle-trailhead": {
     "lat": 40.2106967,
@@ -241,7 +241,7 @@
     "lat": 40.0375995,
     "lon": -105.052333,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "exhibit-building": {
     "lat": 40.155579,
@@ -268,7 +268,7 @@
     "lat": 40.0080338,
     "lon": -105.2765914,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "gordon-gamm-theater": {
     "lat": 40.0193115,
@@ -293,7 +293,7 @@
   },
   "hall-ranch": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "imig-music": {
     "lat": 40.0061261,
@@ -327,7 +327,7 @@
     "lat": 40.0009041,
     "lon": -105.099486,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "leela-inspired": {
     "lat": 40.023567621124,
@@ -359,7 +359,7 @@
   },
   "longmont-public-media": {
     "from": "none",
-    "checked": "2026-11-24"
+    "checked": "2026-11-29"
   },
   "longmont-youth-center": {
     "lat": 40.177108440617,
@@ -372,7 +372,7 @@
     "lat": 39.9911945,
     "lon": -105.1565218,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "macky-auditorium": {
     "lat": 40.0099895,
@@ -383,7 +383,7 @@
   },
   "marshall-mesa-trailhead": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "mary-rippon-theatre": {
     "lat": 40.0073338,
@@ -409,7 +409,7 @@
     "lat": 39.963114,
     "lon": -105.512298,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "neptune-cafe-and-bar": {
     "lat": 39.978011860049,
@@ -422,11 +422,11 @@
     "lat": 40.007666,
     "lon": -105.247925,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "nuvania": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "odd13-brewing": {
     "lat": 39.99827741988,
@@ -486,7 +486,7 @@
   },
   "register-for-location": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "ron-stewart-preserve-at-rabbit-mountain": {
     "lat": 40.24638048,
@@ -539,7 +539,7 @@
   },
   "superior-chamber": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "superior-community-center": {
     "lat": 39.928882302624,
@@ -566,7 +566,7 @@
     "lat": 39.9978333,
     "lon": -105.2798263,
     "from": "lookup",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "the-district": {
     "lat": 39.986838921052,
@@ -584,7 +584,7 @@
   },
   "the-event-is-at-west-main-homes": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "the-louisville-underground": {
     "lat": 39.97629744432,
@@ -606,7 +606,7 @@
   },
   "umc-glenn-miller-ballroom": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "university-theatre": {
     "lat": 40.0080797,
@@ -617,11 +617,11 @@
   },
   "virtual-meeting": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "virtual-via-zoom": {
     "from": "none",
-    "checked": "2026-11-27"
+    "checked": "2026-11-29"
   },
   "walden-ponds-wildlife-habitat": {
     "lat": 40.044004,
