@@ -4839,6 +4839,30 @@
     ]
   },
   {
+    "id": "c52934002911",
+    "title": "Tales 2 Tails",
+    "start": "2026-11-17T16:00:00-07:00",
+    "end": "2026-11-17T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/erietales2tales1",
+    "description": "Independent readers can come practice reading aloud with a furry pal. A friendly, well-trained therapy dog from Caring Canines will give elementary aged readers an opportunity to improve their literacy skills by sharing stories aloud. The dog's non-judgmental presence and silent appreciation for...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/erietales2tales1",
+        "fetchedAt": "2026-11-29T07:12:32Z"
+      }
+    ]
+  },
+  {
     "id": "4f0046b26fe5",
     "title": "Small Business AI Academy",
     "start": "2026-11-17T17:00:00-07:00",
@@ -5116,6 +5140,30 @@
     ]
   },
   {
+    "id": "fe4bf7269194",
+    "title": "Friends And Family Art Club",
+    "start": "2026-11-17T18:00:00-07:00",
+    "end": "2026-11-17T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/16672965",
+    "description": "Friends and families can drop-in for an evening of creative fun every 3rd Tuesday! Come and make a different art project every month. Elementary children or younger are encouraged to attend with an adult. Please be aware space and supplies may be limited.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/16672965",
+        "fetchedAt": "2026-11-29T07:12:32Z"
+      }
+    ]
+  },
+  {
     "id": "2687a2d82dce",
     "title": "Ekstrand Memorial Graduate Student Competition: Fall 2026 Finals",
     "start": "2026-11-17T19:30:00-07:00",
@@ -5184,6 +5232,28 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-11-18/",
         "fetchedAt": "2026-11-15T03:54:54Z"
+      }
+    ]
+  },
+  {
+    "id": "da1e78124f9a",
+    "title": "Erie Twinkle Babies",
+    "start": "2026-11-18T09:30:00-07:00",
+    "end": "2026-11-18T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605931",
+    "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605931",
+        "fetchedAt": "2026-11-29T07:12:32Z"
       }
     ]
   },
@@ -5323,6 +5393,53 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-11-18/",
         "fetchedAt": "2026-11-15T03:54:54Z"
+      }
+    ]
+  },
+  {
+    "id": "89b13ec4c117",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-11-18T10:30:00-07:00",
+    "end": "2026-11-18T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605966",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills allowing them to participate with the storytellers and the othe...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605966",
+        "fetchedAt": "2026-11-29T07:12:32Z"
+      }
+    ]
+  },
+  {
+    "id": "152d5cd5c4a6",
+    "title": "Luggage Tag 3D Design",
+    "start": "2026-11-18T12:00:00-07:00",
+    "end": "2026-11-18T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17698158",
+    "description": "Create a 3D model of a personalized luggage tag and learn 3D design skills. Participants will design their own 3D model, learn how to create and modify shapes, add text, and prepare a design for 3D printing. This is a design based program, models will not be printed during the program, but can be...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17698158",
+        "fetchedAt": "2026-11-29T07:12:32Z"
       }
     ]
   },
@@ -9279,6 +9396,28 @@
     ]
   },
   {
+    "id": "919bd7ed76f4",
+    "title": "Black Friday & Designer Showcase",
+    "start": "2026-11-27T10:00:00-07:00",
+    "end": "2026-11-28T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Trael Fine Jewelry",
+    "venueKey": "trael-fine-jewelry",
+    "city": "Superior",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://member.superiorchamber.com/events/details/black-friday-designer-showcase-16852",
+    "description": "Visit Trael Fine Jewelry for our Black Friday and Small Business Saturday event!! Amazing colored gemstone pieces to choose from and our curated holiday inventory for wonderful gift ideas. Shop 10am-5pm both days with light snacks and drinks to get in the holiday spirit.",
+    "sources": [
+      {
+        "name": "superior-chamber",
+        "url": "https://member.superiorchamber.com/events/details/black-friday-designer-showcase-16852",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
     "id": "f0447b414040",
     "title": "Pella Crossing Noon Hour Nature Walk",
     "start": "2026-11-27T12:00:00-07:00",
@@ -9466,6 +9605,245 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/friday-night-weird-ghost-in-the-cell/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "1a356a5861e9",
+    "title": "Genealogy Help",
+    "start": "2026-11-28T10:00:00-07:00",
+    "end": "2026-11-28T12:00:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/genealogy-help-6/2026-11-28/",
+    "description": "Drop in anytime between 10 am-noon Last Saturday of every month Unquiet Study Area, upstairs Volunteers from the Longmont Genealogical Society offer their time, knowledge, and assistance to the public on the last Saturday each month. Participants are guided on how to search for their ancestors an...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/genealogy-help-6/2026-11-28/",
+        "fetchedAt": "2026-11-22T07:12:14Z"
+      }
+    ]
+  },
+  {
+    "id": "8734c79eaef8",
+    "title": "Sensory Storytime",
+    "start": "2026-11-28T10:30:00-07:00",
+    "end": "2026-11-28T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
+    "description": "Kids and caregivers: join us for Storytime designed for kids ages 2-8 who are neurodiverse and/or have sensory needs. This structured Storytime, with softer lighting, singing, books, and sensory toys, is led by a Board-Certified Behavior Analyst. Location: Meeting Room (lower level)",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "75946044af0d",
+    "title": "All Ages Storytime: Saturday",
+    "start": "2026-11-28T11:00:00-07:00",
+    "end": "2026-11-28T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-11-28/",
+    "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Saturday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adu...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-11-28/",
+        "fetchedAt": "2026-11-22T07:12:14Z"
+      }
+    ]
+  },
+  {
+    "id": "87be14d7c623",
+    "title": "Small Business Saturday: Visits with Santa & Reindeer",
+    "start": "2026-11-28T11:00:00-07:00",
+    "end": "2026-11-28T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Roosevelt Park",
+    "venueKey": "roosevelt-park",
+    "city": "Longmont",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://longmontcolorado.gov/event/north-pole-small-business-saturday/",
+    "description": "Celebrate the season all holiday long! Longmont Lights is expanding into a series of special Saturday events. Find all things warm and cozy to do in Longmont. Choose Local and Shop Small on Small Business Saturday! Visit Downtown Longmont and enjoy roaming holiday characters, surprise giveaways,...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/north-pole-small-business-saturday/",
+        "fetchedAt": "2026-11-22T07:12:14Z"
+      }
+    ]
+  },
+  {
+    "id": "fea12ae38b87",
+    "title": "Shop Small Saturday",
+    "start": "2026-11-28T11:00:00-07:00",
+    "end": "2026-11-28T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Downtown Erie",
+    "venueKey": "downtown-erie",
+    "city": "Erie",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.erieco.gov/Calendar.aspx?EID=5551",
+    "description": "Join We Love Erie for an incredible day of local shopping! Enjoy exclusive discounts at participating shops and discover unique treasures in the community.",
+    "sources": [
+      {
+        "name": "town-of-erie",
+        "url": "https://www.erieco.gov/Calendar.aspx?EID=5551",
+        "fetchedAt": "2026-11-27T07:14:11Z"
+      }
+    ]
+  },
+  {
+    "id": "0edab7116a1d",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Sound Inside | NOV. 19-29",
+    "start": "2026-11-28T14:00:00-07:00",
+    "end": "2026-11-28T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-28/1/",
+    "description": "TICKETS A brilliant Ivy League writing professor. A talented yet mysterious student. An unthinkable favor. Everyone has a story – the question is how it ends.",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-28/1/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "587cf84d41b1",
+    "title": "Friendsgiving",
+    "start": "2026-11-28T16:00:00-07:00",
+    "end": "2026-11-28T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Sky Lounge",
+    "venueKey": "sky-lounge",
+    "city": "Broomfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/northern-burbs-active-adults/events/317168685/",
+    "description": "Per person for the cost of the room rental and Turkey & ham. Please Venmo Loretta with your RSVP @ Loretta-Clemens. You must pay upfront. Please bring your favorite side dish or dessert to share plus your beverage of choice.",
+    "sources": [
+      {
+        "name": "meetup-northern-burbs-active-adults",
+        "url": "https://www.meetup.com/northern-burbs-active-adults/events/317168685/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "94129c79e61f",
+    "title": "Hazel Miller and the Collective Holiday Spectacular",
+    "start": "2026-11-28T16:00:00-07:00",
+    "end": "2026-11-28T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/hazel-miller-and-the-collective-holiday-spectacular/2026-11-28/3/",
+    "description": "TICKETS Nov 28, 4:00 & 7:00 This show has become more than a tradition; it is our annual invocation of the spirit of Joy, Gratitude, and Giving. Join Hazel and the band as they breathe soul into holiday classics as only they can, with a surprise or two along the way. One of the tightest and most...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/hazel-miller-and-the-collective-holiday-spectacular/2026-11-28/3/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "1811f40278ad",
+    "title": "Once Upon a Time in Harlem | Nov. 25-29",
+    "start": "2026-11-28T17:00:00-07:00",
+    "end": "2026-11-28T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-28/",
+    "description": "TICKETS Nov 25-29 A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance. For four hours, this extraord...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-28/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "6567e70fd633",
+    "title": "The Only Living Pickpocket in New York | Nov. 25-29",
+    "start": "2026-11-28T19:30:00-07:00",
+    "end": "2026-11-28T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-28/",
+    "description": "TICKETS Nov 25-29 Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabl...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-28/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]

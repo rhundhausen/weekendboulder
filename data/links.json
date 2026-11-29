@@ -1518,6 +1518,12 @@
       "checkedAt": "2026-11-28T07:16:40Z",
       "failures": 0
     },
+    "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
+      "failures": 0
+    },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJan-May2027": {
       "verdict": "ok",
       "status": 200,
@@ -2184,6 +2190,12 @@
       "checkedAt": "2026-11-13T18:09:26Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/first-thursdays-book-group-9/2026-12-03/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/free-saturday-fitness-at-lanyon-park/2026-11-21/": {
       "verdict": "ok",
       "status": 200,
@@ -2454,6 +2466,12 @@
       "checkedAt": "2026-11-17T07:18:18Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/spanish-english-conversation-group-2/2026-12-03/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/star-party-with-the-longmont-astronomical-society/": {
       "verdict": "ok",
       "status": 200,
@@ -2590,6 +2608,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-17T07:18:18Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/yoga-storytime/2026-12-03/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
       "failures": 0
     },
     "https://longmontpublicmedia.org/events/audio-studio-orientation/": {
@@ -4398,6 +4422,12 @@
       "checkedAt": "2026-11-28T07:16:40Z",
       "failures": 0
     },
+    "https://thedairy.org/event/cu-boulder-2nd-year-creative-writing-mfa-reading/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
+      "failures": 0
+    },
     "https://thedairy.org/event/dairy-comedy-in-the-boe-2/": {
       "verdict": "ok",
       "status": 200,
@@ -4950,6 +4980,12 @@
       "checkedAt": "2026-11-28T07:16:40Z",
       "failures": 0
     },
+    "https://thedairy.org/event/rewriting-the-wolf-canis-lupus-in-literature-and-film/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
+      "failures": 0
+    },
     "https://thedairy.org/event/riot-a-subversive-rock-cabaret/2026-11-13/": {
       "verdict": "ok",
       "status": 200,
@@ -5020,6 +5056,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-22T07:16:28Z",
+      "failures": 0
+    },
+    "https://thedairy.org/event/t2-dance-company-versatility-dance-festival/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
       "failures": 0
     },
     "https://thedairy.org/event/the-history-of-concrete-november-19-23/2026-11-19/": {
@@ -5104,6 +5146,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-28T07:16:40Z",
+      "failures": 0
+    },
+    "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29-2/2026-11-30/1/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
       "failures": 0
     },
     "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-25/": {
@@ -5596,6 +5644,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-28T07:16:40Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-dance/events/317624171/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-11-29T07:16:05Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-mountain-bikers/events/314319093/": {
