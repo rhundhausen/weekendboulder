@@ -23,79 +23,6 @@
     ]
   },
   {
-    "id": "9dda35891363",
-    "title": "Boulder Ensemble Theatre Company (BETC): The Sound Inside | NOV. 19-29",
-    "start": "2026-11-29T14:00:00-07:00",
-    "end": "2026-11-29T15:30:00-07:00",
-    "allDay": false,
-    "venue": "Carsen Theater",
-    "venueKey": "carsen-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "costTier": "free",
-    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-29/",
-    "description": "TICKETS A brilliant Ivy League writing professor. A talented yet mysterious student. An unthinkable favor. Everyone has a story – the question is how it ends.",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-29/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "a8559419fe16",
-    "title": "The Only Living Pickpocket in New York | Nov. 25-29",
-    "start": "2026-11-29T14:00:00-07:00",
-    "end": "2026-11-29T15:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-29/",
-    "description": "TICKETS Nov 25-29 Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabl...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-29/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "9df66cfb289f",
-    "title": "Once Upon a Time in Harlem | Nov. 25-29",
-    "start": "2026-11-29T16:00:00-07:00",
-    "end": "2026-11-29T17:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-29/",
-    "description": "TICKETS Nov 25-29 A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance. For four hours, this extraord...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-29/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
     "id": "f675d034b159",
     "title": "Write Together - BWA @ Broomfield",
     "start": "2026-11-30T08:00:00-07:00",
@@ -598,6 +525,28 @@
         "name": "meetup-boulder-wilderness-hiking",
         "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317358099/",
         "fetchedAt": "2026-11-14T07:11:53Z"
+      }
+    ]
+  },
+  {
+    "id": "644f84acd926",
+    "title": "Post season ride, 18 mi, 3:00 pm start",
+    "start": "2026-12-01T15:00:00-07:00",
+    "end": "2026-12-01T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Bearded Brewer Artisan Ales",
+    "venueKey": "bearded-brewer-artisan-ales",
+    "city": "Longmont",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/st-vrain-chain-gang/events/317637195/",
+    "description": "We will repeat the ride we did two weeks ago: [Ride with GPS 18.4 mi loop from Bearded Brewer](https://ridewithgps.com/routes/49128558) Even though we are entering December, the temps and winds for Tuesday night look pretty good (54 degrees w/light winds) -- so let's ride! The sun sets early, and...",
+    "sources": [
+      {
+        "name": "meetup-st-vrain-chain-gang",
+        "url": "https://www.meetup.com/st-vrain-chain-gang/events/317637195/",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -1870,8 +1819,8 @@
     ]
   },
   {
-    "id": "568c26793787",
-    "title": "Boulder New Tech - Techstars Edition",
+    "id": "06af45e738e1",
+    "title": "Boulder New Tech - Special Guest Edition",
     "start": "2026-12-03T18:00:00-07:00",
     "end": "2026-12-03T20:00:00-07:00",
     "allDay": false,
@@ -1887,7 +1836,7 @@
       {
         "name": "meetup-bdnewtech",
         "url": "https://www.meetup.com/bdnewtech/events/315397627/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -3313,6 +3262,29 @@
         "name": "colorado-chautauqua",
         "url": "https://www.chautauqua.com/event/talking-to-the-sun-fundraiser/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3a0061b8431d",
+    "title": "Int/Adv Swing Dance lessons in time for the Holiday Balls!",
+    "start": "2026-12-06T17:30:00-07:00",
+    "end": "2026-12-06T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Avalon Ballroom",
+    "venueKey": "the-avalon-ballroom",
+    "city": "Boulder",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.meetup.com/boulder-dance/events/317638893/",
+    "description": "Come take these Int/Adv, 6-count, East Coast Swing Dance classes at the Avalon Ballroom in time for the Holiday Balls! Learn new moves, practice what you know, or polish your style, with this progressive, 3-week, Int/Adv 6-count East Coast Swing class that starts on Sun Dec 6th at 5:30 pm in the...",
+    "sources": [
+      {
+        "name": "meetup-boulder-dance",
+        "url": "https://www.meetup.com/boulder-dance/events/317638893/",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -15207,29 +15179,6 @@
     ]
   },
   {
-    "id": "db3b42fb19a1",
-    "title": "Scottish Ceilidh",
-    "start": "2027-02-27T16:00:00-07:00",
-    "end": "2027-02-27T18:15:00-07:00",
-    "allDay": false,
-    "venue": "The Avalon",
-    "venueKey": "the-avalon",
-    "city": "Boulder",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://www.meetup.com/boulder-dance/events/317316691/",
-    "description": "Live music and all dances will be called. Tango Studio at the Avalon. (Pay in [advance](https://www.zeffy.com/en-US/ticketing/ceilidh-february-co-hosted-by-scdc) or at the door) No partner or experience needed. Wear comfy scuff free shoes and bring a water bottle. [St Andrew Society Colorado ceil...",
-    "sources": [
-      {
-        "name": "meetup-boulder-dance",
-        "url": "https://www.meetup.com/boulder-dance/events/317316691/",
-        "fetchedAt": "2026-11-22T07:12:14Z"
-      }
-    ]
-  },
-  {
     "id": "8699e7e7146a",
     "title": "Local Theater Company: Faster Horses | Feb 18 – Mar 13",
     "start": "2027-02-27T19:00:00-07:00",
@@ -23647,6 +23596,50 @@
     ]
   },
   {
+    "id": "8e2f13ff3743",
+    "title": "Around the Town Book Group",
+    "start": "2027-06-02T10:00:00-06:00",
+    "end": "2027-06-02T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/AroundtheTown2027",
+    "description": "This independent book club meets on the first Wednesday of each month. For any questions on book selections or the club, contact Judith by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/AroundtheTown2027",
+        "fetchedAt": "2026-11-30T07:17:42Z"
+      }
+    ]
+  },
+  {
+    "id": "598a7b0fcf6f",
+    "title": "Last Word Book Club",
+    "start": "2027-06-02T11:30:00-06:00",
+    "end": "2027-06-02T12:30:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/lastwordbookgroup2027",
+    "description": "This independent book club meets on the first Wednesday of each month. For any questions on book selections or the club, contact Ruth Gerrity at 913-269-5804 or by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/lastwordbookgroup2027",
+        "fetchedAt": "2026-11-30T07:17:42Z"
+      }
+    ]
+  },
+  {
     "id": "b04129313a35",
     "title": "Zero Waste Subcommittee Meeting",
     "start": "2027-06-02T13:00:00-06:00",
@@ -23664,6 +23657,30 @@
         "name": "nederland-community-library",
         "url": "https://nederland.libcal.com/event/18000972",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "bd7744f9d619",
+    "title": "Makerspace - Drop In",
+    "start": "2027-06-02T14:30:00-06:00",
+    "end": "2027-06-02T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -27365,6 +27382,27 @@
         "name": "nederland-community-library",
         "url": "https://nederland.libcal.com/event/17983288",
         "fetchedAt": "2026-11-23T07:15:21Z"
+      }
+    ]
+  },
+  {
+    "id": "4b7bc892caaf",
+    "title": "Monday Nederland Writers",
+    "start": "2027-11-29T13:00:00-07:00",
+    "end": "2027-11-29T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/17983364",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/17983364",
+        "fetchedAt": "2026-11-29T07:12:32Z"
       }
     ]
   }

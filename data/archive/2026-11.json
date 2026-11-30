@@ -5492,6 +5492,30 @@
     ]
   },
   {
+    "id": "4e5bc1aec7db",
+    "title": "Mahjong Meetup",
+    "start": "2026-11-18T13:00:00-07:00",
+    "end": "2026-11-18T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "nightlife-social",
+    "tags": [
+      "meetup"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/mmu",
+    "description": "Love to play Mahjong? Come play at the library! Bring a friend or come meet new people. This self-guided open play event is not lead by an instructor. If you have a Mahjong set and/or National Mahjong card, please bring it along. This event will take place on the third Wednesday of each month. Re...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/mmu",
+        "fetchedAt": "2026-11-30T07:17:42Z"
+      }
+    ]
+  },
+  {
     "id": "264e5f3f8110",
     "title": "Start-Up Essentials",
     "start": "2026-11-18T14:00:00-07:00",
@@ -5534,6 +5558,52 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/kids-club-9/2026-11-18/",
         "fetchedAt": "2026-11-16T07:20:28Z"
+      }
+    ]
+  },
+  {
+    "id": "8a97acb2b06b",
+    "title": "Threads",
+    "start": "2026-11-18T16:00:00-07:00",
+    "end": "2026-11-18T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/erie_threads",
+    "description": "Gather to knit, crochet, cross-stitch embroider, latch hook, and hand sew in our cozy living room. Work on existing projects or learn something new. Share patterns, tips, and ideas with like-minded needle crafters. Please bring your own supplies. All experience levels and ages are welcome. No reg...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/erie_threads",
+        "fetchedAt": "2026-11-30T07:17:42Z"
+      }
+    ]
+  },
+  {
+    "id": "3907899734f1",
+    "title": "Book Dragons - 3rd-5th Book Club",
+    "start": "2026-11-18T16:15:00-07:00",
+    "end": "2026-11-18T17:15:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/BookDragons",
+    "description": "If you treasure books like gold and love to get lost in a good story, you might be a book dragon! This is a book club geared toward school age children, grades 3-5. Come join us for lively discussion and fun activities every 2nd Wednesday of the month* and together we'll choose the books for futu...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/BookDragons",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -5742,6 +5812,28 @@
     ]
   },
   {
+    "id": "87405374b838",
+    "title": "Eerie Reads Horror Book Club",
+    "start": "2026-11-18T18:00:00-07:00",
+    "end": "2026-11-18T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17077351",
+    "description": "Calling all horror enthusiasts! Want to discover your next favorite read, meet fellow horror fans, and share your opinions about what you’ve read? Join the Eerie Reads book club to discuss horror fiction books. This book club is for adults and meets in-person. Registration required. Pick up your...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17077351",
+        "fetchedAt": "2026-11-30T07:17:42Z"
+      }
+    ]
+  },
+  {
     "id": "ab02e07a0478",
     "title": "Conversations in Spanish - Drop In",
     "start": "2026-11-18T18:00:00-07:00",
@@ -5854,6 +5946,31 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-11-19/",
         "fetchedAt": "2026-11-17T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "f22d08ae8710",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-11-19T09:30:00-07:00",
+    "end": "2026-11-19T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17606028",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills to them to participate with the storytellers and the other chil...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17606028",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   },
@@ -9844,6 +9961,79 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-28/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9dda35891363",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Sound Inside | NOV. 19-29",
+    "start": "2026-11-29T14:00:00-07:00",
+    "end": "2026-11-29T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-29/",
+    "description": "TICKETS A brilliant Ivy League writing professor. A talented yet mysterious student. An unthinkable favor. Everyone has a story – the question is how it ends.",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-sound-inside/2026-11-29/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "a8559419fe16",
+    "title": "The Only Living Pickpocket in New York | Nov. 25-29",
+    "start": "2026-11-29T14:00:00-07:00",
+    "end": "2026-11-29T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-29/",
+    "description": "TICKETS Nov 25-29 Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabl...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29/2026-11-29/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9df66cfb289f",
+    "title": "Once Upon a Time in Harlem | Nov. 25-29",
+    "start": "2026-11-29T16:00:00-07:00",
+    "end": "2026-11-29T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-29/",
+    "description": "TICKETS Nov 25-29 A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance. For four hours, this extraord...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/once-upon-a-time-in-harlem-nov-25-29/2026-11-29/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
