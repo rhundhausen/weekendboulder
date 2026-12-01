@@ -1,33 +1,9 @@
 {
-  "asOf": "2026-11-30T07:00:00Z",
+  "asOf": "2026-12-01T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "459bb1dd3027",
-          "title": "Interview Preparation",
-          "start": "2026-11-30T13:00:00-07:00",
-          "end": "2026-11-30T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Virtual via Zoom",
-          "venueKey": "virtual-via-zoom",
-          "city": "Other",
-          "category": "learning-business",
-          "tags": [
-            "workshop"
-          ],
-          "size": "S",
-          "url": "https://bouldercounty.gov/event/interview-preparation-34/",
-          "description": "Interview Preparation – Virtual, 2 hours Learn how to interview successfully using a simple formula to showcase your skills and how to prepare good answers to the tough interview questions. To sign up for a workshop go to Connecting Colorado and create an account and look under Events. A link to...",
-          "sources": [
-            {
-              "name": "boulder-county",
-              "url": "https://bouldercounty.gov/event/interview-preparation-34/",
-              "fetchedAt": "2026-11-17T07:13:48Z"
-            }
-          ]
-        },
         {
           "id": "7473de33412a",
           "title": "Essential Skills",
@@ -1143,6 +1119,32 @@
           ]
         },
         {
+          "id": "248149daf62c",
+          "title": "Retromania",
+          "start": "2027-01-23T09:00:00-07:00",
+          "end": "2027-01-23T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Exhibit Building",
+          "venueKey": "exhibit-building",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/retromania/",
+          "location": {
+            "lat": 40.155579,
+            "lon": -105.129117,
+            "address": "9595 Nelson Road, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/retromania/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
           "id": "8485f04c7f7d",
           "title": "Agricultural Heritage Center Open",
           "start": "2027-02-06T10:00:00-07:00",
@@ -2184,7 +2186,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2340,7 +2342,7 @@
       ]
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2362,145 +2364,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
               "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
-        {
-          "id": "9b98189bdf7e",
-          "title": "Bilingual Storytime",
-          "start": "2026-11-30T10:00:00-07:00",
-          "end": "2026-11-30T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-11-30/",
-          "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-11-30/",
-              "fetchedAt": "2026-11-22T07:12:14Z"
-            }
-          ]
-        },
-        {
-          "id": "6949dc6c730e",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-11-30T10:30:00-07:00",
-          "end": "2026-11-30T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-30/2026-11-30/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-30/2026-11-30/",
-              "fetchedAt": "2026-11-22T07:12:14Z"
-            }
-          ]
-        },
-        {
-          "id": "6949dc6c730e",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-11-30T10:30:00-07:00",
-          "end": "2026-11-30T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-11-30/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-11-30/",
-              "fetchedAt": "2026-11-22T07:12:14Z"
-            }
-          ]
-        },
-        {
-          "id": "2bcfcc8aade2",
-          "title": "Navigators",
-          "start": "2026-11-30T16:00:00-07:00",
-          "end": "2026-11-30T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/navigators-4/2026-11-30/",
-          "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/navigators-4/2026-11-30/",
-              "fetchedAt": "2026-11-24T07:14:12Z"
-            }
-          ]
-        },
-        {
-          "id": "8f9888a03c9c",
-          "title": "High School Group",
-          "start": "2026-11-30T16:00:00-07:00",
-          "end": "2026-11-30T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-11-30/",
-          "description": "In High School Group, you will build community by getting to know yourself and others. Whether you’re into creating, discovering new places, or just looking to try something different, this group is all about making meaningful connections and experiences and connections. The Zone opens: 3 pm Snac...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-11-30/",
-              "fetchedAt": "2026-11-24T07:14:12Z"
-            }
-          ]
-        },
-        {
-          "id": "ee797be9a2f4",
-          "title": "Drop-in Writers Group (for Adults)",
-          "start": "2026-11-30T18:00:00-07:00",
-          "end": "2026-11-30T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-11-30/",
-          "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-11-30/",
-              "fetchedAt": "2026-11-24T07:14:12Z"
             }
           ]
         },
@@ -3000,11 +2863,148 @@
               "fetchedAt": "2026-11-29T07:12:32Z"
             }
           ]
+        },
+        {
+          "id": "5055b49a005a",
+          "title": "The Great Ideas Reading and Discussion Group",
+          "start": "2026-12-03T15:00:00-07:00",
+          "end": "2026-12-03T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2026-12-03/",
+          "description": "Unquiet Study Room upstairs No registration required This program is in English Participants will be asked to complete a brief reading and then join us to discuss readings from “Great Books of the Western World,” compiled by Mortimer J. Adler, an American philosopher. Some of the topics will incl...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2026-12-03/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "f099e28977b5",
+          "title": "Make it Better",
+          "start": "2026-12-03T15:00:00-07:00",
+          "end": "2026-12-03T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Youth Center",
+          "venueKey": "longmont-youth-center",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-03/",
+          "description": "The world can be a cruel place, right? So what are you willing to do to Make It Better? In this weekly club, we cheer up the depressed and lonely, improve our natural environment, run kindness campaigns, and spread happiness to those around us! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-03/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "1cbe1cb38de1",
+          "title": "Navigators",
+          "start": "2026-12-03T16:00:00-07:00",
+          "end": "2026-12-03T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Youth Center",
+          "venueKey": "longmont-youth-center",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-03/",
+          "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-03/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "5fcb3819e299",
+          "title": "Tween Club",
+          "start": "2026-12-03T16:00:00-07:00",
+          "end": "2026-12-03T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/tween-club-12/2026-12-03/",
+          "description": "For 3rd-5th graders Library Meeting Rooms No registration necessary This program is in English Join us for Tween club, where we’ll play games, make crafts and do fun challenges and activities. Tween club is a great place to make friends, celebrate reading, and learn new skills.",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/tween-club-12/2026-12-03/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "6a64ecbd019a",
+          "title": "Art & Sip: Watercolor Citrus Still Life",
+          "start": "2026-12-03T16:00:00-07:00",
+          "end": "2026-12-03T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Museum",
+          "venueKey": "longmont-museum",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$$",
+          "url": "https://longmontcolorado.gov/event/art-sip-watercolor-citrus-still-life/",
+          "description": "Two sessions: 4 – 6 pm AND 6:30 – 8:30 pm Instructor: Leigh Putman Grab a drink and get creative with these classes designed to guide beginners as well as bring new skills to experienced artists and crafters. Wine, beer, fizzy water and snacks are available to purchase. Bring the freshness of win...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/art-sip-watercolor-citrus-still-life/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "1a07bbe54d2b",
+          "title": "Holiday Open House at Callahan House",
+          "start": "2026-12-03T16:30:00-07:00",
+          "end": "2026-12-03T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Callahan House",
+          "venueKey": "callahan-house",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "free-admission",
+            "public-meeting"
+          ],
+          "size": "S",
+          "costTier": "free",
+          "url": "https://longmontcolorado.gov/event/holiday-open-house-at-callahan-house/",
+          "description": "Free and open to the public. No registration required. Join us for our annual Holiday Open House and enjoy seeing Callahan House dressed in the splendor of the season. The house will be open for self-touring with historical handouts provided. Visit the Callahan House special events page for details.",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/holiday-open-house-at-callahan-house/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "5c9d18715fa0",
@@ -3467,36 +3467,12 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "cu-presents": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "dc5d12133acf",
-          "title": "Thompson Jazz Studies Combos: Fall 2026 Concert in Grusin and Ensemble Hall",
-          "start": "2026-10-30T19:30:00-06:00",
-          "end": "2026-10-30T20:30:00-06:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/thompson-jazz-studies-combos-fall-2026-concert-in-grusin-and-ensemble-hall",
-          "description": "CU Boulder Thompson Jazz Studies Combos present their fall 2026 concert paying homage to Freddie Hubbard, Lee Morgan, Kenny Dorham and Booker Little; these four jazz trumpet players helped shape the jazz canon through both their improvisations and compositions. Additionally, you'll experience sev...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/thompson-jazz-studies-combos-fall-2026-concert-in-grusin-and-ensemble-hall",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "f90d66762d18",
           "title": "Takács Quartet: Nov. 2026",
@@ -8458,68 +8434,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "4f446e099064",
-          "title": "The Only Living Pickpocket in New York | Nov. 25-29",
-          "start": "2026-11-30T16:30:00-07:00",
-          "end": "2026-11-30T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29-2/2026-11-30/1/",
-          "description": "TICKETS Nov 25-29 Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabl...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29-2/2026-11-30/1/",
-              "fetchedAt": "2026-11-29T07:12:32Z"
-            }
-          ]
-        },
-        {
-          "id": "4f446e099064",
-          "title": "The Only Living Pickpocket in New York | Nov. 25-29",
-          "start": "2026-11-30T19:00:00-07:00",
-          "end": "2026-11-30T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29-2/2026-11-30/2/",
-          "description": "TICKETS Nov 25-29 Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabl...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-only-living-pickpocket-in-new-york-nov-25-29-2/2026-11-30/2/",
-              "fetchedAt": "2026-11-29T07:12:32Z"
-            }
-          ]
-        },
         {
           "id": "8421e66fc376",
           "title": "Red Horizon",
@@ -9456,6 +9372,34 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-09/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "fe56afe5563a",
+          "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+          "start": "2026-12-09T19:00:00-07:00",
+          "end": "2026-12-09T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Grace Gamm Theatre",
+          "venueKey": "grace-gamm-theatre",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-09/",
+          "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-09/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         },
@@ -12191,6 +12135,66 @@
           ]
         },
         {
+          "id": "6eef033db451",
+          "title": "Move By Morelli: The Club Showcase",
+          "start": "2027-01-10T11:00:00-07:00",
+          "end": "2027-01-10T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/1/",
+          "description": "TICKETS Move By Morelli’s The Club dancers perform their routines for the first time to kick off the 2027 competition season.",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/1/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "6eef033db451",
+          "title": "Move By Morelli: The Club Showcase",
+          "start": "2027-01-10T16:00:00-07:00",
+          "end": "2027-01-10T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/2/",
+          "description": "TICKETS Move By Morelli’s The Club dancers perform their routines for the first time to kick off the 2027 competition season.",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/2/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
           "id": "17d04f6b5aa1",
           "title": "Classics with Jeffrey Kash: An American in Paris",
           "start": "2027-01-11T19:00:00-07:00",
@@ -14423,32 +14427,8 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "cf50e2c5c244",
-          "title": "Pokeween Hang Out!",
-          "start": "2026-10-31T14:00:00-06:00",
-          "end": "2026-10-31T14:45:00-06:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://highplains.libcal.com/calendar/hpld/pokemonhang",
-          "description": "Kids in elementary school are invited to a Special Halloween themed Pokemon Hang Out. Talk about Pokemon! Trade Cards! Play the game! Dress up in a Pokemon themed costume! Meet kids who love Pokemon as much as you do! Note-this is an unstructured event. No guidance will be provided on playing the...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/calendar/hpld/pokemonhang",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "5d216ae37f46",
           "title": "Erie Twinkle Babies",
@@ -15664,11 +15644,101 @@
               "fetchedAt": "2026-11-30T07:17:42Z"
             }
           ]
+        },
+        {
+          "id": "58829b90bb4e",
+          "title": "Baby Open Play (BOP)",
+          "start": "2026-11-19T13:15:00-07:00",
+          "end": "2026-11-19T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/calendar/hpld/eclbabyplay",
+          "description": "Infants and babies, along with their caretakers, are welcome to drop in to play and explore with all their senses. Activities will stimulate their senses and allow babies to learn while they play. Babies will have the freedom to feel new textures, hear interesting sounds and see new sights. Careg...",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/calendar/hpld/eclbabyplay",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "82bf0e848ea5",
+          "title": "Star-Crossed Covers Erie Romance Book Club",
+          "start": "2026-11-19T16:00:00-07:00",
+          "end": "2026-11-19T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/15947127",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/15947127",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "6cbcf98bfc43",
+          "title": "Erie Family Storytime",
+          "start": "2026-11-19T16:15:00-07:00",
+          "end": "2026-11-19T16:45:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17606069",
+          "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17606069",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "e9bdc5cb7c16",
+          "title": "Amazing Architecture Around the World",
+          "start": "2026-11-19T16:15:00-07:00",
+          "end": "2026-11-19T17:15:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17625472",
+          "description": "Join Dandelion Arts Collective as we explore amazing global landmarks like the Great Pyramids, Eiffel Tower, and the Burj Khalifa. We'll use movement games to creatively explore these engineering marvels and get a chance to create original builds.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17625472",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "2b2bcaec3aa9",
@@ -15722,7 +15792,7 @@
       ]
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "087c65aabd72",
@@ -15864,122 +15934,8 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "c70e052958ff",
-          "title": "Vote Center - OPEN 8am-6pm",
-          "start": "2026-10-30",
-          "allDay": true,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/17220580",
-          "description": "In-person Vote Center: voting hours differ from Library open hours. To vote in person, please use the outside entrance to the lower-level Meeting Room (near the North end of the parking lot and ballot box). Friday, Oct. 30: 8am-6pm Saturday, Oct. 31: 8am-5pm Monday, Nov. 2: 8am-6pm Election Day (...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/17220580",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "0f7a0483c939",
-          "title": "Halloween Storytime with Mountain Buddies",
-          "start": "2026-10-30T10:30:00-06:00",
-          "end": "2026-10-30T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "holiday-seasonal",
-          "tags": [
-            "halloween",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/HalloweenStorytime2026",
-          "description": "Families - join us for a special Halloween Storytime, with musical guest, the Mountain Buddies. Little goblins, witches, and ghosts will have fun dancing to original silly Halloween tunes and enjoy some spooky stories. Costumes encouraged but not required!",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/HalloweenStorytime2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "cf836832ec52",
-          "title": "Vote Center - OPEN 8am-5pm",
-          "start": "2026-10-31",
-          "allDay": true,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/17220764",
-          "description": "In-person Vote Center: voting hours differ from Library open hours. To vote in person, please use the outside entrance to the lower-level Meeting Room (near the North end of the parking lot and ballot box). Saturday, Oct. 31: 8am-5pm Monday, Nov. 2: 8am-6pm Election Day (Tuesday, Nov. 3): 7am-7pm...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/17220764",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "5d6eeb79e8a5",
-          "title": "Sensory Storytime",
-          "start": "2026-10-31T10:30:00-06:00",
-          "end": "2026-10-31T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
-          "description": "Kids and caregivers: join us for Storytime designed for kids ages 2-8 who are neurodiverse and/or have sensory needs. This structured Storytime, with softer lighting, singing, books, and sensory toys, is led by a Board-Certified Behavior Analyst. Location: Conference Room (lower level) - note, th...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "cd26a0487209",
-          "title": "Conversations in English - Drop In",
-          "start": "2026-10-31T11:00:00-06:00",
-          "end": "2026-10-31T12:15:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "4d39cb5aa1ff",
           "title": "Denver Art Museum - Free Tickets to DIVA - Register",
@@ -19043,8 +18999,8 @@
           ]
         },
         {
-          "id": "a806e301aee9",
-          "title": "Conversations in English - Drop In",
+          "id": "6e65c86103ee",
+          "title": "CANCELED - Conversations in English - Drop In",
           "start": "2026-12-26T11:00:00-07:00",
           "end": "2026-12-26T12:15:00-07:00",
           "allDay": false,
@@ -19055,12 +19011,12 @@
           "tags": [],
           "size": "S",
           "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
+          "description": "Today's conversation group has been canceled. See you next time! Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitat...",
           "sources": [
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         },
@@ -19204,8 +19160,8 @@
           ]
         },
         {
-          "id": "85b3252383cf",
-          "title": "Conversations in English - Drop In",
+          "id": "fc395fff56e9",
+          "title": "CANCELED - Conversations in English - Drop In",
           "start": "2027-01-02T11:00:00-07:00",
           "end": "2027-01-02T12:15:00-07:00",
           "allDay": false,
@@ -19216,12 +19172,12 @@
           "tags": [],
           "size": "S",
           "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
+          "description": "Today's conversation group is canceled. See you next time! Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by...",
           "sources": [
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         },
@@ -21051,6 +21007,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "b7605a3ebc01",
+          "title": "Coffee and Conversation: Harriet Tubman Discussion",
+          "start": "2027-02-06T10:00:00-07:00",
+          "end": "2027-02-06T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - drop in upstairs in the Upper North Seating Area every Saturday for an hour of conversation! A volunteer facilitator will be present to welcome community members and lead the conversation while participants enjoy free coffee, tea, and connection. Quarterly speakers will present on a vari...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         },
@@ -26987,34 +26965,102 @@
               "fetchedAt": "2026-11-30T07:17:42Z"
             }
           ]
+        },
+        {
+          "id": "e47422f9ab6f",
+          "title": "Conversations in Spanish - Drop In",
+          "start": "2027-06-02T18:00:00-06:00",
+          "end": "2027-06-02T19:15:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
+          "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "8dd154d0277a",
+          "title": "LYAB Meeting",
+          "start": "2027-06-02T18:30:00-06:00",
+          "end": "2027-06-02T20:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/event/17303966",
+          "description": "Monthly meetings of the Lafayette Youth Advisory Board (LYAB) are open to the public and typically happen on the first Wednesday. For more information on LYAB, or how to become a member, visit the LYAB home page.",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/event/17303966",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "ff88107d7563",
+          "title": "Makerspace - Drop In",
+          "start": "2027-06-03T14:30:00-06:00",
+          "end": "2027-06-03T18:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
+          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "c7accfbf8974",
+          "title": "Mystery Book Club",
+          "start": "2027-06-04T10:00:00-06:00",
+          "end": "2027-06-04T11:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SrMysteryBookClub2027",
+          "description": "This independent book club, co-sponsored by the Senior Center, meets at the Library on the first Friday of each month. For any questions on book selections or the club, contact Pat by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups.",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SrMysteryBookClub2027",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "e0413e36f67e",
-          "title": "Tour Longmont Public Media",
-          "start": "2026-11-30T12:00:00-07:00",
-          "end": "2026-11-30T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-          "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-              "fetchedAt": "2026-11-29T07:12:32Z"
-            }
-          ]
-        },
         {
           "id": "64bf7f10e931",
           "title": "Orientation: Intro to Podcasting at Longmont Public Media",
@@ -27034,29 +27080,6 @@
             {
               "name": "longmont-public-media",
               "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-              "fetchedAt": "2026-11-29T07:12:32Z"
-            }
-          ]
-        },
-        {
-          "id": "1672c060898f",
-          "title": "Talk&Tunes featuring Wellington Bullings",
-          "start": "2026-12-04T19:00:00-07:00",
-          "end": "2026-12-04T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://longmontpublicmedia.org/events/talktunes-featuring-wellington-bullings/",
-          "description": "About Talk&Tunes Talk&Tunes is a talk show produced and hosted by Blessing Chimanga, where he sits down with both popular and upcoming Colorado-based artists to dive into their lives, creative processes, aspirations, upbringings, and songwriting techniques. Each episode blends meaningful conversa...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/talktunes-featuring-wellington-bullings/",
               "fetchedAt": "2026-11-29T07:12:32Z"
             }
           ]
@@ -27197,46 +27220,69 @@
               "fetchedAt": "2026-11-29T07:12:32Z"
             }
           ]
-        }
-      ]
-    },
-    "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
-      "events": [
+        },
         {
-          "id": "e7d43f54c385",
-          "title": "Sauna and Cold Plunge at Nuvania, Boulder",
-          "start": "2026-11-30T18:00:00-07:00",
-          "end": "2026-11-30T19:30:00-07:00",
+          "id": "cb40a7084c26",
+          "title": "Orientation: Intro to Podcasting at Longmont Public Media",
+          "start": "2026-12-17T12:30:00-07:00",
+          "end": "2026-12-17T14:00:00-07:00",
           "allDay": false,
-          "venue": "Nuvania",
-          "venueKey": "nuvania",
-          "city": "Boulder",
-          "category": "nightlife-social",
+          "venue": "Longmont Public Media",
+          "venueKey": "longmont-public-media",
+          "city": "Longmont",
+          "category": "learning-business",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/40ish-childfree-meet-up/events/317256748/",
-          "description": "Come check out [Nuvania](https://nuvania.life/), a brand-new sauna and cold plunge experience opening in Boulder! 🔥❄️ We're excited to offer our 40-ish Childfree Meetup group a special opportunity to experience this new wellness space completely FREE! A friend of mine is the owner of Nuvania and...",
+          "costTier": "$$$",
+          "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
+          "description": "New to podcasting? This hands-on orientation is your starting point for making great audio and video content at Longmont Public Media. In just 90 minutes, you'll get comfortable in the studio and walk away ready to book your first session. What we'll cover: Studio Setup — Learn how the studio is...",
           "sources": [
             {
-              "name": "meetup-40ish-childfree-meet-up",
-              "url": "https://www.meetup.com/40ish-childfree-meet-up/events/317256748/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "name": "longmont-public-media",
+              "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "c4774b3cb3d7",
+          "title": "Talk&Tunes featuring Wellington Bullings",
+          "start": "2026-12-18T19:00:00-07:00",
+          "end": "2026-12-18T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Media",
+          "venueKey": "longmont-public-media",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://longmontpublicmedia.org/events/talktunes-featuring-wellington-bullings/",
+          "description": "About Talk&Tunes Talk&Tunes is a talk show produced and hosted by Blessing Chimanga, where he sits down with both popular and upcoming Colorado-based artists to dive into their lives, creative processes, aspirations, upbringings, and songwriting techniques. Each episode blends meaningful conversa...",
+          "sources": [
+            {
+              "name": "longmont-public-media",
+              "url": "https://longmontpublicmedia.org/events/talktunes-featuring-wellington-bullings/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         }
       ]
     },
+    "meetup-40ish-childfree-meet-up": {
+      "fetchedAt": "2026-12-01T07:22:52Z",
+      "events": []
+    },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "06af45e738e1",
@@ -27251,7 +27297,7 @@
           "tags": [],
           "size": "S",
           "url": "https://www.meetup.com/bdnewtech/events/315397627/",
-          "description": "Techstars Boulder is BACK! For many years, Boulder New Tech was a friendly community where founders got to try a version of their pitch in public before taking the big stage on demo day. Get a sneak peek and help them perfect their pitches! We're thrilled to see Techstars Boulder back in action....",
+          "description": "A super (secret-ish) special guest is BACK! For many years, Boulder New Tech was a friendly community where certain local founders got to try a version of their pitch in public before taking the big stage on demo day. Get a sneak peek and help them perfect their pitches! We're thrilled to see thi...",
           "sources": [
             {
               "name": "meetup-bdnewtech",
@@ -27263,7 +27309,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "fecce727b57f",
@@ -27295,30 +27341,8 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "7175fa6d54eb",
-          "title": "MONDAY - Writing Motivation Group",
-          "start": "2026-11-30T18:30:00-07:00",
-          "end": "2026-11-30T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Odd13 Brewing",
-          "venueKey": "odd13-brewing",
-          "city": "Lafayette",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-20s-30s-hiking-travel-local-activities/events/317464048/",
-          "description": "For those hikers who also enjoy writing about their adventures in the woods, this is for you! We welcome any style of writing, including but not limited to: journaling, books, short stories, poems, creative nonfiction/essays/memoirs, travel writing, and scripts/screenplays! If you have a writing...",
-          "sources": [
-            {
-              "name": "meetup-boulder-20s-30s-hiking-travel-local-activities",
-              "url": "https://www.meetup.com/boulder-20s-30s-hiking-travel-local-activities/events/317464048/",
-              "fetchedAt": "2026-11-17T07:13:48Z"
-            }
-          ]
-        },
         {
           "id": "3549a87f12a0",
           "title": "MONDAY - Writing Motivation Group",
@@ -27344,42 +27368,20 @@
       ]
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "e9d772c47656",
-          "title": "SciFi/Fantasy - Book Nominations",
-          "start": "2026-11-30T22:00:00-07:00",
-          "end": "2026-11-30T23:00:00-07:00",
-          "allDay": false,
-          "venue": "Boulder Bookaholics",
-          "venueKey": "boulder-bookaholics",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-bookaholics/events/316809228/",
-          "description": "THIS IS NOT AN EVENT It's time to nominate books for the SciFi/Fantasy group to read and discuss in January-February-March-April 2027. Please add your book nominations in the comments on this \"event\". (I know some people have trouble adding links to Goodreads/Amazon for the books, so no need to a...",
-          "sources": [
-            {
-              "name": "meetup-boulder-bookaholics",
-              "url": "https://www.meetup.com/boulder-bookaholics/events/316809228/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "b9f0380ec15e",
           "title": "SciFi/Fantasy - Catch-All Meetup",
@@ -27517,11 +27519,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "d98e7bea31fa",
@@ -27761,23 +27763,23 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "075332c34cc7",
@@ -27806,11 +27808,11 @@
       ]
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "9ae2abda0210",
@@ -27887,7 +27889,7 @@
       ]
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "66d2392144bf",
@@ -27914,7 +27916,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "b3a99695d5f9",
@@ -28052,34 +28054,38 @@
               "fetchedAt": "2026-11-26T07:14:23Z"
             }
           ]
+        },
+        {
+          "id": "7a6e046b86fa",
+          "title": "Weekly in Town: North Teller/Chalk Cliffs 4 miles",
+          "start": "2026-12-17T13:00:00-07:00",
+          "end": "2026-12-18T14:30:00-07:00",
+          "allDay": false,
+          "venue": "North Teller Farm Trailhead",
+          "venueKey": "north-teller-farm-trailhead",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317619944/",
+          "description": "Let's do 4 miles close to home. Lots of birds, a quick incline with great views. we'll go to the road intersection... No dogs and no bathrooms here. Off Valmont (not arapahoe!)..just west of 95th street. 8700 Valmont Rd, Boulder, CO 80301 It's time for dues again..... all inclusive ☺️ Parties, hi...",
+          "location": {
+            "address": "8980 Valmont Rd, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317619944/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "f675d034b159",
-          "title": "Write Together - BWA @ Broomfield",
-          "start": "2026-11-30T08:00:00-07:00",
-          "end": "2026-11-30T11:00:00-07:00",
-          "allDay": false,
-          "venue": "La Belle French Bakery",
-          "venueKey": "la-belle-french-bakery",
-          "city": "Broomfield",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317361451/",
-          "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317361451/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "fa93c2cea3ac",
           "title": "Children's Fiction Group",
@@ -28283,19 +28289,44 @@
               "fetchedAt": "2026-11-27T07:14:11Z"
             }
           ]
+        },
+        {
+          "id": "60ed6000d942",
+          "title": "Write to Publish, Publish to Sell",
+          "start": "2026-12-16T17:30:00-07:00",
+          "end": "2026-12-16T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Public Library",
+          "venueKey": "boulder-public-library",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/315907081/",
+          "description": "To all writers, poets, or simply people who put words to paper, Are you searching for a more eloquent turn of phrase or seeking le mot juste? Are you worried about copyright or considering self-publishing? If yes and you're willing to watch, listen, and learn from others who've done so successful...",
+          "location": {
+            "address": "1001 Arapahoe Ave, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/315907081/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "4f99317755f8",
@@ -28410,7 +28441,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "75236a92ce8b",
@@ -28582,15 +28613,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "4f99317755f8",
@@ -28705,7 +28736,7 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "ca52cbfbd656",
@@ -28732,11 +28763,11 @@
       ]
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "fecce727b57f",
@@ -28764,7 +28795,7 @@
       ]
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "39189ac63c0d",
@@ -28816,6 +28847,34 @@
           ]
         },
         {
+          "id": "1b2d8d74ef6c",
+          "title": "Improv drop-in workshop: Beyond the Veil of Subtext with Anders Lankford",
+          "start": "2026-12-09T19:00:00-07:00",
+          "end": "2026-12-09T21:00:00-07:00",
+          "allDay": false,
+          "venue": "The Spark",
+          "venueKey": "the-spark",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "comedy",
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/improvbouldermeetup/events/317642580/",
+          "description": "*******Note Change in Location******** We are at the Spark in Boulder this week. 4847 Pearl St B4, Boulder Behind the Veil Of Subtext with Anders Lankford In this workshop we will focus on the subtext of scenes. We’ll dig into the layers of information that aren’t necessarily said out-loud or sha...",
+          "location": {
+            "address": "4847 Pearl Street Suite B4, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-improvbouldermeetup",
+              "url": "https://www.meetup.com/improvbouldermeetup/events/317642580/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
           "id": "4d49c514ee88",
           "title": "Improvarama Improv Comedy Show - Friday Dec 18th!",
           "start": "2026-12-18T20:00:00-07:00",
@@ -28836,6 +28895,34 @@
               "name": "meetup-improvbouldermeetup",
               "url": "https://www.meetup.com/improvbouldermeetup/events/317331163/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "278fea9e3542",
+          "title": "Improv 201 Class - Character - with Andrew Long- Mondays January 11th",
+          "start": "2027-01-11T18:30:00-07:00",
+          "end": "2027-01-11T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Unity of Boulder Spiritual Center",
+          "venueKey": "unity-of-boulder-spiritual-center",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "comedy"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://www.meetup.com/improvbouldermeetup/events/317643168/",
+          "description": "Improv 201 - Character/Point of View - with Andrew Long Building on the 101 curriculum (fundamentals of improv), you will learn to create interesting characters, polish your 2-person scene work, grasp the fundamentals of pattern building, receive an introduction to UCB-style \"game,\" and perform p...",
+          "location": {
+            "address": "2855 Folsom St, Boulder, CO 80304, USA, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-improvbouldermeetup",
+              "url": "https://www.meetup.com/improvbouldermeetup/events/317643168/",
+              "fetchedAt": "2026-12-01T07:22:52Z"
             }
           ]
         },
@@ -28867,11 +28954,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "b509802769ae",
@@ -29099,11 +29186,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "50530b88e9de",
@@ -29155,7 +29242,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "9b7e4d909fbb",
@@ -29205,15 +29292,15 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "6009f9b8a8e8",
@@ -29240,7 +29327,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "87516f54a0cb",
@@ -29487,7 +29574,7 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "644f84acd926",
@@ -29517,11 +29604,11 @@
       ]
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "93f5c91e000f",
@@ -29548,7 +29635,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "2bbaf8cc70b9",
@@ -29625,7 +29712,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "5c75422719c4",
@@ -29828,33 +29915,8 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
-        {
-          "id": "aa23565b3113",
-          "title": "STORYTIME!",
-          "start": "2026-10-30T10:15:00-06:00",
-          "end": "2026-10-30T11:30:00-06:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/15820249",
-          "description": "Stories! Song! Movement! Music! Play! Every Friday morning from 10:15am - 11:30am we hold Storytimes for ages 0-4 year olds. From 10:15am-10:45am we read books, sing songs, learn some ASL, and get the wiggles out! From 10:45m - 11:30 am we have free play, bring out the toys (and sometimes bubbles...",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/15820249",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "274705c49b70",
           "title": "Intro to Ukulele",
@@ -34178,11 +34240,32 @@
               "fetchedAt": "2026-11-29T07:12:32Z"
             }
           ]
+        },
+        {
+          "id": "a64a7e329881",
+          "title": "Zero Waste Subcommittee Meeting",
+          "start": "2027-12-01T13:00:00-07:00",
+          "end": "2027-12-01T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18000978",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18000978",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "superior-chamber": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "f52223de8b36",
@@ -34461,7 +34544,7 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": [
         {
           "id": "b0a416783aa7",
@@ -34486,15 +34569,101 @@
               "fetchedAt": "2026-11-27T07:14:11Z"
             }
           ]
+        },
+        {
+          "id": "509822e9f841",
+          "title": "Prevention and Signs of Elder Abuse | Safety Information Series",
+          "start": "2026-12-16T13:00:00-07:00",
+          "end": "2026-12-16T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Police Department",
+          "venueKey": "erie-police-department",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5473",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5473",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "670c9dda0617",
+          "title": "Sponsor Skate at Erie Ice Rink",
+          "start": "2026-12-17T17:00:00-07:00",
+          "end": "2026-12-17T19:45:00-07:00",
+          "allDay": false,
+          "venue": "Erie Ice Rink",
+          "venueKey": "erie-ice-rink",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5530",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5530",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "3e2c19357b37",
+          "title": "One Time Event",
+          "start": "2026-12-31T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Town of Erie",
+          "venueKey": "town-of-erie",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5484",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5484",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
         }
       ]
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
-      "events": []
+      "fetchedAt": "2026-12-01T07:22:52Z",
+      "events": [
+        {
+          "id": "570d307dc821",
+          "title": "Lyons Holiday Artisan Market",
+          "start": "2026-12-06T10:00:00-07:00",
+          "end": "2026-12-06T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Town of Lyons",
+          "venueKey": "town-of-lyons",
+          "city": "Lyons",
+          "category": "markets-shopping",
+          "tags": [
+            "makers-market"
+          ],
+          "size": "M",
+          "url": "https://townoflyons.com/Calendar.aspx?EID=6738",
+          "sources": [
+            {
+              "name": "town-of-lyons",
+              "url": "https://townoflyons.com/Calendar.aspx?EID=6738",
+              "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        }
+      ]
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-11-30T07:17:42Z",
+      "fetchedAt": "2026-12-01T07:22:52Z",
       "events": []
     }
   }
