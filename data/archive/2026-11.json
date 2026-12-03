@@ -8389,6 +8389,28 @@
     ]
   },
   {
+    "id": "b2b598c0e04f",
+    "title": "Erie Twinkle Babies",
+    "start": "2026-11-23T09:30:00-07:00",
+    "end": "2026-11-23T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605790",
+    "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605790",
+        "fetchedAt": "2026-12-03T07:22:40Z"
+      }
+    ]
+  },
+  {
     "id": "1116c693aa07",
     "title": "Eagle Wind + Little Thompson Overlook - 6 miles; 760 ft EG",
     "start": "2026-11-23T10:00:00-07:00",
@@ -8478,6 +8500,53 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-11-23/",
         "fetchedAt": "2026-11-20T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "90b01cbca597",
+    "title": "3D Paper Design",
+    "start": "2026-11-23T10:00:00-07:00",
+    "end": "2026-11-23T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17703042",
+    "description": "Learn how to plan, cut and construct a 3D design on the Cricut die-cutter machine. Participants will explore how a flat digital design translates into a three-dimensional paper project, then use the Cricut to cut their pieces and assemble their finished design. This program provides hands-on expe...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17703042",
+        "fetchedAt": "2026-12-03T07:22:40Z"
+      }
+    ]
+  },
+  {
+    "id": "8dc5ac1e2339",
+    "title": "Erie Family Storytime",
+    "start": "2026-11-23T10:30:00-07:00",
+    "end": "2026-11-23T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605824",
+    "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605824",
+        "fetchedAt": "2026-12-03T07:22:40Z"
       }
     ]
   },

@@ -534,5 +534,601 @@
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
+  },
+  {
+    "id": "d5d604425b98",
+    "title": "The Library @ O.U.R. Center",
+    "start": "2026-12-02T08:30:00-07:00",
+    "end": "2026-12-02T12:00:00-07:00",
+    "allDay": false,
+    "venue": "OUR Center (Outreach United Resource Center",
+    "venueKey": "our-center-outreach-united-resource-center",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/the-library-o-u-r-center/2026-12-02/",
+    "description": "Stop by the Longmont Library’s table every 1st Wednesday to learn about all the FREE resources, services, programs and more the Library offers and sign up for your FREE Library card while you’re there!",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/the-library-o-u-r-center/2026-12-02/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "cdb956bf392d",
+    "title": "Discovery Days Art",
+    "start": "2026-12-02T09:15:00-07:00",
+    "end": "2026-12-02T14:15:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Museum",
+    "venueKey": "longmont-museum",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-02/",
+    "description": "75 per person non-members Fees are collected for all people ages 2 and up Discovery Days is an early childhood program for children ages 2 to 6 and their caregivers to have fun together with educational, hands-on art, music, and movement activities. When you attend Discovery Days with your child,...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-02/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "98aea013b1e4",
+    "title": "Baby Storytime",
+    "start": "2026-12-02T10:00:00-07:00",
+    "end": "2026-12-02T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-02/",
+    "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-02/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "d68aeffff504",
+    "title": "Around the Town Book Group",
+    "start": "2026-12-02T10:00:00-07:00",
+    "end": "2026-12-02T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/AroundtheTown2026",
+    "description": "This independent book club meets on the first Wednesday of each month. For any questions on book selections or the club, contact Judith by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/AroundtheTown2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "52132f98f1d5",
+    "title": "Baby Stay & Play",
+    "start": "2026-12-02T10:30:00-07:00",
+    "end": "2026-12-02T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-02/",
+    "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-02/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "090ace575932",
+    "title": "Last Word Book Club",
+    "start": "2026-12-02T11:30:00-07:00",
+    "end": "2026-12-02T12:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LastWordBookClub2026",
+    "description": "This independent book club meets on the first Wednesday of each month. For any questions on book selections or the club, contact Ruth Gerrity at 913-269-5804 or by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LastWordBookClub2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7473de33412a",
+    "title": "Essential Skills",
+    "start": "2026-12-02T13:00:00-07:00",
+    "end": "2026-12-02T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Virtual via Zoom",
+    "venueKey": "virtual-via-zoom",
+    "city": "Other",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/essential-skills-15/",
+    "description": "Essential Skills – Virtual, 1.5 hours This workshop focuses on the core skills needed to succeed in today’s evolving workplace and build long-term career growth. Participants will learn which essential skills are most valued by employers and examine current and emerging labor market trends that h...",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/essential-skills-15/",
+        "fetchedAt": "2026-11-17T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "90dd7bd5d82d",
+    "title": "Makerspace - Drop In",
+    "start": "2026-12-02T13:00:00-07:00",
+    "end": "2026-12-02T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedsSepDec2026",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedsSepDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "79f5b8cecab8",
+    "title": "Wellness Crafts: Self-Affirmations",
+    "start": "2026-12-02T15:30:00-07:00",
+    "end": "2026-12-02T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WellnessAugDec2026",
+    "description": "Kids and teens - drop in any time during the hour at the table on the upper level for a quick mindfulness craft and activity with Clinica Family Health & Wellness. This month, decorate a gingerbread-themed craft while exploring the power of positive self-talk and self-confidence. Participants wil...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WellnessAugDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d2dd2a5a860b",
+    "title": "Kids Club",
+    "start": "2026-12-02T16:00:00-07:00",
+    "end": "2026-12-02T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/kids-club-9/2026-12-02/",
+    "description": "For 1st-2nd graders No registration required This program is presented in English Join us in Kids Club on 1st and 3rd Wednesdays of each month to make crafts, play games, and enjoy other fun activities. Participants will practice working with peers, explore their creativity, and exercise critical...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/kids-club-9/2026-12-02/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "29abac1fca4b",
+    "title": "The Scout | Dec. 2 – 6",
+    "start": "2026-12-02T16:30:00-07:00",
+    "end": "2026-12-02T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-02/",
+    "description": "TICKETS A location scout is tasked with finding the perfect interiors for a television pilot. Over the course of a single day, she drives around New York City, interacting with strangers, taking photos of their cozy apartments and eclectic shops, while attempting to satisfy the demands of her err...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-02/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3c5ebcfbc914",
+    "title": "Make and Take Station: Pinecone Gnomes",
+    "start": "2026-12-02T17:00:00-07:00",
+    "end": "2026-12-02T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/make-and-take-station-pinecone-gnomes/",
+    "description": "Best for kids of all ages with caregivers In the Children’s Area of the Library No registration required This program is presented in English and Spanish Come to the Children’s Area of the library on the 1st and 3rd Wednesday of every month from 5-7 pm to try a new make and take activity! We’ll h...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/make-and-take-station-pinecone-gnomes/",
+        "fetchedAt": "2026-11-27T07:14:11Z"
+      }
+    ]
+  },
+  {
+    "id": "508f3b50caa2",
+    "title": "The Human Animal Artist Talk",
+    "start": "2026-12-02T17:00:00-07:00",
+    "end": "2026-12-02T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Dairy Arts Center",
+    "venueKey": "dairy-arts-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://thedairy.org/event/the-human-animal-artist-talk/",
+    "description": "Go beyond the artwork and hear directly from the artists! Join us for a free, engaging conversation with Jessica Teckemeyer, Michael Brohman, Tricia Waddell, and Wyatt Martin , featured artists in The Human Animal exhibition. Discover the inspiration and creative processes behind their thought-pr...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-human-animal-artist-talk/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "8a2883200741",
+    "title": "Teen Anime Club",
+    "start": "2026-12-02T17:00:00-07:00",
+    "end": "2026-12-02T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/teen-anime-club-15/",
+    "description": "Teen Room 6th-12th graders No registration necessary This program is in English We’re watching: Toradora! (TV-14) Hang out and connect with friends while eating Japanese snacks and watching anime! We will sample the first couple episodes of different anime each time. All shows are rated TV-14 and...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/teen-anime-club-15/",
+        "fetchedAt": "2026-11-27T07:14:11Z"
+      }
+    ]
+  },
+  {
+    "id": "fecce727b57f",
+    "title": "Meet to show photos, talk about photography, get inspired and drink beer!",
+    "start": "2026-12-02T17:30:00-07:00",
+    "end": "2026-12-02T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Backcountry Pizza & Tap House",
+    "venueKey": "backcountry-pizza-and-tap-house",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/camerasandbeersboulder-thephotoshow/events/317217542/",
+    "description": "Note: We get about 10 people bringing work for slide shows. And it starts at 5:30pm but there's no set time, it's like a party--we're there til about 8:30pm. Shows start around 6:30pm. Women and Men, all ages, all levels welcome. We're a supportive fun bunch--try it. You'll leave inspired. Size t...",
+    "sources": [
+      {
+        "name": "meetup-beerandcameras",
+        "url": "https://www.meetup.com/camerasandbeersboulder-thephotoshow/events/317217542/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      },
+      {
+        "name": "meetup-camerasandbeersboulder-thephotoshow",
+        "url": "https://www.meetup.com/camerasandbeersboulder-thephotoshow/events/317217542/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "66327e785607",
+    "title": "Conversations in Spanish - Drop In",
+    "start": "2026-12-02T18:00:00-07:00",
+    "end": "2026-12-02T19:15:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConversationsSpanishSeptDec2026",
+    "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConversationsSpanishSeptDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "66d2392144bf",
+    "title": "Boulder Tech Connect Happy Hour",
+    "start": "2026-12-02T18:00:00-07:00",
+    "end": "2026-12-02T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Rayback Collective",
+    "venueKey": "rayback-collective",
+    "city": "Boulder",
+    "category": "learning-business",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/boulder-tech-connect/events/317347877/",
+    "description": "[www.bouldertechconnect.com](www.bouldertechconnect.com) Come Meet Your Boulder Tech Peeps! Join us for a casual happy hour to connect with fellow tech professionals in Boulder. This is a great opportunity to meet IRL and chat about tech, life, hobbies, or whatever floats your boat (although plea...",
+    "sources": [
+      {
+        "name": "meetup-boulder-tech-connect",
+        "url": "https://www.meetup.com/boulder-tech-connect/events/317347877/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9404f94885d6",
+    "title": "Tween Gaming Club",
+    "start": "2026-12-02T18:00:00-07:00",
+    "end": "2026-12-02T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/tween-gaming-club-21/2026-12-02/",
+    "description": "For kids in 3rd-5th grades Library Meeting Rooms No registration required This program is in English Join our gaming club for 3rd-5th graders! We’ll play on the Library’s Nintendo Switch on our big projector screen in the Meeting Rooms. Feel free to bring your own Switch too if you’d like. All le...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/tween-gaming-club-21/2026-12-02/",
+        "fetchedAt": "2026-11-28T07:12:29Z"
+      }
+    ]
+  },
+  {
+    "id": "a5dc101ce502",
+    "title": "Song Writers Concert at Roots Music Project: Fall 2026",
+    "start": "2026-12-02T18:00:00-07:00",
+    "end": "2026-12-02T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Roots Music Project",
+    "venueKey": "roots-music-project",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://calendar.colorado.edu/event/cu-boulder-soundworks-song-writers-fall-2026-concert-at-roots-music-project",
+    "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. This event is made possible by the Boulder Arts Commission and Roots Music Project. For complete informatio...",
+    "sources": [
+      {
+        "name": "cu-presents",
+        "url": "https://calendar.colorado.edu/event/cu-boulder-soundworks-song-writers-fall-2026-concert-at-roots-music-project",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "23a8b0a8f27e",
+    "title": "LYAB Meeting",
+    "start": "2026-12-02T18:30:00-07:00",
+    "end": "2026-12-02T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LYABFall2026",
+    "description": "Monthly meetings of the Lafayette Youth Advisory Board (LYAB) are open to the public and typically happen on the first Wednesday. For more information on LYAB, or how to become a member, visit the LYAB home page.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LYABFall2026",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "38a0539f8203",
+    "title": "Money Education & Craft Chocolate Tasting!",
+    "start": "2026-12-02T18:30:00-07:00",
+    "end": "2026-12-02T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Confluence Collective",
+    "venueKey": "confluence-collective",
+    "city": "Lafayette",
+    "category": "community-civic",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://member.superiorchamber.com/events/details/money-education-craft-chocolate-tasting-12-02-2026-16850",
+    "description": "Learn the 6 key principles of saving, growing & protecting money and enjoy a craft chocolate tasting!! We go to school for 12+ years and learn reading, writing and arithmetic, but never learn about how money really works! This workshop is a time to learn the fundamental principles of saving, grow...",
+    "sources": [
+      {
+        "name": "superior-chamber",
+        "url": "https://member.superiorchamber.com/events/details/money-education-craft-chocolate-tasting-12-02-2026-16850",
+        "fetchedAt": "2026-11-24T07:14:12Z"
+      }
+    ]
+  },
+  {
+    "id": "227309f553b7",
+    "title": "NAZA: A Window Into Systems of Mass Killing | Dec. 2 – 6",
+    "start": "2026-12-02T19:00:00-07:00",
+    "end": "2026-12-02T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-02/",
+    "description": "TICKETS In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them. “It’s also a reminder of the singular power of eyewitness testimony and how the act...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-02/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "39189ac63c0d",
+    "title": "Improv drop-in workshop: Emotional Connection with Chuck Schultz",
+    "start": "2026-12-02T19:00:00-07:00",
+    "end": "2026-12-02T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Louisville Underground",
+    "venueKey": "the-louisville-underground",
+    "city": "Louisville",
+    "category": "performing-arts",
+    "tags": [
+      "comedy",
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/improvbouldermeetup/events/317542584/",
+    "description": "Join us for an instructive and fun workshop with Chuck Schultz from Here and Now Improv! Wednesday workshop December 2nd 7pm at Louisville Underground: The Mindful Art of Emotional Connection What happens when you stop thinking about what to say next and allow yourself to react to what your scene...",
+    "sources": [
+      {
+        "name": "meetup-improvbouldermeetup",
+        "url": "https://www.meetup.com/improvbouldermeetup/events/317542584/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      }
+    ]
+  },
+  {
+    "id": "87516f54a0cb",
+    "title": "Monthly SSD Board Meeting",
+    "start": "2026-12-02T19:00:00-07:00",
+    "end": "2026-12-02T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Solid State Depot",
+    "venueKey": "solid-state-depot",
+    "city": "Boulder",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/solidstatedepot/events/317406121/",
+    "description": "Join the SSD's board of directors in our monthly meeting to review the space's operations and make plans for the future! The meeting is open to the public, and your feedback is critical to ensure the ongoing success of our community makerspace.",
+    "sources": [
+      {
+        "name": "meetup-solidstatedepot",
+        "url": "https://www.meetup.com/solidstatedepot/events/317406121/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d2bcdc7ded2d",
+    "title": "Opera, Arias and Ensembles: Fall 2026 Annual Opera Class Performance",
+    "start": "2026-12-02T19:30:00-07:00",
+    "end": "2026-12-02T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Imig Music",
+    "venueKey": "imig-music",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://calendar.colorado.edu/event/opera-arias-and-ensembles-fall-2026-annual-opera-class-performance",
+    "description": "Graduate and undergraduate students in the Opera Theatre Classes present a guided recital singing arias and duets alongside their character research. This semester, each singer has learned a role from the standard opera canon under the faculty guidance of Dr. Leigh Holman, Eklund Opera Stage Dire...",
+    "sources": [
+      {
+        "name": "cu-presents",
+        "url": "https://calendar.colorado.edu/event/opera-arias-and-ensembles-fall-2026-annual-opera-class-performance",
+        "fetchedAt": "2026-11-19T07:13:26Z"
+      }
+    ]
   }
 ]
