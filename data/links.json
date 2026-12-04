@@ -390,6 +390,60 @@
       "checkedAt": "2026-11-21T07:16:35Z",
       "failures": 0
     },
+    "https://bouldercounty.gov/event/longmont-home-show-16/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-17/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-18/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-19/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-20/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-21/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-22/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-23/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/longmont-home-show-24/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://bouldercounty.gov/event/mile-hi-golden-retriever-club-agility-trials-2/": {
       "verdict": "ok",
       "status": 200,
@@ -610,6 +664,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-13T18:09:26Z",
+      "failures": 0
+    },
+    "https://bouldercounty.gov/event/roller-derby-bouts-2/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials-2/": {
@@ -1938,6 +1998,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://lafayettepubliclibrary.libcal.com/event/17304171": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://lafayettepubliclibrary.libcal.com/event/18043291": {
       "verdict": "ok",
       "status": 200,
@@ -2274,6 +2340,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/discovery-days-music-movement-4/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-11-16/": {
       "verdict": "ok",
       "status": 200,
@@ -2290,6 +2362,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-24T07:17:39Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/dungeons-dragons/2026-11-17/": {
@@ -2326,6 +2404,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-13T18:09:26Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/first-monday-craft-kits-2/2026-12-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/first-thursdays-book-group-9/2026-12-03/": {
@@ -2380,6 +2464,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-24T07:17:39Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/high-school-group-3/2026-12-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/": {
@@ -2562,6 +2652,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/navigators-4/2026-12-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/north-pole-small-business-saturday/": {
       "verdict": "ok",
       "status": 200,
@@ -2646,6 +2742,12 @@
       "checkedAt": "2026-11-25T07:18:38Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/spanish-english-conversation-group-2/2026-11-19/": {
       "verdict": "ok",
       "status": 200,
@@ -2700,6 +2802,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/teen-craft-create-club-5/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/teen-hats-gloves/": {
       "verdict": "ok",
       "status": 200,
@@ -2710,6 +2818,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-19T07:17:46Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/teen-try-it-out/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/the-11th-annual-holiday-show/": {
@@ -2766,6 +2880,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/toddler-storytime/2026-11-17/": {
       "verdict": "ok",
       "status": 200,
@@ -2782,6 +2902,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-01T07:26:56Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/toddler-storytime/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/tween-club-12/2026-11-19/": {
@@ -2860,6 +2986,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-15T03:59:25Z",
+      "failures": 0
+    },
+    "https://longmontpublicmedia.org/events/lpm-holiday-party/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://longmontpublicmedia.org/events/orientation-podcasting/": {
@@ -4048,6 +4180,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-02T07:26:50Z",
+      "failures": 0
+    },
+    "https://nederland.libcal.com/event/18000845": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://nederland.libcal.com/event/18000967": {
@@ -6156,10 +6294,28 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://www.meetup.com/boulder-wilderness-hiking/events/317684657/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-wilderness-hiking/events/317693815/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/314635506/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-13T18:09:26Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-writers-alliance-meetup/events/314635509/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/314783851/": {
@@ -6268,6 +6424,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-02T07:26:50Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-writers-alliance-meetup/events/317607236/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvyjcqbsb/": {
@@ -6754,6 +6916,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-01T07:26:56Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/solidstatedepot/events/klpdmtykcdbgb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-04T07:17:46Z",
       "failures": 0
     },
     "https://www.meetup.com/solidstatedepot/events/lcsxvtykccbjb/": {

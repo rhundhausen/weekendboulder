@@ -8848,6 +8848,31 @@
     ]
   },
   {
+    "id": "c8aaecaf7db5",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-11-24T09:30:00-07:00",
+    "end": "2026-11-24T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605863",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills allowing them to participate with the storytellers and the othe...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605863",
+        "fetchedAt": "2026-12-04T07:13:55Z"
+      }
+    ]
+  },
+  {
     "id": "3d25b32abf95",
     "title": "Toddler Storytime",
     "start": "2026-11-24T10:00:00-07:00",
@@ -8869,6 +8894,30 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-11-24/",
         "fetchedAt": "2026-11-20T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "0ddcd2253702",
+    "title": "Erie Music & Movement",
+    "start": "2026-11-24T10:30:00-07:00",
+    "end": "2026-11-24T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605874",
+    "description": "Music and Movement is designed for children and caregivers to get up and move together while enhancing motor skills and reinforcing early literacy skills. Instruments and activities are geared toward children ages 3 - 5. This event is drop in and has limited capacity, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605874",
+        "fetchedAt": "2026-12-04T07:13:55Z"
       }
     ]
   },
@@ -8945,6 +8994,50 @@
     ]
   },
   {
+    "id": "4016ae33d58f",
+    "title": "Pokemon Club",
+    "start": "2026-11-24T13:00:00-07:00",
+    "end": "2026-11-24T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+    "description": "School is out! Pokémon is in! Join Pokémon Club to battle against other players and trade cards. There will be snacks. Multiple sessions available. You must sign up for each session. Open to Grades 4-8. Registration required for all sessions.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+        "fetchedAt": "2026-12-04T07:13:55Z"
+      }
+    ]
+  },
+  {
+    "id": "f635b9ece8f2",
+    "title": "Bookmobile: Erie",
+    "start": "2026-11-24T13:30:00-07:00",
+    "end": "2026-11-24T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17497587",
+    "description": "Bookmobile stop: open to the public for checkout, returns, computer use, printing service, and other library services.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17497587",
+        "fetchedAt": "2026-12-04T07:13:55Z"
+      }
+    ]
+  },
+  {
     "id": "c60125ad7d65",
     "title": "Open LEGO Build!",
     "start": "2026-11-24T14:00:00-07:00",
@@ -8963,6 +9056,31 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/open-lego-build-2/2026-11-24/",
         "fetchedAt": "2026-11-20T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "7fc6e5abf0ff",
+    "title": "Thankful Storytime and Craft",
+    "start": "2026-11-24T15:30:00-07:00",
+    "end": "2026-11-24T16:15:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17792047",
+    "description": "Join us for a special storytime and craft celebrating gratitude. We'll read \"Thankful\" by Elaine Vickers and Samantha Cotterill, and then families will work together to write down what they're thankful for and create decorative paper chains. This program is intended for elementary and younger chi...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17792047",
+        "fetchedAt": "2026-12-04T07:13:55Z"
       }
     ]
   },
