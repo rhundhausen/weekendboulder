@@ -9245,6 +9245,28 @@
     ]
   },
   {
+    "id": "31bdfddb1935",
+    "title": "Erie Twinkle Babies",
+    "start": "2026-11-25T09:30:00-07:00",
+    "end": "2026-11-25T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605932",
+    "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605932",
+        "fetchedAt": "2026-12-05T07:12:04Z"
+      }
+    ]
+  },
+  {
     "id": "2955a0008fb2",
     "title": "Library and book drops close at 5pm",
     "start": "2026-11-25T10:00:00-07:00",
@@ -9289,6 +9311,31 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/baby-storytime/2026-11-25/",
         "fetchedAt": "2026-11-21T07:12:31Z"
+      }
+    ]
+  },
+  {
+    "id": "2134ae5f3604",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-11-25T10:30:00-07:00",
+    "end": "2026-11-25T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605967",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills allowing them to participate with the storytellers and the othe...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605967",
+        "fetchedAt": "2026-12-05T07:12:04Z"
       }
     ]
   },

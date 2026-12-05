@@ -2148,6 +2148,12 @@
       "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/asl-american-sign-language-conversation-group-7/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/baby-stay-play-38/2026-11-18/": {
       "verdict": "ok",
       "status": 200,
@@ -2328,6 +2334,12 @@
       "checkedAt": "2026-12-02T07:26:50Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-09/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/discovery-days-music-movement-4/2026-11-17/": {
       "verdict": "ok",
       "status": 200,
@@ -2380,6 +2392,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-26T07:18:24Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-05/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/english-conversation-group/2026-11-14/": {
@@ -2524,6 +2542,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-17T07:18:18Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/landlord-tenant-alliance-13/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/library-closes-at-5pm-2/": {
@@ -2676,6 +2700,12 @@
       "checkedAt": "2026-11-14T07:16:16Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/open-chess-night/2026-11-17/": {
       "verdict": "ok",
       "status": 200,
@@ -2692,6 +2722,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-25T07:18:38Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/open-chess-night/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/open-lego-build-2/2026-11-24/": {
@@ -2824,6 +2860,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/teen-writers-group-2/2026-12-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/the-11th-annual-holiday-show/": {
@@ -4306,6 +4348,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-28T07:16:40Z",
+      "failures": 0
+    },
+    "https://thedairy.org/event/ars-nova-singers-presents-sound-motion/2027-02-06/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
+    "https://thedairy.org/event/ars-nova-singers-presents-sound-motion/2027-02-07/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-09/": {
@@ -6357,7 +6411,7 @@
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/316630274/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-27T07:18:08Z",
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/316644554/": {
@@ -6708,6 +6762,12 @@
       "checkedAt": "2026-12-02T07:26:50Z",
       "failures": 0
     },
+    "https://www.meetup.com/longmont-walks/events/316623523/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
     "https://www.meetup.com/longmont-walks/events/317181854/": {
       "verdict": "ok",
       "status": 200,
@@ -6864,6 +6924,12 @@
       "checkedAt": "2026-11-28T07:16:40Z",
       "failures": 0
     },
+    "https://www.meetup.com/solidstatedepot/events/317708826/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-05T07:15:05Z",
+      "failures": 0
+    },
     "https://www.meetup.com/solidstatedepot/events/klpdmtyjcqbfb/": {
       "verdict": "ok",
       "status": 200,
@@ -6897,7 +6963,7 @@
     "https://www.meetup.com/solidstatedepot/events/klpdmtykccbcc/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-27T07:18:08Z",
+      "checkedAt": "2026-12-05T07:15:05Z",
       "failures": 0
     },
     "https://www.meetup.com/solidstatedepot/events/klpdmtykccbkb/": {
