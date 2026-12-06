@@ -19,11 +19,11 @@
     "checked": "2026-11-24"
   },
   "academic-hall": {
-    "lat": 40.0154205,
-    "lon": -105.2782692,
+    "lat": 40.0154236,
+    "lon": -105.278272,
     "address": "298 Morning Glory Rd., Boulder, CO 80302",
     "from": "zip",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "agricultural-heritage-center": {
     "lat": 40.20296469,
@@ -31,6 +31,13 @@
     "address": "8348 Ute Hwy, Longmont, CO 80503",
     "from": "feed",
     "checked": "2026-11-24"
+  },
+  "ann-and-h-j-smead-aerospace-engineering-sciences": {
+    "lat": 40.009569430433,
+    "lon": -105.248005405284,
+    "address": "3775 Discovery Dr., BOULDER, CO",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "backcountry-pizza-and-tap-house": {
     "lat": 40.014583446035,
@@ -45,6 +52,11 @@
     "address": "9595 Nelson Road, Longmont, CO 80501",
     "from": "feed",
     "checked": "2026-11-24"
+  },
+  "betasso-preserve-trailhead": {
+    "address": "Betasso Road, Boulder, CO, Boulder, CO",
+    "from": "none",
+    "checked": "2026-12-06"
   },
   "blue-sport-stable": {
     "lat": 39.951520342668,
@@ -62,7 +74,7 @@
   },
   "boulder-bookaholics": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "boulder-country-club": {
     "lat": 40.065384808949,
@@ -84,7 +96,7 @@
   },
   "boulder-location-to-be-determined": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "boulder-photo-center-darkroom": {
     "from": "none",
@@ -106,21 +118,21 @@
   },
   "boulder-startups": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "boulder-theater": {
     "lat": 40.0191944,
     "lon": -105.2772358,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "boulder-university-womens-club": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "boulder-wilderness-hiking": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "cafe-luna": {
     "lat": 40.172380305404,
@@ -133,7 +145,7 @@
     "lat": 39.9601158,
     "lon": -105.5100033,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "carsen-theater": {
     "lat": 40.0193115,
@@ -167,7 +179,7 @@
     "lat": 40.1644594,
     "lon": -105.1005744,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "commissioners-hearing-room": {
     "lat": 40.018877,
@@ -192,7 +204,7 @@
   },
   "davidson-mesa-trailhead": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "dog-house-music-studios": {
     "lat": 39.98413027446,
@@ -207,7 +219,7 @@
   },
   "downtown-superior-on-main-street-and-superior-drive": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "eagle-trailhead": {
     "lat": 40.2106967,
@@ -243,6 +255,20 @@
     "from": "lookup",
     "checked": "2026-11-29"
   },
+  "erie-ice-rink": {
+    "lat": 40.050073333188,
+    "lon": -105.045966307492,
+    "address": "575 Kattell Street, Erie, CO 80516",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "erie-police-department": {
+    "lat": 40.044984555338,
+    "lon": -105.055554477954,
+    "address": "1000 Telleen Avenue, Erie, CO 80516",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "exhibit-building": {
     "lat": 40.155579,
     "lon": -105.129117,
@@ -268,7 +294,7 @@
     "lat": 40.0080338,
     "lon": -105.2765914,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "gordon-gamm-theater": {
     "lat": 40.0193115,
@@ -293,7 +319,7 @@
   },
   "hall-ranch": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "imig-music": {
     "lat": 40.0061261,
@@ -301,6 +327,10 @@
     "address": "1020 18th Street, Boulder, CO 80309",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "inbank": {
+    "from": "none",
+    "checked": "2026-12-06"
   },
   "indoor-arena": {
     "lat": 40.155026,
@@ -316,6 +346,13 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "junkyard-social-club": {
+    "lat": 40.023614183062,
+    "lon": -105.24752122666,
+    "address": "2525 Frontier Ave Suite A, Boulder, CO",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "la-belle-french-bakery": {
     "lat": 39.933006901639,
     "lon": -105.090569532794,
@@ -327,7 +364,7 @@
     "lat": 40.0009041,
     "lon": -105.099486,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "leela-inspired": {
     "lat": 40.023567621124,
@@ -342,6 +379,13 @@
     "address": "297 US-287 #100, Lafayette, CO 80026, CO",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "longmont-civic-center": {
+    "lat": 40.1644594,
+    "lon": -105.1005744,
+    "address": "350 Kimbark St., Longmont, CO 80501",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "longmont-museum": {
     "lat": 40.1455972,
@@ -358,8 +402,18 @@
     "checked": "2026-11-27"
   },
   "longmont-public-media": {
-    "from": "none",
-    "checked": "2026-11-29"
+    "lat": 40.165671713376,
+    "lon": -105.100609856213,
+    "address": "457 4th Avenue, Longmont, CO 80501",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "longmont-senior-center": {
+    "lat": 40.170730366211,
+    "lon": -105.10707374025,
+    "address": "910 Longs Peak Ave., Longmont, CO 80501",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "longmont-youth-center": {
     "lat": 40.177108440617,
@@ -372,7 +426,7 @@
     "lat": 39.9911945,
     "lon": -105.1565218,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "macky-auditorium": {
     "lat": 40.0099895,
@@ -398,6 +452,13 @@
     "from": "lookup",
     "checked": "2026-11-24"
   },
+  "mmm-hq-coworking": {
+    "lat": 40.170912074453,
+    "lon": -105.102426411978,
+    "address": "712 Main St, Longmont, CO",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "museum-of-boulder": {
     "lat": 40.019990349996,
     "lon": -105.280773024702,
@@ -409,7 +470,7 @@
     "lat": 39.963114,
     "lon": -105.512298,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "neptune-cafe-and-bar": {
     "lat": 39.978011860049,
@@ -418,11 +479,25 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "nissis-entertainment-venue-and-event-center": {
+    "lat": 39.985726028912,
+    "lon": -105.096466796404,
+    "address": "1455 Coal Creek Dr Unit T, Lafayette, CO 80026",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "north-boulder": {
     "lat": 40.007666,
     "lon": -105.247925,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
+  },
+  "north-teller-farm-trailhead": {
+    "lat": 40.040048247404,
+    "lon": -105.139931351637,
+    "address": "8980 Valmont Rd, Boulder, CO",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "nuvania": {
     "from": "none",
@@ -516,6 +591,13 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "sandstone-soccer-complex": {
+    "lat": 40.1577947,
+    "lon": -105.0690538,
+    "address": "2525 E Ken Pratt Blvd, Longmont, CO 80504",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
   "sky-lounge": {
     "lat": 39.905793258424,
     "lon": -105.094024063704,
@@ -566,7 +648,14 @@
     "lat": 39.9978333,
     "lon": -105.2798263,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
+  },
+  "the-corner-bar": {
+    "lat": 40.019346874511,
+    "lon": -105.279142079696,
+    "address": "2115 13th St, Boulder, CO",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "the-district": {
     "lat": 39.986838921052,
@@ -584,7 +673,14 @@
   },
   "the-event-is-at-west-main-homes": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
+  },
+  "the-fi-collective": {
+    "lat": 40.170912074453,
+    "lon": -105.102426411978,
+    "address": "712 Main St, Longmont, CO 80501",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "the-louisville-underground": {
     "lat": 39.97629744432,
@@ -592,6 +688,21 @@
     "address": "640 Main St, Louisville, CO",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "the-spark": {
+    "lat": 40.025574048706,
+    "lon": -105.240026431583,
+    "address": "4847 Pearl Street Suite B4, Boulder, CO",
+    "from": "page",
+    "checked": "2026-12-06"
+  },
+  "this-meeting-will-be-held-in-person-blue-sport-stable": {
+    "from": "none",
+    "checked": "2026-12-06"
+  },
+  "town-of-lyons": {
+    "from": "none",
+    "checked": "2026-12-06"
   },
   "trael-fine-jewelry": {
     "from": "none",
@@ -606,7 +717,14 @@
   },
   "umc-glenn-miller-ballroom": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
+  },
+  "unity-of-boulder-spiritual-center": {
+    "lat": 40.028727649612,
+    "lon": -105.263196158643,
+    "address": "2855 Folsom St, Boulder, CO 80304",
+    "from": "page",
+    "checked": "2026-12-06"
   },
   "university-theatre": {
     "lat": 40.0080797,
@@ -617,11 +735,11 @@
   },
   "virtual-meeting": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "virtual-via-zoom": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-06"
   },
   "walden-ponds-wildlife-habitat": {
     "lat": 40.044004,
