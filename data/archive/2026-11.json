@@ -10169,6 +10169,30 @@
     ]
   },
   {
+    "id": "05ae2e0d74fb",
+    "title": "Pokemon Hang Out!",
+    "start": "2026-11-28T14:00:00-07:00",
+    "end": "2026-11-28T14:45:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
+    "description": "Kids in elementary school are invited to Pokemon Hang Out. Talk about Pokemon! Trade Cards! Play the game! Meet kids who love Pokemon as much as you do! Note-this is an unstructured event. No guidance will be provided on playing the card game or trading practices. The library will not be responsi...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "0edab7116a1d",
     "title": "Boulder Ensemble Theatre Company (BETC): The Sound Inside | NOV. 19-29",
     "start": "2026-11-28T14:00:00-07:00",
@@ -10385,6 +10409,28 @@
     ]
   },
   {
+    "id": "84f8b848fa4a",
+    "title": "Erie Twinkle Babies",
+    "start": "2026-11-30T09:30:00-07:00",
+    "end": "2026-11-30T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605791",
+    "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605791",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "9b98189bdf7e",
     "title": "Bilingual Storytime",
     "start": "2026-11-30T10:00:00-07:00",
@@ -10430,6 +10476,31 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/all-ages-stay-play-30/2026-11-30/",
         "fetchedAt": "2026-11-22T07:12:14Z"
+      }
+    ]
+  },
+  {
+    "id": "accacda269dc",
+    "title": "Erie Family Storytime",
+    "start": "2026-11-30T10:30:00-07:00",
+    "end": "2026-11-30T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605825",
+    "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605825",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },

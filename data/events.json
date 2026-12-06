@@ -23,761 +23,6 @@
     ]
   },
   {
-    "id": "bf0030ae59d2",
-    "title": "Colorado Area Rabbit Show",
-    "start": "2026-12-05T08:30:00-07:00",
-    "end": "2026-12-05T18:00:00-07:00",
-    "allDay": false,
-    "venue": "Barn A",
-    "venueKey": "barn-a",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/colorado-area-rabbit-show-6/",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/colorado-area-rabbit-show-6/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "1278c9c40a6a",
-    "title": "Free Document Shredding Event",
-    "start": "2026-12-05T09:00:00-07:00",
-    "end": "2026-12-05T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Green Girl Recycling",
-    "venueKey": "green-girl-recycling",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [
-      "free-admission"
-    ],
-    "size": "S",
-    "costTier": "free",
-    "url": "https://longmontcolorado.gov/event/free-document-shredding-event/2026-12-05/",
-    "description": "Shred up to three file-size boxes of personal documents for free at Green Girl Recycling (1801 Boston Avenue). Open to City of Longmont residents only – please bring a current utility bill and photo ID. This free event supports the recycling of shredded paper because shredded paper is not accepte...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/free-document-shredding-event/2026-12-05/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "28728f04adc4",
-    "title": "Birds of Prey Driving Tour",
-    "start": "2026-12-05T09:00:00-07:00",
-    "end": "2026-12-05T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Boulder County",
-    "venueKey": "boulder-county",
-    "city": "Other",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/birds-of-prey-driving-tour-dec-5/",
-    "description": "Hop in your car with friends and family and join us for a driving tour of some of Boulder County’s best areas to view birds of prey. Follow the tour map to designated stops with volunteer naturalists, search the skies for raptors, learn about their habitats and behaviors, and work on your observa...",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/birds-of-prey-driving-tour-dec-5/",
-        "fetchedAt": "2026-11-18T07:13:48Z"
-      }
-    ]
-  },
-  {
-    "id": "da28142b4129",
-    "title": "Boulder County Farmers Market Winter Market",
-    "start": "2026-12-05T09:00:00-07:00",
-    "end": "2026-12-05T15:00:00-07:00",
-    "allDay": false,
-    "venue": "Exhibit Building",
-    "venueKey": "exhibit-building",
-    "city": "Longmont",
-    "category": "markets-shopping",
-    "tags": [
-      "farmers-market"
-    ],
-    "size": "M",
-    "url": "https://bouldercounty.gov/event/boulder-county-farmers-market-winter-market-3/",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/boulder-county-farmers-market-winter-market-3/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "55bd92323ff7",
-    "title": "Discovery Days Art",
-    "start": "2026-12-05T09:15:00-07:00",
-    "end": "2026-12-05T14:15:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Museum",
-    "venueKey": "longmont-museum",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-05/",
-    "description": "75 per person non-members Fees are collected for all people ages 2 and up Discovery Days is an early childhood program for children ages 2 to 6 and their caregivers to have fun together with educational, hands-on art, music, and movement activities. When you attend Discovery Days with your child,...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-05/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "f9e7f85ea210",
-    "title": "Front Range Agility Club NADAC Dog Agility",
-    "start": "2026-12-05T09:30:00-07:00",
-    "end": "2026-12-05T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Indoor Arena",
-    "venueKey": "indoor-arena",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/front-range-agility-club-nadac-dog-agility-2/",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/front-range-agility-club-nadac-dog-agility-2/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "58dc02883a43",
-    "title": "Test Event with Group Registration",
-    "start": "2026-12-05T10:00:00-07:00",
-    "end": "2026-12-05T11:00:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/event/15601088",
-    "description": "Test - do not register. Availability: register your child, then indicate how many additional guests will attend.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/event/15601088",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "5946db694684",
-    "title": "Agricultural Heritage Center Open",
-    "start": "2026-12-05T10:00:00-07:00",
-    "end": "2026-12-05T17:00:00-07:00",
-    "allDay": false,
-    "venue": "Agricultural Heritage Center",
-    "venueKey": "agricultural-heritage-center",
-    "city": "Longmont",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/ahc-open-dec-5/",
-    "description": "The Agricultural Heritage Center is open 10 a.m. – 5 p.m. Nov. 1 to March 31 The first Saturday of the month 10 a.m. – 5 p.m. April 1 to Oct. 31 Friday:10 a.m. – 5 p.m. Saturday:10 a.m. – 5 p.m. Sunday:10 a.m. – 5 p.m.",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/ahc-open-dec-5/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "7b0bee5c20ed",
-    "title": "Hammering on the Farm",
-    "start": "2026-12-05T10:00:00-07:00",
-    "end": "2026-12-05T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Agricultural Heritage Center",
-    "venueKey": "agricultural-heritage-center",
-    "city": "Longmont",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/hammering-on-the-farm-dec-5/",
-    "description": "Drop by anytime from 10 a.m. to noon to watch the blacksmith work his craft. Listen to the clang-clang-clang of the hammer and the hum of the coal forge blower. Learn about blacksmithing tools such as hammers, tongs, anvils, swage blocks, and more. Registration is not required for this activity,...",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/hammering-on-the-farm-dec-5/",
-        "fetchedAt": "2026-11-18T07:13:48Z"
-      }
-    ]
-  },
-  {
-    "id": "8763a6c5fb5e",
-    "title": "Friends Holiday Sale",
-    "start": "2026-12-05T10:00:00-07:00",
-    "end": "2026-12-05T17:00:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DecSale2026",
-    "description": "Support literacy and the Library at the Friends Holiday Sale, held during Library hours. If you would like to donate any holiday-themed fiction or nonfiction books in good condition, DVDs, gift items, and puzzles with all parts, your donations are appreciated. All proceeds are used to support lit...",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DecSale2026",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "d1484f94a31c",
-    "title": "Coffee and Conversation",
-    "start": "2026-12-05T10:00:00-07:00",
-    "end": "2026-12-05T11:00:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsSept-Dec",
-    "description": "Older adults - drop in upstairs in the Upper North Seating Area every first and third Saturday of the month for an hour of conversation! Join fellow Lafayette residents to enjoy free coffee, tea, and conversation. Quarterly speakers will present on a variety of topics.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsSept-Dec",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "1403a0a3822b",
-    "title": "English Conversation Group",
-    "start": "2026-12-05T10:30:00-07:00",
-    "end": "2026-12-05T11:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-05/",
-    "description": "Unquiet Study Area, upstairs No registration required This program is presented in English This event happens weekly, every Saturday Practice English conversation with others in an informal, conversational setting. We recommend attendees have some previous English experience to effectively partic...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-05/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "7d67f188c8fe",
-    "title": "Sensory Storytime and Photos with Santa (A) - Register",
-    "start": "2026-12-05T10:30:00-07:00",
-    "end": "2026-12-05T11:15:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "holiday-seasonal",
-    "tags": [
-      "kids",
-      "library-program",
-      "santa"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensorySanta2026_Dec5_A",
-    "description": "Kids and caregivers - join us for a special holiday Sensory Storytime at 10:30am designed for individuals that are neurodiverse and/or have sensory needs. Storytime will be structured and include singing, and books read by a Board Certified-Behavior Analyst, and photos with Santa. Sensory toys wi...",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensorySanta2026_Dec5_A",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "8242b485843b",
-    "title": "Saturday Storytime",
-    "start": "2026-12-05T10:30:00-07:00",
-    "end": "2026-12-05T11:00:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [
-      "kids",
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
-    "description": "Kids and caregivers - join us for stories, songs, and interactive fun perfect for all ages! Please check the Storytime sign in the Lobby for the most updated location information, and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "c8a6eb74f723",
-    "title": "Veg Families at the Boulder Vegan Holiday Market",
-    "start": "2026-12-05T10:30:00-07:00",
-    "end": "2026-12-05T12:00:00-07:00",
-    "allDay": false,
-    "venue": "The Avalon",
-    "venueKey": "the-avalon",
-    "city": "Boulder",
-    "category": "holiday-seasonal",
-    "tags": [
-      "holiday-market",
-      "kids"
-    ],
-    "size": "M",
-    "url": "https://www.meetup.com/boulderveganfamilies/events/317661672/",
-    "description": "Come meet other vegan and veg-curious families at the Vegan Holiday Market! We'll gather outside at 10:30 and let the kids play while we hang out (dress warm!). The market opens at 11, and then we'll head in together to browse, grab snacks, and shop. This one is really about parents getting to co...",
-    "sources": [
-      {
-        "name": "meetup-boulderveganfamilies",
-        "url": "https://www.meetup.com/boulderveganfamilies/events/317661672/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "2b2bcaec3aa9",
-    "title": "Homes for the Holidays Tour 2026",
-    "start": "2026-12-05T11:00:00-07:00",
-    "end": "2026-12-06T16:00:00-07:00",
-    "allDay": false,
-    "venue": "Register for Location",
-    "venueKey": "register-for-location",
-    "city": "Boulder",
-    "category": "holiday-seasonal",
-    "tags": [
-      "holiday-event"
-    ],
-    "size": "M",
-    "url": "https://historicboulder.org/event/homes-for-the-holidays-tour-2026/",
-    "description": "Historic Boulder Inc. presents Our 40th Annual Homes for the Holidays Tour From Cottages to Grand Homes in Historic Mapleton Hill Through the years, this enchanting experience has taken us through a selection of historical homes, where creativity, tradition, and holiday spirit come together to cr...",
-    "sources": [
-      {
-        "name": "historic-boulder",
-        "url": "https://historicboulder.org/event/homes-for-the-holidays-tour-2026/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "69ec1b305482",
-    "title": "Conversations in English - Drop In",
-    "start": "2026-12-05T11:00:00-07:00",
-    "end": "2026-12-05T12:15:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-    "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "f6bdb3bdae62",
-    "title": "All Ages Storytime: Saturday",
-    "start": "2026-12-05T11:00:00-07:00",
-    "end": "2026-12-05T11:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [
-      "kids",
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-12-05/",
-    "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Saturday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adu...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-12-05/",
-        "fetchedAt": "2026-12-03T07:22:40Z"
-      }
-    ]
-  },
-  {
-    "id": "81df7e1dc165",
-    "title": "Sensory Storytime and Photos with Santa (B) - Register",
-    "start": "2026-12-05T11:30:00-07:00",
-    "end": "2026-12-05T12:15:00-07:00",
-    "allDay": false,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "holiday-seasonal",
-    "tags": [
-      "kids",
-      "library-program",
-      "santa"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytime2026_Dec5_B",
-    "description": "Kids and caregivers - join us for a special holiday Sensory Storytime at 11:30am designed for individuals that are neurodiverse and/or have sensory needs. Storytime will be structured and include singing, books read by a Board Certified-Behavior Analyst, and photos with Santa. Sensory toys will b...",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytime2026_Dec5_B",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "4107203dc363",
-    "title": "Holiday Festival 2026",
-    "start": "2026-12-05T13:00:00-07:00",
-    "end": "2026-12-05T14:00:00-07:00",
-    "allDay": false,
-    "venue": "Macky Auditorium",
-    "venueKey": "macky-auditorium",
-    "city": "Boulder",
-    "category": "festivals",
-    "tags": [
-      "festival"
-    ],
-    "size": "L",
-    "url": "https://calendar.colorado.edu/event/holiday-festival-2026",
-    "description": "Experience the sparkle and warmth of the season at CU Boulder’s Holiday Festival where twinkling lights, festive greenery and gorgeous music deliver one of Boulder’s most cherished winter traditions. Student ensembles, standout soloists and world-class faculty combine talents in a festive program...",
-    "sources": [
-      {
-        "name": "cu-presents",
-        "url": "https://calendar.colorado.edu/event/holiday-festival-2026",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "522b29ffeed5",
-    "title": "Frequent Flyers Aerial Dance Student Company presents Aerialology: An Atmospheric Adventure | Dec 4 – 5",
-    "start": "2026-12-05T14:00:00-07:00",
-    "end": "2026-12-05T15:30:00-07:00",
-    "allDay": false,
-    "venue": "Gordon Gamm Theater",
-    "venueKey": "gordon-gamm-theater",
-    "city": "Boulder",
-    "category": "performing-arts",
-    "tags": [
-      "dance"
-    ],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://thedairy.org/event/frequent-flyers-aerial-dancaerialology-an-atmospheric-adventure/2026-12-05/",
-    "description": "TICKETS “Every man has an atmosphere which is affecting every other.” Come experience a visually powerful interpretation of how our world’s changing atmosphere affects our planet and beyond through aerial dance! Frequent Flyers’ Aerial Dance Youth and Teen Student Companies, ages 8-18, showcase t...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/frequent-flyers-aerial-dancaerialology-an-atmospheric-adventure/2026-12-05/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "5c75422719c4",
-    "title": "Natural Highs Winter Craft Market",
-    "start": "2026-12-05T14:00:00-07:00",
-    "end": "2026-12-05T17:00:00-07:00",
-    "allDay": false,
-    "venue": "Museum of Boulder",
-    "venueKey": "museum-of-boulder",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://museumofboulder.org/events/natural-highs-winter-craft-market-3/",
-    "description": "Join Natural Highs at the Museum of Boulder for their Winter Craft Market on Saturday, December 5, from 2–5 PM! Shop handmade holiday gifts while supporting teens and people in recovery. Visitors can also enjoy a free Yerba Mate Herb Bar and free AcuWellness. Date: Saturday, December 5, 2026 Time...",
-    "sources": [
-      {
-        "name": "museum-of-boulder",
-        "url": "https://museumofboulder.org/events/natural-highs-winter-craft-market-3/",
-        "fetchedAt": "2026-11-16T07:20:28Z"
-      }
-    ]
-  },
-  {
-    "id": "9bfec10e499b",
-    "title": "Holiday Toy Making & Ice Skating Show",
-    "start": "2026-12-05T14:00:00-07:00",
-    "end": "2026-12-05T17:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Ice Pavilion",
-    "venueKey": "longmont-ice-pavilion",
-    "city": "Longmont",
-    "category": "sports",
-    "tags": [
-      "ice-skating",
-      "kids"
-    ],
-    "size": "M",
-    "url": "https://longmontcolorado.gov/event/holiday-toy-making-ice-skating-show/",
-    "description": "Longmont Lights is expanding into a series of special Saturday events. Find all things warm and cozy to do in Longmont. Head Downtown for DIY toy-making kits for kids & holiday markets, then stroll to Roosevelt Park for a free ice skating show! Visit the Holiday Central website for details. 2-4:3...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/holiday-toy-making-ice-skating-show/",
-        "fetchedAt": "2026-12-03T07:22:40Z"
-      }
-    ]
-  },
-  {
-    "id": "ebd767013bae",
-    "title": "SOLD OUT: Jigsaw Puzzle Competition",
-    "start": "2026-12-05T14:00:00-07:00",
-    "end": "2026-12-05T16:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/jigsaw-puzzle-competition-3/",
-    "description": "Teams of 2 people Library Meeting Rooms Registration required This program is in English Grab your puzzle buddy and compete to finish the 500-piece puzzle first! Teams of two people and 12 teams in total will get two hours to be the first to finish the puzzle or have the fewest remaining pieces w...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/jigsaw-puzzle-competition-3/",
-        "fetchedAt": "2026-12-03T07:22:40Z"
-      }
-    ]
-  },
-  {
-    "id": "897a645539bd",
-    "title": "The 11th Annual Holiday Show",
-    "start": "2026-12-05T15:00:00-07:00",
-    "end": "2026-12-05T17:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Museum",
-    "venueKey": "longmont-museum",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://longmontcolorado.gov/event/the-11th-annual-holiday-show/",
-    "description": "A Longmont tradition returns for its 11th year with seasonal favorites and a few surprises designed to warm your holiday heart. Enjoy Latin jazz from vocalist Paloma Rose and pianist Victor Mestas, classical and contemporary music from the 14-piece Sphere Ensemble, and lively, traditional Jewish...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/the-11th-annual-holiday-show/",
-        "fetchedAt": "2026-12-03T07:22:40Z"
-      }
-    ]
-  },
-  {
-    "id": "ca52cbfbd656",
-    "title": "End of the Year, Host Appreciation Dinner (MUST HOST IN 2026 AND INVITED)",
-    "start": "2026-12-05T15:00:00-07:00",
-    "end": "2026-12-05T22:00:00-07:00",
-    "allDay": false,
-    "venue": "628 N Beshear Ct",
-    "venueKey": "628-n-beshear-ct",
-    "city": "Erie",
-    "category": "food-drink",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/boulderwine/events/313660288/",
-    "description": "Hello Boulder Wine Meetupers (Meetupians?), We are once again hosting our End-of-Year Host Appreciation Dinner. This dinner is meant to recognize and thank the wonderful hosts who make this group what it is throughout the year. It’s also meant to encourage others to jump in and host events and be...",
-    "sources": [
-      {
-        "name": "meetup-boulderwine",
-        "url": "https://www.meetup.com/boulderwine/events/313660288/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "d98e7bea31fa",
-    "title": "Scottish Ceilidh",
-    "start": "2026-12-05T15:30:00-07:00",
-    "end": "2026-12-05T18:00:00-07:00",
-    "allDay": false,
-    "venue": "The Avalon",
-    "venueKey": "the-avalon",
-    "city": "Boulder",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://www.meetup.com/boulder-dance/events/317316579/",
-    "description": "Live music from Rodney Sauer and Cara Wilson. All dances will be called by K. Horne. (Pay in [advance](https://www.zeffy.com/en-US/ticketing/ceilidh-december-2026-co-hosted-by-scdc) or at the door) No partner or experience needed. Wear comfy scuff free shoes and bring a water bottle. Dance is in...",
-    "sources": [
-      {
-        "name": "meetup-boulder-dance",
-        "url": "https://www.meetup.com/boulder-dance/events/317316579/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "867a1723f6e7",
-    "title": "Goddess Gala",
-    "start": "2026-12-05T17:00:00-07:00",
-    "end": "2026-12-05T20:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [
-      "fundraiser"
-    ],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/goddess-gala/",
-    "description": "The Goddess Gala will highlight goddesses big and small (musicians, comics, poets/writers, and dancers). Each performer (and attendees who wish to dress up as well) will come dressed as their true goddess selves. There will be a potluck at 5:00 and the show 6:00-8:00ish. There will be a woman-own...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/goddess-gala/",
-        "fetchedAt": "2026-11-29T07:12:32Z"
-      }
-    ]
-  },
-  {
-    "id": "376ac059bbb8",
-    "title": "NAZA: A Window Into Systems of Mass Killing | Dec. 2 – 6",
-    "start": "2026-12-05T17:30:00-07:00",
-    "end": "2026-12-05T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-05/",
-    "description": "TICKETS In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them. “It’s also a reminder of the singular power of eyewitness testimony and how the act...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-05/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "87cd06618167",
-    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
-    "start": "2026-12-05T19:00:00-07:00",
-    "end": "2026-12-05T21:00:00-07:00",
-    "allDay": false,
-    "venue": "Grace Gamm Theatre",
-    "venueKey": "grace-gamm-theatre",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-05/",
-    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-05/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "f38750099ba3",
-    "title": "The Upstart Crow Theatre Company: Harvey | Dec. 3 – 13, 2026",
-    "start": "2026-12-05T19:00:00-07:00",
-    "end": "2026-12-05T21:00:00-07:00",
-    "allDay": false,
-    "venue": "Carsen Theater",
-    "venueKey": "carsen-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/upstart-harvey/2026-12-05/",
-    "description": "TICKETS Meet Elwood P. Dowd: a kind, easygoing gentleman with an unusual best friend. His name is Harvey, and he happens to be a 6-foot-3½-inch invisible rabbit. Elwood is perfectly content with this arrangement. His sister, Veta, is decidedly not. Desperate to preserve the family’s social standi...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/upstart-harvey/2026-12-05/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "8e4ae55759d5",
-    "title": "The Scout | Dec. 2 – 6",
-    "start": "2026-12-05T19:30:00-07:00",
-    "end": "2026-12-05T21:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-05/",
-    "description": "TICKETS A location scout is tasked with finding the perfect interiors for a television pilot. Over the course of a single day, she drives around New York City, interacting with strangers, taking photos of their cozy apartments and eclectic shops, while attempting to satisfy the demands of her err...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-05/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
     "id": "50530b88e9de",
     "title": "Sunday Morning Discussions: Volunteering",
     "start": "2026-12-06T09:00:00-07:00",
@@ -2305,6 +1550,31 @@
     ]
   },
   {
+    "id": "cacebcb8d63a",
+    "title": "Friends of the Longmont Library Book Sale (Members Only)",
+    "start": "2026-12-09T15:00:00-07:00",
+    "end": "2026-12-09T19:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-book-sale-members-only-4/",
+    "description": "Meet us in the Library’s lobby to browse titles of adult fiction and non-fiction, teen fiction and non-fiction, children’s books, vintage books, personal interests including cooking, gardening and DIY books; biographies and autobiographies; religion; and travel books. This is a members only day!...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-book-sale-members-only-4/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "16f584dafa56",
     "title": "Bitter Christmas | Dec 9 – 13",
     "start": "2026-12-09T16:30:00-07:00",
@@ -2326,6 +1596,50 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/bitter-christmas-dec-9-13/2026-12-09/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "ffb2eb059247",
+    "title": "IN PERSON Sustainability Advisory Board",
+    "start": "2026-12-09T16:30:00-07:00",
+    "end": "2026-12-09T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Civic Center",
+    "venueKey": "longmont-civic-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/in-person-sustainability-advisory-board-2/2026-12-09/",
+    "description": "The Sustainability Advisory Board meets the 3rd Wednesday of each month, January-November. In December, the Board will meet the 2nd Wednesday of the month. Click to visit the City’s Agenda Management Portal to search for more information regarding the Sustainability Advisory Board, including agen...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/in-person-sustainability-advisory-board-2/2026-12-09/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
+    "id": "489c96410759",
+    "title": "Teen Gaming Club",
+    "start": "2026-12-09T17:00:00-07:00",
+    "end": "2026-12-09T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/teen-gaming-club-9/2026-12-09/",
+    "description": "For 6th-12th graders Teen Room No registration necessary This program is in English Compete, cooperate and collaborate on our Nintendo Switch featuring a selection of games for 4-8 players. This program is generously supported by the Friends of the Longmont Library.",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/teen-gaming-club-9/2026-12-09/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },
@@ -2564,6 +1878,56 @@
     ]
   },
   {
+    "id": "1ffb8e32f0d4",
+    "title": "Friends of the Longmont Library Book Sale",
+    "start": "2026-12-10T09:00:00-07:00",
+    "end": "2026-12-10T19:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-foll-book-sale-3/",
+    "description": "Meet us in the Library’s lobby to browse titles of adult fiction and non-fiction, teen fiction and non-fiction, children’s books, vintage books, personal interests including cooking, gardening and DIY books; biographies and autobiographies; religion; and travel books. Become a Member The Friends...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-foll-book-sale-3/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
+    "id": "049ed005e7c3",
+    "title": "Discovery Days Art",
+    "start": "2026-12-10T09:15:00-07:00",
+    "end": "2026-12-10T14:15:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Museum",
+    "venueKey": "longmont-museum",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-10/",
+    "description": "75 per person non-members Fees are collected for all people ages 2 and up Discovery Days is an early childhood program for children ages 2 to 6 and their caregivers to have fun together with educational, hands-on art, music, and movement activities. When you attend Discovery Days with your child,...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-10/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "4f99317755f8",
     "title": "Fitness Walk Beginning at Foothills Community Park",
     "start": "2026-12-10T09:30:00-07:00",
@@ -2591,6 +1955,30 @@
     ]
   },
   {
+    "id": "27a5c437f382",
+    "title": "The Library @ the Longmont Senior Center",
+    "start": "2026-12-10T11:30:00-07:00",
+    "end": "2026-12-10T13:15:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Senior Center",
+    "venueKey": "longmont-senior-center",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/the-library-the-longmont-senior-center/",
+    "description": "Stop by the Longmont Library’s table every 4th Thursday of each month to sign up for a FREE Library card, check out materials and learn about all the FREE resources, services, programs and more the Library offers!",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/the-library-the-longmont-senior-center/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "76c7f0dc33e7",
     "title": "Weekly (not in town): Hall Ranch",
     "start": "2026-12-10T13:00:00-07:00",
@@ -2611,6 +1999,28 @@
         "name": "meetup-boulder-wilderness-hiking",
         "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317425103/",
         "fetchedAt": "2026-11-19T07:13:26Z"
+      }
+    ]
+  },
+  {
+    "id": "86bf264871bf",
+    "title": "Spanish-English Conversation Group",
+    "start": "2026-12-10T13:00:00-07:00",
+    "end": "2026-12-10T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/spanish-english-conversation-group/2026-12-10/",
+    "description": "Unquiet Study Area, upstairs No registration required This program is presented in English and Spanish This event happens weekly, every Thursday Practice Spanish or English conversation with others in an informal, conversational setting. We recommend attendees have at least an intermediate level...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/spanish-english-conversation-group/2026-12-10/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },
@@ -7219,6 +6629,31 @@
     ]
   },
   {
+    "id": "7de7f2e77217",
+    "title": "Livestreaming Workshop",
+    "start": "2026-12-29T17:30:00-07:00",
+    "end": "2026-12-29T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/livestreaming-workshop/",
+    "description": "Ready to start producing livestreams? Learn how to set up, run, and produce a livestream from beginning to end. This intensive workshops will teach you how livestreaming works, how to set up for a livestreaming production, what equipment and software you can use to livestream, and how to produce...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/livestreaming-workshop/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
+      }
+    ]
+  },
+  {
     "id": "82775ff38883",
     "title": "On a String | Dec 29 – Jan 3",
     "start": "2026-12-29T19:00:00-07:00",
@@ -8138,6 +7573,30 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/cinema-youth-advisory-board-movie-monday/2027-01-04/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "28d72745156e",
+    "title": "St. Vrain Greenway Morning Nature Walk",
+    "start": "2027-01-05T09:00:00-07:00",
+    "end": "2027-01-05T11:00:00-07:00",
+    "allDay": false,
+    "venue": "St. Vrain Greenway trailhead",
+    "venueKey": "st-vrain-greenway-trailhead",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/316623524/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/316623524/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },
@@ -14332,6 +13791,29 @@
         "name": "cu-presents",
         "url": "https://calendar.colorado.edu/event/student-recitals-in-february-undergraduate-masters-and-doctoral-musician-recitals",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "db3b42fb19a1",
+    "title": "Scottish Ceilidh",
+    "start": "2027-02-27T16:00:00-07:00",
+    "end": "2027-02-27T18:15:00-07:00",
+    "allDay": false,
+    "venue": "The Avalon",
+    "venueKey": "the-avalon",
+    "city": "Boulder",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-dance/events/317316691/",
+    "description": "Live music and all dances will be called. Tango Studio at the Avalon. (Pay in [advance](https://www.zeffy.com/en-US/ticketing/ceilidh-february-co-hosted-by-scdc) or at the door) No partner or experience needed. Wear comfy scuff free shoes and bring a water bottle. [St Andrew Society Colorado ceil...",
+    "sources": [
+      {
+        "name": "meetup-boulder-dance",
+        "url": "https://www.meetup.com/boulder-dance/events/317316691/",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },
@@ -23806,6 +23288,30 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
         "fetchedAt": "2026-12-05T07:12:04Z"
+      }
+    ]
+  },
+  {
+    "id": "b588d20eb9ce",
+    "title": "Baby Storytime",
+    "start": "2027-06-15T10:30:00-06:00",
+    "end": "2027-06-15T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
+    "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
+        "fetchedAt": "2026-12-06T07:12:01Z"
       }
     ]
   },
