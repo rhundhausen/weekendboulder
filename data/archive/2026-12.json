@@ -72,6 +72,31 @@
     ]
   },
   {
+    "id": "425d84db022d",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-12-01T09:30:00-07:00",
+    "end": "2026-12-01T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605864",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills allowing them to participate with the storytellers and the othe...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605864",
+        "fetchedAt": "2026-12-07T07:16:39Z"
+      }
+    ]
+  },
+  {
     "id": "bb50090d70e5",
     "title": "Toddler Storytime",
     "start": "2026-12-01T10:00:00-07:00",
@@ -3116,6 +3141,379 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-05/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "50530b88e9de",
+    "title": "Sunday Morning Discussions: Volunteering",
+    "start": "2026-12-06T09:00:00-07:00",
+    "end": "2026-12-06T11:00:00-07:00",
+    "allDay": false,
+    "venue": "East Simpson Coffee Company",
+    "venueKey": "east-simpson-coffee-company",
+    "city": "Lafayette",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nocomustachians/events/317571958/",
+    "description": "One of the nice things about financial independence is having more freedom to decide how to spend our time. Volunteering is one way to put some of that time to good use, but finding something that's fulfilling and uses our interests or skills isn't always easy. Let's get together and talk about o...",
+    "sources": [
+      {
+        "name": "meetup-nocomustachians",
+        "url": "https://www.meetup.com/nocomustachians/events/317571958/",
+        "fetchedAt": "2026-11-25T07:14:39Z"
+      }
+    ]
+  },
+  {
+    "id": "9258d60cbeaf",
+    "title": "Boulder County Farmers Market Winter Market",
+    "start": "2026-12-06T09:00:00-07:00",
+    "end": "2026-12-06T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Exhibit Building",
+    "venueKey": "exhibit-building",
+    "city": "Longmont",
+    "category": "markets-shopping",
+    "tags": [
+      "farmers-market"
+    ],
+    "size": "M",
+    "url": "https://bouldercounty.gov/event/boulder-county-farmers-market-winter-market-4/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/boulder-county-farmers-market-winter-market-4/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "cbdeff628536",
+    "title": "Front Range Agility Club NADAC Dog Agility",
+    "start": "2026-12-06T09:30:00-07:00",
+    "end": "2026-12-06T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Indoor Arena",
+    "venueKey": "indoor-arena",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/front-range-agility-club-nadac-dog-agility-3/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/front-range-agility-club-nadac-dog-agility-3/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "570d307dc821",
+    "title": "Lyons Holiday Artisan Market",
+    "start": "2026-12-06T10:00:00-07:00",
+    "end": "2026-12-06T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Town of Lyons",
+    "venueKey": "town-of-lyons",
+    "city": "Lyons",
+    "category": "markets-shopping",
+    "tags": [
+      "makers-market"
+    ],
+    "size": "M",
+    "url": "https://townoflyons.com/Calendar.aspx?EID=6738",
+    "sources": [
+      {
+        "name": "town-of-lyons",
+        "url": "https://townoflyons.com/Calendar.aspx?EID=6738",
+        "fetchedAt": "2026-12-01T07:22:52Z"
+      }
+    ]
+  },
+  {
+    "id": "f91bfa015b35",
+    "title": "Wreath Making Class",
+    "start": "2026-12-06T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua Community House",
+    "venueKey": "chautauqua-community-house",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "costTier": "$$$",
+    "url": "https://www.chautauqua.com/event/wreath-making-class/",
+    "description": "Celebrate the season at Chautauqua for a festive, fresh evergreen wreath workshop! In this hands-on experience with Ladybird Poppy Floral and Chautauqua, you’ll learn how to create a beautiful, fragrant 22″ holiday wreath to take home and enjoy throughout the season. Perfect for hanging indoors o...",
+    "sources": [
+      {
+        "name": "colorado-chautauqua",
+        "url": "https://www.chautauqua.com/event/wreath-making-class/",
+        "fetchedAt": "2026-11-24T07:14:12Z"
+      }
+    ]
+  },
+  {
+    "id": "f15c3e0bf5e7",
+    "title": "MAD LIBrarians",
+    "start": "2026-12-06T11:00:00-07:00",
+    "end": "2026-12-06T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Dairy Arts Center",
+    "venueKey": "dairy-arts-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://thedairy.org/event/mad-librarians/2026-12-06/",
+    "description": "TICKETS Watch top-notch improvisers light up the stage, while your kids’ faces light up! At each one-of-a-kind show, kids in the audience make up new book titles and then the MAD LIBrarians hilariously off-the-cuff stories to go with the kids’ titles. A free craft starts at the listed show time o...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/mad-librarians/2026-12-06/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "35512e73b52b",
+    "title": "NAZA: A Window Into Systems of Mass Killing | Dec. 2 – 6",
+    "start": "2026-12-06T12:00:00-07:00",
+    "end": "2026-12-06T13:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-06/1/",
+    "description": "TICKETS In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them. “It’s also a reminder of the singular power of eyewitness testimony and how the act...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/naza-a-window-into-systems-of-mass-killing-dec-2-6/2026-12-06/1/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "940a36aeea3a",
+    "title": "Friends Holiday Sale",
+    "start": "2026-12-06T13:00:00-07:00",
+    "end": "2026-12-06T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DecSale2026",
+    "description": "Support literacy and the Library at the Friends Holiday Sale, held during Library hours. If you would like to donate any holiday-themed fiction or nonfiction books in good condition, DVDs, gift items, and puzzles with all parts, your donations are appreciated. All proceeds are used to support lit...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DecSale2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ],
+    "costTier": "$"
+  },
+  {
+    "id": "39a19a3fcee6",
+    "title": "The Upstart Crow Theatre Company: Harvey | Dec. 3 – 13, 2026",
+    "start": "2026-12-06T14:00:00-07:00",
+    "end": "2026-12-06T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/upstart-harvey/2026-12-06/",
+    "description": "TICKETS Meet Elwood P. Dowd: a kind, easygoing gentleman with an unusual best friend. His name is Harvey, and he happens to be a 6-foot-3½-inch invisible rabbit. Elwood is perfectly content with this arrangement. His sister, Veta, is decidedly not. Desperate to preserve the family’s social standi...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/upstart-harvey/2026-12-06/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "ca4ed8ebfce5",
+    "title": "The Scout | Dec. 2 – 6",
+    "start": "2026-12-06T14:00:00-07:00",
+    "end": "2026-12-06T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-06/",
+    "description": "TICKETS A location scout is tasked with finding the perfect interiors for a television pilot. Over the course of a single day, she drives around New York City, interacting with strangers, taking photos of their cozy apartments and eclectic shops, while attempting to satisfy the demands of her err...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-scout-dec-2-6/2026-12-06/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "cc098ce112e2",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-06T14:00:00-07:00",
+    "end": "2026-12-06T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-06/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-06/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "eaee51bd92ae",
+    "title": "Writers Who Read: What We Can Know - Ian McEwan",
+    "start": "2026-12-06T14:30:00-07:00",
+    "end": "2026-12-06T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Boulder Public Library",
+    "venueKey": "boulder-public-library",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/315043048/",
+    "description": "December's hybrid meeting—IN PERSON at the Boulder Library Main Branch second floor Arapahoe Meeting Room & ONLINE (see link when you register)—is What We Can Know by Ian McEwan (UK, 2025) on Sunday starting at 2:30 pm (for 2 hours). McEwan's novel begins out the other side of climate change, in...",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/315043048/",
+        "fetchedAt": "2026-11-17T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "8d9d9ba1053b",
+    "title": "Lotería Mexicana",
+    "start": "2026-12-06T15:00:00-07:00",
+    "end": "2026-12-06T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/loteria-mexicana-8/",
+    "description": "Library Meeting Rooms No registration required This program is in English and Spanish Come with your whole family to play Loteria Mexicana! Prizes include bilingual books and little giveaways from local Mexican markets. This program is bilingual and family-friendly – all ages are welcome! You do...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/loteria-mexicana-8/",
+        "fetchedAt": "2026-12-03T07:22:40Z"
+      }
+    ]
+  },
+  {
+    "id": "4ab05cb828e1",
+    "title": "Holiday Festival 2026",
+    "start": "2026-12-06T16:00:00-07:00",
+    "end": "2026-12-06T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Macky Auditorium",
+    "venueKey": "macky-auditorium",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://calendar.colorado.edu/event/holiday-festival-2026",
+    "description": "Experience the sparkle and warmth of the season at CU Boulder’s Holiday Festival where twinkling lights, festive greenery and gorgeous music deliver one of Boulder’s most cherished winter traditions. Student ensembles, standout soloists and world-class faculty combine talents in a festive program...",
+    "sources": [
+      {
+        "name": "cu-presents",
+        "url": "https://calendar.colorado.edu/event/holiday-festival-2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "c1d900ad2a79",
+    "title": "Talking to the Sun: A Film Screening and School Garden Fundraiser",
+    "start": "2026-12-06T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua Community House",
+    "venueKey": "chautauqua-community-house",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film",
+      "fundraiser"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.chautauqua.com/event/talking-to-the-sun-fundraiser/",
+    "description": "Join us for a happy hour and documentary screening followed by a panel discussion with filmmaker Megan Sweeney and film star Farmer Frank. About the Film Talking to the Sun is a 20-minute documentary that invites us into the world of Frank, an organic farmer who cares deeply for his small corner...",
+    "sources": [
+      {
+        "name": "colorado-chautauqua",
+        "url": "https://www.chautauqua.com/event/talking-to-the-sun-fundraiser/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3a0061b8431d",
+    "title": "Int/Adv Swing Dance lessons in time for the Holiday Balls!",
+    "start": "2026-12-06T17:30:00-07:00",
+    "end": "2026-12-06T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Avalon Ballroom",
+    "venueKey": "the-avalon-ballroom",
+    "city": "Boulder",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.meetup.com/boulder-dance/events/317638893/",
+    "description": "Come take these Int/Adv, 6-count, East Coast Swing Dance classes at the Avalon Ballroom in time for the Holiday Balls! Learn new moves, practice what you know, or polish your style, with this progressive, 3-week, Int/Adv 6-count East Coast Swing class that starts on Sun Dec 6th at 5:30 pm in the...",
+    "sources": [
+      {
+        "name": "meetup-boulder-dance",
+        "url": "https://www.meetup.com/boulder-dance/events/317638893/",
+        "fetchedAt": "2026-11-30T07:17:42Z"
       }
     ]
   }

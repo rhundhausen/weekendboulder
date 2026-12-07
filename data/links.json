@@ -1623,7 +1623,7 @@
     "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-29T07:16:05Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJan-May2027": {
@@ -2638,6 +2638,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-01T07:26:56Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/make-it-better/2026-12-10/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/mental-wellness-activities-with-clinica-family-health-sensory-jars/": {
@@ -3858,6 +3864,12 @@
       "checkedAt": "2026-11-30T07:21:45Z",
       "failures": 0
     },
+    "https://nederland.libcal.com/event/17983365": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
+      "failures": 0
+    },
     "https://nederland.libcal.com/event/17983374": {
       "verdict": "ok",
       "status": 200,
@@ -4860,6 +4872,12 @@
       "checkedAt": "2026-12-02T07:26:50Z",
       "failures": 0
     },
+    "https://thedairy.org/event/cinema-youth-advisory-board-movie-monday/2027-12-06/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
+      "failures": 0
+    },
     "https://thedairy.org/event/classics-with-jeffrey-kash-an-american-in-paris/": {
       "verdict": "ok",
       "status": 200,
@@ -4905,7 +4923,7 @@
     "https://thedairy.org/event/cu-boulder-2nd-year-creative-writing-mfa-reading/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-29T07:16:05Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://thedairy.org/event/dairy-comedy-in-the-boe-2/": {
@@ -5487,7 +5505,7 @@
     "https://thedairy.org/event/rewriting-the-wolf-canis-lupus-in-literature-and-film/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-29T07:16:05Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://thedairy.org/event/riot-a-subversive-rock-cabaret/2026-11-13/": {
@@ -5565,7 +5583,7 @@
     "https://thedairy.org/event/t2-dance-company-versatility-dance-festival/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-29T07:16:05Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://thedairy.org/event/the-history-of-concrete-november-19-23/2026-11-19/": {
@@ -6060,6 +6078,12 @@
       "checkedAt": "2026-11-28T07:16:40Z",
       "failures": 0
     },
+    "https://www.meetup.com/bdnewtech/events/317731060/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boulder-20s-30s-hiking-travel-local-activities/events/317464036/": {
       "verdict": "ok",
       "status": 200,
@@ -6132,6 +6156,12 @@
       "checkedAt": "2026-11-30T07:21:45Z",
       "failures": 0
     },
+    "https://www.meetup.com/boulder-bookaholics/events/317511107/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boulder-dance/events/315956650/": {
       "verdict": "ok",
       "status": 200,
@@ -6183,7 +6213,7 @@
     "https://www.meetup.com/boulder-dance/events/317316767/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-26T07:18:24Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-dance/events/317317431/": {
@@ -6207,7 +6237,7 @@
     "https://www.meetup.com/boulder-dance/events/317624171/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-29T07:16:05Z",
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-dance/events/317638893/": {
@@ -6526,6 +6556,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-04T07:17:46Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvyjcqbsb/": {
@@ -6904,6 +6940,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-03T07:26:51Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/northern-burbs-active-adults/events/317676134/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-07T07:20:03Z",
       "failures": 0
     },
     "https://www.meetup.com/rmaiig/events/316986284/": {
