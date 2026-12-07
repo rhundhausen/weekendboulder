@@ -303,7 +303,7 @@
       "status": "idea",
       "category": "community-civic",
       "url": "https://www.baselocal.com/co/longmont/events/",
-      "notes": "Area: Longmont. Likely adapter: scrape."
+      "notes": "Area: Longmont. Likely adapter: scrape. 2026-12-02: the list page carries about 100 schema.org Events inside an ItemList, which scrape jsonld does not unwrap (dry run found 0). An aggregator; not configured."
     },
     {
       "name": "meetup-beerandcameras",
@@ -536,7 +536,7 @@
       "status": "idea",
       "category": "learning-business",
       "url": "https://business.boulderchamber.com/events-calendar",
-      "notes": "Area: Boulder. Likely adapter: ics. The sister site WeekendBoise ruled out its counterpart (HTTP 403 Cloudflare challenge on GrowthZone chamber calendars). Recheck here."
+      "notes": "Area: Boulder. Likely adapter: ics. The sister site WeekendBoise ruled out its counterpart (HTTP 403 Cloudflare challenge on GrowthZone chamber calendars). Recheck here. 2026-12-02: business.boulderchamber.com answers HTTP 403 to the project User-Agent. Not retried."
     },
     {
       "displayName": "Boulder Chamber Orchestra",
@@ -1315,7 +1315,7 @@
       "status": "idea",
       "category": "learning-business",
       "url": "https://calendar.boulderlibrary.org",
-      "notes": "Area: Boulder. Likely adapter: ics. Covers: Boulder Public Library: BLDG 61 Makerspace; Boulder Public Library: Carnegie Library for Local History; Boulder Public Library: George F. Reynolds Library; Boulder Public Library: Gunbarrel Library; Boulder Public Library: Main Library (Canyon Theater); Boulder Public Library: Meadows Branch Library; Boulder Public Library: NoBo Library (Studio 24); Boulder Library Calendar Art Exhibits; Friends of the Boulder Public Library Book Sales."
+      "notes": "Area: Boulder. Likely adapter: ics. Covers: Boulder Public Library: BLDG 61 Makerspace; Boulder Public Library: Carnegie Library for Local History; Boulder Public Library: George F. Reynolds Library; Boulder Public Library: Gunbarrel Library; Boulder Public Library: Main Library (Canyon Theater); Boulder Public Library: Meadows Branch Library; Boulder Public Library: NoBo Library (Studio 24); Boulder Library Calendar Art Exhibits; Friends of the Boulder Public Library Book Sales. 2026-12-02: calendar.boulderlibrary.org is Communico, which has no adapter yet. The largest library in the area, so worth a communico adapter."
     },
     {
       "displayName": "Boulder Public Library Event Booklets (Issuu)",
@@ -2389,11 +2389,19 @@
       "notes": "Area: Boulder. Likely adapter: scrape."
     },
     {
+      "name": "cu-boulder-events",
       "displayName": "CU Boulder Events Calendar",
-      "status": "idea",
+      "status": "running",
       "category": "arts-culture",
-      "url": "https://calendar.colorado.edu/",
-      "notes": "Area: Boulder. Likely adapter: ics."
+      "url": "https://calendar.colorado.edu/calendar.ics?event_types[]=109989&event_types[]=115483&event_types[]=114461&event_types[]=109990",
+      "adapter": "ics",
+      "inferCategory": true,
+      "city": "Boulder",
+      "venue": "CU Boulder",
+      "venueKey": "cu-boulder",
+      "priority": 40,
+      "robotsChecked": "2026-12-02",
+      "notes": "Area: Boulder. Likely adapter: ics. 2026-12-02: calendar.colorado.edu (Localist) serves calendar.ics with event_types[] filters (types listed at /api/2/events/filters). The whole feed is about 2,000 events, mostly seminars, meetings, and exhibits listed once a day; this reads only Concert/Show, Festival, Film, and Tour (about 300: CU theatre, Imig recitals, Fiske Planetarium shows, Macky). Exhibits are left out because each day of an exhibit is its own event. Overlaps cu-presents, which keeps priority. Set running."
     },
     {
       "displayName": "CU Boulder Fall Powwow",
@@ -3230,12 +3238,21 @@
       "notes": "Area: Longmont. Likely adapter: meetup. 2026-11-13: https://www.meetup.com/finding-friends-past-fifty-longmont/events/ical/ answered HTTP 404; the group may be gone or renamed."
     },
     {
+      "name": "firehouse-art-center",
       "displayName": "Firehouse Art Center (Longmont)",
-      "status": "idea",
+      "status": "running",
       "category": "arts-culture",
-      "adapter": "scrape",
+      "adapter": "googlecalendar",
       "url": "https://firehouseart.org/",
-      "notes": "Area: Longmont. Likely adapter: scrape."
+      "calendarId": "r5a1ofr4s6d7mvuicgvq36l6tc@group.calendar.google.com",
+      "inferCategory": true,
+      "city": "Longmont",
+      "venue": "Firehouse Art Center",
+      "venueKey": "firehouse-art-center",
+      "priority": 20,
+      "excludeTitlePattern": "(?i)gallery hours|\\bmeeting\\b|\\bclosed\\b",
+      "robotsChecked": "2026-12-02",
+      "notes": "Area: Longmont. Likely adapter: scrape. 2026-12-02: the home page embeds a public Google Calendar (r5a1ofr4s6d7mvuicgvq36l6tc@group.calendar.google.com); the Calendar API returns about 130 upcoming. Gallery hours, closures, and meetings skipped by title, leaving classes, workshops, and First Friday openings. Set running."
     },
     {
       "displayName": "First Friday Art Walk (Boulder)",
@@ -4229,7 +4246,7 @@
       "status": "idea",
       "category": "community-civic",
       "url": "https://www.louisvillechamber.com",
-      "notes": "Area: Louisville. Likely adapter: scrape."
+      "notes": "Area: Louisville. Likely adapter: scrape. 2026-12-02: the calendar is GrowthZone at business.louisvillechamber.com/chambercalendar, not the /events/calendar/ path the chambermaster scrape mode reads. Needs that mode extended."
     },
     {
       "displayName": "Louisville City Council Meetings and Agendas",
@@ -5130,7 +5147,7 @@
       "status": "idea",
       "category": "learning-business",
       "url": "https://coloradolaw.enterprise.localist.com/",
-      "notes": "Area: Boulder. Likely adapter: ics."
+      "notes": "Area: Boulder. Likely adapter: ics. 2026-12-02: coloradolaw.enterprise.localist.com/calendar.ics works (183 events), but nearly all are internal law school items (faculty meetings, office hours, interview callbacks, a 63-day competition). Not configured."
     },
     {
       "displayName": "Silicon Flatirons Center Events",
@@ -5791,7 +5808,7 @@
       "status": "idea",
       "category": "community-civic",
       "url": "https://venunite.com/co/cities/longmont",
-      "notes": "Area: Longmont. Likely adapter: scrape."
+      "notes": "Area: Longmont. Likely adapter: scrape. 2026-12-02: the city page has schema.org Event data but scrape jsonld found 0 events (nested in a list). An aggregator; not configured."
     },
     {
       "displayName": "Very Nice Brewing Company",
