@@ -8748,6 +8748,30 @@
     ]
   },
   {
+    "id": "64ac9a849e66",
+    "title": "Dairy Comedy in the Boe",
+    "start": "2026-11-21T20:30:00-07:00",
+    "end": "2026-11-21T22:00:00-07:00",
+    "allDay": false,
+    "venue": "CU Boulder",
+    "venueKey": "cu-boulder",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://calendar.colorado.edu/event/dairy-comedy-in-the-boe-5623",
+    "description": "Headlining is Al Jackson, a Los Angeles-based stand-up comedian, writer, and television personality born and raised in Cleveland. He made an unconventional career transition from middle school teacher in Miami to nationally touring comedian, earning his breakthrough with a Comedy Central half-hou...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/dairy-comedy-in-the-boe-5623",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
     "id": "a740a57ac9d5",
     "title": "Grateful Dead on the Dome Liquid Sky show",
     "start": "2026-11-21T20:30:00-07:00",
@@ -11075,6 +11099,28 @@
       }
     ],
     "description": "This show has become more than a tradition; it is an annual invocation of the spirit of Joy, Gratitude, and Giving. Join Hazel and the band as they breathe soul into holiday classics as only they can, with a surprise or two along the way. One of the tightest and most versatile bands on the scene...."
+  },
+  {
+    "id": "faaa83876f72",
+    "title": "Hazel Miller and the Collective Holiday Spectacular",
+    "start": "2026-11-28T16:00:00-07:00",
+    "end": "2026-11-28T17:30:00-07:00",
+    "allDay": false,
+    "venue": "CU Boulder",
+    "venueKey": "cu-boulder",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/hazel-miller-and-the-collective-holiday-spectacular",
+    "description": "This show has become more than a tradition; it is an annual invocation of the spirit of Joy, Gratitude, and Giving. Join Hazel and the band as they breathe soul into holiday classics as only they can, with a surprise or two along the way. One of the tightest and most versatile bands on the scene....",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/hazel-miller-and-the-collective-holiday-spectacular",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
   },
   {
     "id": "1811f40278ad",
