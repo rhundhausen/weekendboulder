@@ -156,6 +156,20 @@
     "from": "manual",
     "checked": "2026-12-02"
   },
+  "caribou-ranch": {
+    "lat": 39.981772,
+    "lon": -105.5195666,
+    "address": "1521 CR 126, Nederland, CO 80466",
+    "from": "feed",
+    "checked": "2026-12-12"
+  },
+  "carolyn-holmberg-preserve-at-rock-creek-farm": {
+    "lat": 39.947028,
+    "lon": -105.10915,
+    "address": "2100 S. 104th St., Broomfield, CO 80020",
+    "from": "feed",
+    "checked": "2026-12-12"
+  },
   "carousel-of-happiness": {
     "lat": 39.960116,
     "lon": -105.510003,
@@ -492,6 +506,13 @@
     "address": "712 Main St, Longmont, CO 80501",
     "from": "manual",
     "checked": "2026-12-02"
+  },
+  "mud-lake": {
+    "lat": 39.979472,
+    "lon": -105.50781,
+    "address": "2034 County Rd 126, Nederland, CO 80466",
+    "from": "feed",
+    "checked": "2026-12-12"
   },
   "museum-of-boulder": {
     "lat": 40.019990349996,
