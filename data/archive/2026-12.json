@@ -1766,6 +1766,31 @@
     ]
   },
   {
+    "id": "242c08e5ea12",
+    "title": "Erie Family Storytime",
+    "start": "2026-12-03T16:15:00-07:00",
+    "end": "2026-12-03T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17606071",
+    "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17606071",
+        "fetchedAt": "2026-12-13T07:13:58Z"
+      }
+    ]
+  },
+  {
     "id": "1a07bbe54d2b",
     "title": "Holiday Open House at Callahan House",
     "start": "2026-12-03T16:30:00-07:00",
@@ -1810,6 +1835,28 @@
         "name": "meetup-boulder-writers-alliance-meetup",
         "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/316009927/",
         "fetchedAt": "2026-11-15T03:54:54Z"
+      }
+    ]
+  },
+  {
+    "id": "d34468876923",
+    "title": "Code Club",
+    "start": "2026-12-03T16:30:00-07:00",
+    "end": "2026-12-03T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/cc",
+    "description": "In Code Club, participants in grades 3 through 8 will explore beginner-friendly coding tools such as Scratch, Fiero Code, and more. Participants will collaborate with peers, build teamwork skills, and develop problem-solving and creative thinking through hands-on coding challenges. Sessions are h...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/cc",
+        "fetchedAt": "2026-12-13T07:13:58Z"
       }
     ]
   },
@@ -1950,6 +1997,28 @@
         "name": "colorado-chautauqua",
         "url": "https://www.chautauqua.com/event/humans-required/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "110f03d67665",
+    "title": "Adult Social Chess Club",
+    "start": "2026-12-03T18:15:00-07:00",
+    "end": "2026-12-03T19:45:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/asccae",
+    "description": "Adults are invited to participate in a social chess club here at the Erie Library! Beginners as well as those who want to improve their game, or competitive players looking for a good game. An instructor will be available to help participants at all levels. No registration is required. Drop in. F...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/asccae",
+        "fetchedAt": "2026-12-13T07:13:58Z"
       }
     ]
   },
@@ -2853,6 +2922,31 @@
     ]
   },
   {
+    "id": "19fad3d67ffc",
+    "title": "Adaptive Storytime",
+    "start": "2026-12-05T09:30:00-07:00",
+    "end": "2026-12-05T09:50:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/ecladaptive26",
+    "description": "is a space to foster the early literacy skills of neurodivergent children or children who benefit from multisensory approaches to learning. This smaller group event is designed to be welcoming for different abilties and needs. Adaptive Storytime incorporates movement, music, stories, sensory opti...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/ecladaptive26",
+        "fetchedAt": "2026-12-13T07:13:58Z"
+      }
+    ]
+  },
+  {
     "id": "f9e7f85ea210",
     "title": "Front Range Agility Club NADAC Dog Agility",
     "start": "2026-12-05T09:30:00-07:00",
@@ -2985,6 +3079,31 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsSept-Dec",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "133c34ea3885",
+    "title": "Erie Saturday Family Storytime",
+    "start": "2026-12-05T10:30:00-07:00",
+    "end": "2026-12-05T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/eclfamilysaturdayst26",
+    "description": "It's Saturday Family Storytime! Come read, talk, play, write and sing together. Kids 5 and under will enjoy great songs and stories and families will enjoy spending time together on the weekend! This event is first come, first seated and may fill to capacity, so please consider arriving early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/eclfamilysaturdayst26",
+        "fetchedAt": "2026-12-13T07:13:58Z"
       }
     ]
   },
@@ -3257,6 +3376,30 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/holiday-toy-making-ice-skating-show/",
         "fetchedAt": "2026-12-03T07:22:40Z"
+      }
+    ]
+  },
+  {
+    "id": "ac038a048d73",
+    "title": "DIY Gifts K-2nd Grade",
+    "start": "2026-12-05T14:00:00-07:00",
+    "end": "2026-12-05T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17616102",
+    "description": "Come make a variety of homemade gifts to give to your family, friends, or teachers! This program is for children who are in kindergarten - 2nd grade. Registration required.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17616102",
+        "fetchedAt": "2026-12-13T07:13:58Z"
       }
     ]
   },
@@ -6484,6 +6627,539 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/friday-night-weird-everything-is-terrible-holiday-special/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "ab7a22d7bf08",
+    "title": "Twin Peaks Dog Club Dog Agility Trials",
+    "start": "2026-12-12T08:30:00-07:00",
+    "end": "2026-12-12T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Indoor Arena",
+    "venueKey": "indoor-arena",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "2fd4063fdcce",
+    "title": "Friends of the Longmont Library Book Sale",
+    "start": "2026-12-12T09:00:00-07:00",
+    "end": "2026-12-12T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "markets-shopping",
+    "tags": [
+      "library-program",
+      "plant-sale"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-book-sale-15/",
+    "description": "Meet us in the Library’s lobby to browse titles of adult fiction and non-fiction, teen fiction and non-fiction, children’s books, vintage books, personal interests including cooking, gardening and DIY books; biographies and autobiographies; religion; and travel books. Become a Member The Friends...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/friends-of-the-longmont-library-book-sale-15/",
+        "fetchedAt": "2026-12-10T07:16:46Z"
+      }
+    ]
+  },
+  {
+    "id": "1741b9cfd020",
+    "title": "Discovery Days Art",
+    "start": "2026-12-12T09:15:00-07:00",
+    "end": "2026-12-12T14:15:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Museum",
+    "venueKey": "longmont-museum",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-12/",
+    "description": "75 per person non-members Fees are collected for all people ages 2 and up Discovery Days is an early childhood program for children ages 2 to 6 and their caregivers to have fun together with educational, hands-on art, music, and movement activities. When you attend Discovery Days with your child,...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/discovery-days-art-8/2026-12-12/",
+        "fetchedAt": "2026-12-10T07:16:46Z"
+      }
+    ]
+  },
+  {
+    "id": "d3ab8ef6ed94",
+    "title": "Almost-Winter Waneka Lake Loop",
+    "start": "2026-12-12T09:30:00-07:00",
+    "end": "2026-12-12T11:00:00-07:00",
+    "allDay": false,
+    "venue": "East Simpson Coffee Company",
+    "venueKey": "east-simpson-coffee-company",
+    "city": "Lafayette",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulderramblers/events/317547008/",
+    "description": "TYPE: Urban hike | PACE: Conversational | TERRAIN: Sidewalks, dirt trails | DISTANCE: approx. 4 miles | Walk Description: With winter on the horizon, there's nothing better than a brisk and warming walk from a super-cozy coffee shop to a beautiful viewpoint and back! Lafayette's [East Simpson Cof...",
+    "sources": [
+      {
+        "name": "meetup-boulderramblers",
+        "url": "https://www.meetup.com/boulderramblers/events/317547008/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      },
+      {
+        "name": "meetup-boulderwalks",
+        "url": "https://www.meetup.com/boulderramblers/events/317547008/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      }
+    ]
+  },
+  {
+    "id": "7fd1b86751b7",
+    "title": "Handcrafted Holiday Market",
+    "start": "2026-12-12T10:00:00-07:00",
+    "end": "2026-12-12T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Barn A",
+    "venueKey": "barn-a",
+    "city": "Longmont",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://bouldercounty.gov/event/handcrafted-holiday-market-5/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/handcrafted-holiday-market-5/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "bdc340134ef3",
+    "title": "Museum of Boulder Holiday Art Fair",
+    "start": "2026-12-12T10:00:00-07:00",
+    "end": "2026-12-12T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Museum of Boulder",
+    "venueKey": "museum-of-boulder",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "free-admission",
+      "museum"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://museumofboulder.org/events/museum-of-boulder-holiday-art-fair/2026-12-12/",
+    "description": "Saturday, December 12 & Sunday, December 13, 2026 | 10 AM – 4 PM FREE Admission Join the Museum of Boulder for our Holiday Art Fair on December 12 and 13! Shop a selection of original artwork, handmade goods, jewelry, unique gifts, and more from dozens of local artists and makers. While you’re he...",
+    "sources": [
+      {
+        "name": "museum-of-boulder",
+        "url": "https://museumofboulder.org/events/museum-of-boulder-holiday-art-fair/2026-12-12/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "dfce96dbc3ff",
+    "title": "Winterfest | Boulder Colorado",
+    "start": "2026-12-12T10:00:00-07:00",
+    "end": "2026-12-12T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua",
+    "venueKey": "chautauqua",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [
+      "family-friendly",
+      "free-admission",
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://www.chautauqua.com/event/winterfest-2026/",
+    "description": "[et_pb_section fb_built=”1″ disabled_on=”off|off|off” admin_label=”Hero” module_class=”event-hero” _builder_version=”4.24.2″ _module_preset=”default” background_color=”#e9e3d8″ background_enable_video_mp4=”off” custom_margin=”0px||0px||false|false” custom_padding=”0px||0px||false|false” global_co...",
+    "sources": [
+      {
+        "name": "colorado-chautauqua",
+        "url": "https://www.chautauqua.com/event/winterfest-2026/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "995f66abac96",
+    "title": "English Conversation Group",
+    "start": "2026-12-12T10:30:00-07:00",
+    "end": "2026-12-12T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-12/",
+    "description": "Unquiet Study Area, upstairs No registration required This program is presented in English This event happens weekly, every Saturday Practice English conversation with others in an informal, conversational setting. We recommend attendees have some previous English experience to effectively partic...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-12/",
+        "fetchedAt": "2026-12-10T07:16:46Z"
+      }
+    ]
+  },
+  {
+    "id": "dce3c2fffa6b",
+    "title": "Classics - Little House in the Big Woods and Little House on the Prairie",
+    "start": "2026-12-12T10:30:00-07:00",
+    "end": "2026-12-12T12:30:00-07:00",
+    "allDay": false,
+    "venue": "Boulder location to be determined",
+    "venueKey": "boulder-location-to-be-determined",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-bookaholics/events/313372947/",
+    "description": "This will be our yearly potluck and book exchange. Little House in the Big Woods Based on the real-life adventures of Laura Ingalls Wilder, Little House in the Big Woods is the first book in the award-winning Little House series, which has captivated generations of readers. This edition features...",
+    "sources": [
+      {
+        "name": "meetup-boulder-bookaholics",
+        "url": "https://www.meetup.com/boulder-bookaholics/events/313372947/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "e0c5d20f1dfc",
+    "title": "Saturday Storytime",
+    "start": "2026-12-12T10:30:00-07:00",
+    "end": "2026-12-12T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
+    "description": "Kids and caregivers - join us for stories, songs, and interactive fun perfect for all ages! Please check the Storytime sign in the Lobby for the most updated location information, and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b7d75c6f37b8",
+    "title": "All Ages Storytime: Saturday (in the Play Corner)",
+    "start": "2026-12-12T11:00:00-07:00",
+    "end": "2026-12-12T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "performing-arts",
+    "tags": [
+      "kids",
+      "library-program",
+      "theater"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-storytime-in-the-play-corner/2026-12-12/",
+    "description": "All ages welcome (ideal for birth-5) New location today: Children’s Play Corner No registration required This program is in English A 30-minute Saturday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes re...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-storytime-in-the-play-corner/2026-12-12/",
+        "fetchedAt": "2026-12-10T07:16:46Z"
+      }
+    ]
+  },
+  {
+    "id": "f328637bc0fe",
+    "title": "Conversations in English - Drop In",
+    "start": "2026-12-12T11:00:00-07:00",
+    "end": "2026-12-12T12:15:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
+    "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "f6a5506f61fa",
+    "title": "We Are Stars",
+    "start": "2026-12-12T13:00:00-07:00",
+    "end": "2026-12-12T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "family-friendly"
+    ],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/we-are-stars-9384",
+    "description": "narrated by Andy Serkis seeks to answer some of the biggest questions of all time. What are we made of? Where did it all come from? Explore the secrets of our cosmic chemistry, our explosive origins and connect life on Earth to the evolution of the Universe. A family-friendly film full of fun, ad...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/we-are-stars-9384",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "1f4361a164a0",
+    "title": "Superior Winter Festival 2026",
+    "start": "2026-12-12T14:00:00-07:00",
+    "end": "2026-12-12T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Downtown Superior on Main Street and Superior Drive",
+    "venueKey": "downtown-superior-on-main-street-and-superior-drive",
+    "city": "Superior",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "costTier": "$$$",
+    "url": "https://member.superiorchamber.com/events/details/superior-winter-festival-2026-16206",
+    "description": "2026 Superior Winter Festival Live Performances, Photos with Santa, Visits with Reindeer, Local Vendors, Hot Cocoa & Treats, Arts & Crafts, and more! Sponsorship Opportunities All sponsorship opportunities can be viewed here: https://www.superiorchamber. Deck out your booth in holiday style, and...",
+    "sources": [
+      {
+        "name": "superior-chamber",
+        "url": "https://member.superiorchamber.com/events/details/superior-winter-festival-2026-16206",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "770bc4f04ec4",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-12T14:00:00-07:00",
+    "end": "2026-12-12T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-12/1/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-12/1/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9d3d1da65afb",
+    "title": "The Upstart Crow Theatre Company: Harvey | Dec. 3 – 13, 2026",
+    "start": "2026-12-12T14:00:00-07:00",
+    "end": "2026-12-12T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/upstart-harvey/2026-12-12/1/",
+    "description": "TICKETS Meet Elwood P. Dowd: a kind, easygoing gentleman with an unusual best friend. His name is Harvey, and he happens to be a 6-foot-3½-inch invisible rabbit. Elwood is perfectly content with this arrangement. His sister, Veta, is decidedly not. Desperate to preserve the family’s social standi...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/upstart-harvey/2026-12-12/1/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "79a7adff4b58",
+    "title": "COmpass REsonance: SWEETER THAN ROSES with Taylor Raven and CORE",
+    "start": "2026-12-12T16:00:00-07:00",
+    "end": "2026-12-12T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/compass-resonance-sweeter-than-roses-with-taylor-raven-and-core/",
+    "description": "TICKETS Taylor Raven, mezzo-soprano enjoys a remarkable career performing as soloist internationally in the world’s great opera houses and with top symphony orchestras. She joins COmpass REsonance in a program showcasing Baroque virtuosity—in style, character, and technique. This program is emoti...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/compass-resonance-sweeter-than-roses-with-taylor-raven-and-core/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7a253896ce03",
+    "title": "Awake My Soul: The Story of the Sacred Harp | Dec 9 – 13",
+    "start": "2026-12-12T16:00:00-07:00",
+    "end": "2026-12-12T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-12/",
+    "description": "TICKETS This is the first feature documentary to explore the history, music, and traditions of Sacred Harp singing, the oldest distinctively American form of music. This haunting music has survived over 200 years tucked away from sight in the rural deep South and occurs mostly at community singin...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-12/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "07d92696ef4c",
+    "title": "Longmont Lights Holiday Parade",
+    "start": "2026-12-12T17:00:00-07:00",
+    "end": "2026-12-12T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Roosevelt Park",
+    "venueKey": "roosevelt-park",
+    "city": "Longmont",
+    "category": "holiday-seasonal",
+    "tags": [
+      "parade",
+      "santa"
+    ],
+    "size": "L",
+    "url": "https://longmontcolorado.gov/event/longmont-lights-holiday-parade-2/",
+    "description": "Cheer on the glowing parade floats, bands and dancers on Main Street. The Merry Memories parade, sponsored by NextLight, starts at 5pm on Saturday, Dec. 12. View the parade route. Be a part of the fun and showcase your organization in lights! All float entries are eligible for prizes. Visit our w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/longmont-lights-holiday-parade-2/",
+        "fetchedAt": "2026-12-10T07:16:46Z"
+      }
+    ]
+  },
+  {
+    "id": "625a8fa5ecbd",
+    "title": "Bitter Christmas | Dec 9 – 13",
+    "start": "2026-12-12T18:00:00-07:00",
+    "end": "2026-12-12T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/bitter-christmas-dec-9-13/2026-12-12/",
+    "description": "TICKETS Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfri...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/bitter-christmas-dec-9-13/2026-12-12/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d6395cf397ef",
+    "title": "Stars & Aurora of Winter",
+    "start": "2026-12-12T19:00:00-07:00",
+    "end": "2026-12-12T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/stars-aurora-of-winter",
+    "description": "Enjoy the breathtaking magic of Alaska's dazzling northern lights - the Aurora Borealis! The film, Above Alaska from the University of Alaska Anchorage, Planetarium & Visualization Theater, will take us on a musical journey across the peaceful frozen landscapes and snow-covered mountains of the f...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/stars-aurora-of-winter",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "3c5d4b1c5e35",
+    "title": "Dairy Comedy in The Boe",
+    "start": "2026-12-12T20:30:00-07:00",
+    "end": "2026-12-12T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/dairy-comedy-in-the-boe-2/",
+    "description": "TICKETS Veterinarian, comedian, and storyteller extraordinaire, Dr. Kevin Fitzgerald is a true renaissance man. Best known for his 10 seasons on Animal Planet’s Emergency Vets, Kevin has spent over 40 years practicing small animal medicine while performing stand-up alongside some of the biggest n...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/dairy-comedy-in-the-boe-2/",
+        "fetchedAt": "2026-11-14T07:11:53Z"
       }
     ]
   }
