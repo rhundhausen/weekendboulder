@@ -60,7 +60,7 @@
   "betasso-preserve-trailhead": {
     "address": "Betasso Road, Boulder, CO, Boulder, CO",
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "blue-sport-stable": {
     "lat": 39.951520342668,
@@ -78,7 +78,7 @@
   },
   "boulder-bookaholics": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "boulder-country-club": {
     "lat": 40.065384808949,
@@ -89,7 +89,7 @@
   },
   "boulder-county": {
     "from": "none",
-    "checked": "2026-11-29"
+    "checked": "2026-12-13"
   },
   "boulder-county-courthouse": {
     "lat": 40.01813179574,
@@ -125,7 +125,7 @@
   },
   "boulder-startups": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "boulder-theater": {
     "lat": 40.018806,
@@ -136,7 +136,7 @@
   },
   "boulder-university-womens-club": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "boulder-wilderness-hiking": {
     "from": "none",
@@ -184,6 +184,13 @@
     "from": "feed",
     "checked": "2026-11-24"
   },
+  "center-for-community": {
+    "lat": 40.0087511,
+    "lon": -105.2674507,
+    "address": "2249 Williard Drive, Boulder, CO 80309",
+    "from": "zip",
+    "checked": "2026-12-13"
+  },
   "chautauqua": {
     "lat": 40.000010724647,
     "lon": -105.281862182258,
@@ -209,7 +216,7 @@
     "lat": 40.1644594,
     "lon": -105.1005744,
     "from": "lookup",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "commissioners-hearing-room": {
     "lat": 40.018877,
@@ -232,12 +239,26 @@
     "from": "feed",
     "checked": "2026-11-24"
   },
+  "dairy-center-for-the-arts": {
+    "lat": 40.019995739204,
+    "lon": -105.260848023249,
+    "address": "2590 Walnut St, Boulder, CO 80302",
+    "from": "page",
+    "checked": "2026-12-13"
+  },
   "davidson-mesa-trailhead": {
     "lat": 39.978271,
     "lon": -105.166444,
     "address": "Davidson Mesa Trailhead, McCaslin Blvd, Louisville, CO 80027",
     "from": "manual",
     "checked": "2026-12-02"
+  },
+  "denver-performing-arts-complex": {
+    "lat": 39.745322765217,
+    "lon": -104.997281375947,
+    "address": "1000 14th Street #15, Denver, CO 80202",
+    "from": "page",
+    "checked": "2026-12-13"
   },
   "dog-house-music-studios": {
     "lat": 39.98413027446,
@@ -286,7 +307,7 @@
     "lat": 40.0375995,
     "lon": -105.052333,
     "from": "lookup",
-    "checked": "2026-11-29"
+    "checked": "2026-12-13"
   },
   "erie-ice-rink": {
     "lat": 40.050073,
@@ -308,6 +329,13 @@
     "address": "9595 Nelson Road, Longmont, CO 80501",
     "from": "feed",
     "checked": "2026-11-24"
+  },
+  "fiske-planetarium-and-science-center": {
+    "lat": 40.0035966,
+    "lon": -105.2635366,
+    "address": "2414 Regent Drive, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-13"
   },
   "foothills-community-park": {
     "lat": 40.0573451,
@@ -474,7 +502,14 @@
     "lat": 39.9911945,
     "lon": -105.1565218,
     "from": "lookup",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
+  },
+  "louisville-public-library": {
+    "lat": 39.977845736028,
+    "lon": -105.132018779905,
+    "address": "951 Spruce St, Louisville, CO 80027",
+    "from": "page",
+    "checked": "2026-12-13"
   },
   "macky-auditorium": {
     "lat": 40.0099895,
@@ -514,6 +549,10 @@
     "from": "feed",
     "checked": "2026-12-12"
   },
+  "muenzinger-auditorium": {
+    "from": "none",
+    "checked": "2026-12-13"
+  },
   "museum-of-boulder": {
     "lat": 40.019990349996,
     "lon": -105.280773024702,
@@ -546,7 +585,7 @@
     "lat": 40.007666,
     "lon": -105.247925,
     "from": "lookup",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "north-teller-farm-trailhead": {
     "lat": 40.040019,
@@ -754,7 +793,7 @@
   },
   "this-meeting-will-be-held-in-person-blue-sport-stable": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "town-of-lyons": {
     "from": "none",
@@ -794,11 +833,11 @@
   },
   "virtual-meeting": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "virtual-via-zoom": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-13"
   },
   "walden-ponds-wildlife-habitat": {
     "lat": 40.044004,
@@ -813,6 +852,13 @@
     "address": "7701 Flagstaff Rd, Boulder, CO 80302",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "west-age-well-center-for-older-adults": {
+    "lat": 40.013257902336,
+    "lon": -105.283218238816,
+    "address": "909 Arapahoe Rd., Boulder, CO 80306",
+    "from": "page",
+    "checked": "2026-12-13"
   },
   "wild-provisions-by-4-noses-brewing-company": {
     "lat": 40.024634369525,
