@@ -3981,6 +3981,30 @@
     ]
   },
   {
+    "id": "e9968dc68b5a",
+    "title": "\"New To You\" Kids Book Exchange",
+    "start": "2026-12-06T15:00:00-07:00",
+    "end": "2026-12-06T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17784105",
+    "description": "We're hosting a children's book exchange to get your family ready for cozy reading season. Bring up to ten gently used children's books per child to exchange for new to you reading material. The books might not be new, but they're new to you! Books will be accepted before the event starting on Mo...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17784105",
+        "fetchedAt": "2026-12-14T07:25:48Z"
+      }
+    ]
+  },
+  {
     "id": "4ab05cb828e1",
     "title": "Holiday Festival 2026",
     "start": "2026-12-06T16:00:00-07:00",
@@ -4102,6 +4126,28 @@
     ]
   },
   {
+    "id": "e86b0a9513f8",
+    "title": "Erie Twinkle Babies",
+    "start": "2026-12-07T09:30:00-07:00",
+    "end": "2026-12-07T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605792",
+    "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605792",
+        "fetchedAt": "2026-12-14T07:25:48Z"
+      }
+    ]
+  },
+  {
     "id": "a1646875a95c",
     "title": "Bilingual Storytime",
     "start": "2026-12-07T10:00:00-07:00",
@@ -4148,6 +4194,31 @@
         "name": "museum-of-boulder",
         "url": "https://museumofboulder.org/events/manitas-creativas-with-luna-cultura/2026-12-07/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3fe85cc08969",
+    "title": "Erie Family Storytime",
+    "start": "2026-12-07T10:30:00-07:00",
+    "end": "2026-12-07T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17605826",
+    "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17605826",
+        "fetchedAt": "2026-12-14T07:25:48Z"
       }
     ]
   },
@@ -7160,6 +7231,354 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/dairy-comedy-in-the-boe-2/",
         "fetchedAt": "2026-11-14T07:11:53Z"
+      }
+    ]
+  },
+  {
+    "id": "aedd5ff9a50d",
+    "title": "Twin Peaks Dog Club Dog Agility Trials",
+    "start": "2026-12-13T08:00:00-07:00",
+    "end": "2026-12-13T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Indoor Arena",
+    "venueKey": "indoor-arena",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials-2/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials-2/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "bfec9565699b",
+    "title": "Coffee Discussion at the FI Collective",
+    "start": "2026-12-13T09:00:00-07:00",
+    "end": "2026-12-13T11:00:00-07:00",
+    "allDay": false,
+    "venue": "MMM HQ Coworking",
+    "venueKey": "mmm-hq-coworking",
+    "city": "Longmont",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nocomustachians/events/317668336/",
+    "description": "You're signing up for a thoughtful discussion with like-minded people, we hope to see you there! If you are curious what will happen when you arrive.... We form a huge circle and ask that everyone introduces themselves and we invite you to offer a question for discussion. Following introductions,...",
+    "sources": [
+      {
+        "name": "meetup-nocomustachians",
+        "url": "https://www.meetup.com/nocomustachians/events/317668336/",
+        "fetchedAt": "2026-12-02T07:22:43Z"
+      }
+    ]
+  },
+  {
+    "id": "733cf1791e3b",
+    "title": "Museum of Boulder Holiday Art Fair",
+    "start": "2026-12-13T10:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Museum of Boulder",
+    "venueKey": "museum-of-boulder",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "free-admission",
+      "museum"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://museumofboulder.org/events/museum-of-boulder-holiday-art-fair/2026-12-13/",
+    "description": "Saturday, December 12 & Sunday, December 13, 2026 | 10 AM – 4 PM FREE Admission Join the Museum of Boulder for our Holiday Art Fair on December 12 and 13! Shop a selection of original artwork, handmade goods, jewelry, unique gifts, and more from dozens of local artists and makers. While you’re he...",
+    "sources": [
+      {
+        "name": "museum-of-boulder",
+        "url": "https://museumofboulder.org/events/museum-of-boulder-holiday-art-fair/2026-12-13/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "750d0b5084d0",
+    "title": "Handcrafted Holiday Market",
+    "start": "2026-12-13T10:00:00-07:00",
+    "end": "2026-12-13T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Barn A",
+    "venueKey": "barn-a",
+    "city": "Longmont",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-market"
+    ],
+    "size": "M",
+    "url": "https://bouldercounty.gov/event/handcrafted-holiday-market-6/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/handcrafted-holiday-market-6/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "f6ab032a34de",
+    "title": "Season of Light",
+    "start": "2026-12-13T13:00:00-07:00",
+    "end": "2026-12-13T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+    "description": "Light up the cold, dark season with a warm, bright holiday show! Season of Light explores the reasons humans are so fascinated with lighting up our lives during the December holiday season. It's an exploration of the astronomical meanings behind seasonal traditions, including the \"Star over Bethl...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "2a59b06b92dc",
+    "title": "Paws to Read - Drop In",
+    "start": "2026-12-13T13:30:00-07:00",
+    "end": "2026-12-13T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/event/15600045",
+    "description": "Kids ages 5-10 - Spend 15 minutes reading to a special therapy dog! They are cuddly, good listeners who would love to hear your stories. Learn more about The Alliance of Therapy Dogs at www.therapydogs.com.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/event/15600045",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "428c0ae361ad",
+    "title": "Awake My Soul: The Story of the Sacred Harp | Dec 9 – 13",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-13/",
+    "description": "TICKETS This is the first feature documentary to explore the history, music, and traditions of Sacred Harp singing, the oldest distinctively American form of music. This haunting music has survived over 200 years tucked away from sight in the rural deep South and occurs mostly at community singin...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/awake-my-soul-the-story-of-the-sacred-harp-dec-9-13/2026-12-13/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "605544d69424",
+    "title": "The Upstart Crow Theatre Company: Harvey | Dec. 3 – 13, 2026",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/upstart-harvey/2026-12-13/",
+    "description": "TICKETS Meet Elwood P. Dowd: a kind, easygoing gentleman with an unusual best friend. His name is Harvey, and he happens to be a 6-foot-3½-inch invisible rabbit. Elwood is perfectly content with this arrangement. His sister, Veta, is decidedly not. Desperate to preserve the family’s social standi...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/upstart-harvey/2026-12-13/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7167a4030aad",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-13/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-13/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "974546838c8e",
+    "title": "Make a Wreath with Uproot Florist",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://nederland.libcal.com/event/18059608",
+    "description": "Sunday, December 13th Uproot Make a Wreath Workshop: 2-4pm Talented area florists Caroline and Jesse from Uproot Florist in Nederland will lead participants through each step needed to create a stunning seasonal wreath. {Please pay here} or come into the Library in-person and pay at the front des...",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/18059608",
+        "fetchedAt": "2026-11-20T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "6c7d26284611",
+    "title": "Drifting North: The Arctic Pulse",
+    "start": "2026-12-13T14:30:00-07:00",
+    "end": "2026-12-13T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/drifting-north-the-arctic-pulse-7337",
+    "description": "Follow an international team of scientists from over twenty countries who embark on an epic year-long expedition to the Central Arctic.The Multidisciplinary Drifting Observatory for the Arctic Climate (MOSAiC) team froze the German Icebreaker R/V Polarstern into the sea ice for a year. For a year...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/drifting-north-the-arctic-pulse-7337",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "0ec05572e570",
+    "title": "Bitter Christmas | Dec 9 – 13",
+    "start": "2026-12-13T16:00:00-07:00",
+    "end": "2026-12-13T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/bitter-christmas-dec-9-13/2026-12-13/",
+    "description": "TICKETS Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfri...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/bitter-christmas-dec-9-13/2026-12-13/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "011d1a8bb37c",
+    "title": "Vitality [The Company]: VERVE – One Night Only",
+    "start": "2026-12-13T16:30:00-07:00",
+    "end": "2026-12-13T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [
+      "dance"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/vitality-the-company-verve-one-night-ony/",
+    "description": "TICKETS VERVE is a dynamic professional dance show that celebrates the power of movement through a fusion of diverse dance styles. Rooted in versatility and driven by raw energy, VERVE showcases the athleticism, artistry, and innovation of elite dancers performing at their peak. The show blurs ge...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/vitality-the-company-verve-one-night-ony/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "bac31bb189ea",
+    "title": "Members Only Holiday Potluck",
+    "start": "2026-12-13T17:00:00-07:00",
+    "end": "2026-12-13T20:00:00-07:00",
+    "allDay": false,
+    "venue": "North Boulder",
+    "venueKey": "north-boulder",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317371028/",
+    "description": "What: Holiday Party in North Boulder Who: BWA Members Date: 12/13 Time: 5-8 pm RSVP by 12/10 by using meetup. (Event to be set up.) The party's location will be sent on receipt of the RSVP. What to bring: Food/drink to share, to supplement BWA-sponsored provisions!",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317371028/",
+        "fetchedAt": "2026-11-20T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "faee6683deb8",
+    "title": "Holiday Potluck Cocktail Party",
+    "start": "2026-12-13T17:00:00-07:00",
+    "end": "2026-12-13T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Louisville",
+    "venueKey": "louisville",
+    "city": "Louisville",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317037441/",
+    "description": "Join us for an Hors d'oeurves Smorgasbord , Libations and Holiday Cheer. Like the summer picnic , this is for dues paying members only and one guest. (partner) Members attending will be assigned one of the following (let me know if you have a preference) 1. Beer 2. Wine 3. Dessert 4. Appetizer 5....",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317037441/",
+        "fetchedAt": "2026-11-24T07:14:12Z"
       }
     ]
   }
