@@ -1,33 +1,9 @@
 {
-  "asOf": "2026-12-14T07:00:00Z",
+  "asOf": "2026-12-15T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "e47f1e23d05c",
-          "title": "Updating and Tailoring Your Resume",
-          "start": "2026-12-14T13:00:00-07:00",
-          "end": "2026-12-14T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Virtual via Zoom",
-          "venueKey": "virtual-via-zoom",
-          "city": "Other",
-          "category": "learning-business",
-          "tags": [
-            "workshop"
-          ],
-          "size": "S",
-          "url": "https://bouldercounty.gov/event/updating-and-tailoring-your-resume-49/",
-          "description": "Updating and Tailoring Your Resume, Virtual workshop – 1.5 hours Learn what the current trends are in resume writing and how to tailor your resume to the position to get your resume noticed. To sign up for a workshop, go to Connecting Colorado to create an account, and click on Workshops. A link...",
-          "sources": [
-            {
-              "name": "boulder-county",
-              "url": "https://bouldercounty.gov/event/updating-and-tailoring-your-resume-49/",
-              "fetchedAt": "2026-11-17T07:13:48Z"
-            }
-          ]
-        },
         {
           "id": "1681a9afc986",
           "title": "Overcoming Difficult Work Histories",
@@ -2682,7 +2658,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2838,7 +2814,7 @@
       ]
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2860,189 +2836,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
               "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
-        {
-          "id": "d8827ecf0034",
-          "title": "Bilingual Storytime",
-          "start": "2026-12-14T10:00:00-07:00",
-          "end": "2026-12-14T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-14/",
-          "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-14/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "936398de2acf",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-12-14T10:30:00-07:00",
-          "end": "2026-12-14T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-30/2026-12-14/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-30/2026-12-14/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "936398de2acf",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-12-14T10:30:00-07:00",
-          "end": "2026-12-14T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-14/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-14/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "0056de534796",
-          "title": "Water Advisory Board",
-          "start": "2026-12-14T15:00:00-07:00",
-          "end": "2026-12-14T17:00:00-07:00",
-          "allDay": false,
-          "venue": "City of Longmont",
-          "venueKey": "city-of-longmont",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/water-advisory-board-10/",
-          "description": "The Water Advisory Board meetings are held in the Eagle Conference Room at 1100 South Sherman Street, Longmont, CO 80501. To attend, please contact Heather McIntyre, Recording Secretary, at heather.mcintyre@longmontcolorado.gov. Click to visit the City’s Agenda Management Portal to search for mor...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/water-advisory-board-10/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "888deee77341",
-          "title": "High School Group",
-          "start": "2026-12-14T16:00:00-07:00",
-          "end": "2026-12-14T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-14/",
-          "description": "In High School Group, you will build community by getting to know yourself and others. Whether you’re into creating, discovering new places, or just looking to try something different, this group is all about making meaningful connections and experiences and connections. The Zone opens: 3 pm Snac...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-14/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "bad92c1a0ba2",
-          "title": "Navigators",
-          "start": "2026-12-14T16:00:00-07:00",
-          "end": "2026-12-14T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-14/",
-          "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-14/",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "159f31341b8c",
-          "title": "Second Mondays Book Group",
-          "start": "2026-12-14T18:00:00-07:00",
-          "end": "2026-12-14T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/second-mondays-book-group/2026-12-14/",
-          "description": "We meet in person in the Meeting Room A/B The Second Mondays Book Group meets in-person in the Library Meeting Rooms on the first floor starting at 6 pm on the second Monday of each month, unless that day falls on a holiday. New participants are always encouraged to come to our book groups. Come...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/second-mondays-book-group/2026-12-14/",
-              "fetchedAt": "2026-12-11T07:15:58Z"
-            }
-          ]
-        },
-        {
-          "id": "4a0dd77b9bd6",
-          "title": "Drop-in Writers Group (for Adults)",
-          "start": "2026-12-14T18:00:00-07:00",
-          "end": "2026-12-14T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-14/",
-          "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-14/",
-              "fetchedAt": "2026-12-11T07:15:58Z"
             }
           ]
         },
@@ -3462,11 +3255,218 @@
               "fetchedAt": "2026-12-14T07:25:48Z"
             }
           ]
+        },
+        {
+          "id": "36329d83f718",
+          "title": "Deep Thoughts Philosophy Book Group (Virtual)",
+          "start": "2026-12-17T19:00:00-07:00",
+          "end": "2026-12-17T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/deep-thoughts-philosophy-book-group-virtual-15/2026-12-17/",
+          "description": "Everything you need for this month’s discussion is on this shared Google site We meet via Zoom every third Thursday of the month at the same time unless the Library is closed Open to adults and older teens aged 16+ This book group meets via Zoom and discusses a different classic work of philosoph...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/deep-thoughts-philosophy-book-group-virtual-15/2026-12-17/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "b1e6427401ab",
+          "title": "Winter Reading BINGO Begins",
+          "start": "2026-12-18T00:00:00-07:00",
+          "end": "2026-12-18T23:59:59-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "food-drink",
+          "tags": [
+            "bingo",
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/winter-reading-bingo-begins/",
+          "description": "This winter, join us for a fun and free way to read your way through the season with our Winter Reading BINGO program! Whether you’re an adult or a kid, this exciting challenge encourages you to explore new books, try different genres, and make time for reading—while earning fun prizes along the...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/winter-reading-bingo-begins/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "a140808c7973",
+          "title": "All Out League",
+          "start": "2026-12-18T04:00:00-07:00",
+          "end": "2026-12-18T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Youth Center",
+          "venueKey": "longmont-youth-center",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-18/",
+          "description": "(AOL) is a pro-diversity, anti-gang sports league for middle and high school students. AOL emphasizes sportsmanship, selflessness and new friendships. Sports include basketball, soccer, flag football, volleyball, ultimate Frisbee and many more. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-18/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "9e26817fc9de",
+          "title": "All Ages Storytime: Friday",
+          "start": "2026-12-18T10:00:00-07:00",
+          "end": "2026-12-18T10:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2026-12-18/",
+          "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Friday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adult...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2026-12-18/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "3f0fbc0c0fcc",
+          "title": "All Ages Stay & Play Friday",
+          "start": "2026-12-18T10:30:00-07:00",
+          "end": "2026-12-18T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2026-12-18/",
+          "description": "Library Meeting Rooms All ages (best for birth-4 years old) No registration required This program is presented in English Join us for open play for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Meet n...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2026-12-18/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "3641ad94f1c6",
+          "title": "Councilmember Alex Kalkhofer - Skyride 101",
+          "start": "2026-12-18T11:00:00-07:00",
+          "end": "2026-12-18T12:00:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://longmontcolorado.gov/event/councilmember-alex-kalkhofer-skyride-101/",
+          "description": "Curious about riding the new AL bus from Longmont to Denver International Airport? Join Councilmember Kalkhofer for Skyride 101, a hands-on session on how to plan your trip, pay your fare, and catch the bus with confidence. Bring your questions and learn how easy it can be to skip the airport par...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/councilmember-alex-kalkhofer-skyride-101/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "ecfb4d6d5f4d",
+          "title": "Council at the Parks with Councilmember Alex Kalkhofer",
+          "start": "2026-12-18T13:00:00-07:00",
+          "end": "2026-12-18T14:30:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-2/",
+          "description": "Stop by for an informal conversation with Councilmember Kalkhofer. Drop in anytime from 1 to 2:30 p.m. to share what’s on your mind. Open to all Longmont residents. Tuesday, Dec. 8: Garden Acres Park Friday, Dec. 18: Flanders Park Monday, Jan. 4: Hover Acres Park Thursday, Jan. 14: Pratt Park Tue...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-2/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "94d47e92bec9",
+          "title": "Art",
+          "start": "2026-12-18T15:00:00-07:00",
+          "end": "2026-12-18T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Youth Center",
+          "venueKey": "longmont-youth-center",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/art-2/2026-12-18/",
+          "description": "Come try a new art project on Monday afternoons with Lydia, a local art teacher and student therapist. Join us at the art table to relax, hang out, and get creative! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/art-2/2026-12-18/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "3068e9bf1484",
+          "title": "English Conversation Group",
+          "start": "2026-12-19T10:30:00-07:00",
+          "end": "2026-12-19T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-19/",
+          "description": "Unquiet Study Area, upstairs No registration required This program is presented in English This event happens weekly, every Saturday Practice English conversation with others in an informal, conversational setting. We recommend attendees have some previous English experience to effectively partic...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/english-conversation-group-2/2026-12-19/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "2109b950938d",
@@ -3789,287 +3789,43 @@
               "fetchedAt": "2026-12-02T07:22:43Z"
             }
           ]
+        },
+        {
+          "id": "43d9478f65c4",
+          "title": "Mary Chapin Carpenter with Kathleen Edwards",
+          "start": "2027-06-23T19:30:00-06:00",
+          "allDay": false,
+          "venue": "Chautauqua Auditorium",
+          "venueKey": "chautauqua-auditorium",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "L",
+          "costTier": "$$$",
+          "url": "https://www.chautauqua.com/event/mary-chapin-carpenter-2/",
+          "description": "Chautauqua Member Presale: Tuesday, December 15 at 10:00 AM Artist Presale: Wednesday, December 16 at 10:00 AM Z2 Presale: Thursday, December 17 at 10:00 AM Public Onsale: Friday, December 18 at 10:00 AM Presented by Z2 Entertainment Door time: 6:30 PM Show time: 7:30 PM Mary Chapin Carpenter Fiv...",
+          "location": {
+            "address": "100 Morning Glory Dr., Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "colorado-chautauqua",
+              "url": "https://www.chautauqua.com/event/mary-chapin-carpenter-2/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
         }
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "297960bb5512",
-          "title": "Overwintering strategies of flora and fauna - MRS guided walk",
-          "start": "2026-11-14T10:00:00-07:00",
-          "end": "2026-11-14T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Mountain Research Station",
-          "venueKey": "mountain-research-station",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/nov-14-2026-mrs-guided-walk",
-          "description": "Join MRS Director Scott Taylor and MRS Graduate Research Assistant Will Anderson for a guided walk at INSTAAR's Mountain Research Station (MRS). We will be looking for evidence of the varied overwintering strategies used by flora and fauna around the station. The winter is a brutal season at the...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/nov-14-2026-mrs-guided-walk",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "a209e955bceb",
-          "title": "Dance Against Progress: Episode 2 of 4",
-          "start": "2026-11-14T14:00:00-07:00",
-          "end": "2026-11-14T15:00:00-07:00",
-          "allDay": false,
-          "venue": "University Theatre",
-          "venueKey": "university-theatre",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-          "description": "Choreography by CU Students & Faculty Original choreography by dance students and faculty that collide research questions with Hip-Hop, contemporary, experimental and (insert style here). Transforming the performance space into a laboratory, these dances question long-hyphenated parentheticals th...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "b752856a447f",
-          "title": "Polyester and Pearls: A 1970s Songbook",
-          "start": "2026-11-14T14:00:00-07:00",
-          "end": "2026-11-14T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-          "description": "CU Boulder’s Musical Theatre students bring fresh energy to the unforgettable pop sound of the 1970s in an intimate, cabaret-style revue inspired by venues like New York’s legendary 54 Below. This one-act performance features songs by Burt Bacharach, the Carpenters, Carole King and other favorite...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "f9bf415980a4",
-          "title": "CAPCOM Go! The Apollo Story",
-          "start": "2026-11-14T14:30:00-07:00",
-          "end": "2026-11-14T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/capcom-go-the-apollo-story-3490",
-          "description": "More than 50 years ago, the first human walked on the moon… discover the story behind this historic moment which will inspire the next generation of explorers and dreamers. On July 20th 1969, 600 million people around the world gathered to witness a historic moment of human achievement broadcast...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/capcom-go-the-apollo-story-3490",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "6c64f2a78f6e",
-          "title": "Emergence: Exploring Quantum Technology Through Music and Dance",
-          "start": "2026-11-14T18:00:00-07:00",
-          "end": "2026-11-14T20:00:00-07:00",
-          "allDay": false,
-          "venue": "Boulder Public Library",
-          "venueKey": "boulder-public-library",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/emergence-exploring-quantum-technology-through-music-and-dance",
-          "description": "Curious about quantum? Don't miss Emergence: Exploring Quantum Technology Through Music and Dance—a multimedia performance designed to make quantum science accessible, relevant, and inspiring for all ages. Featuring a quantum physicist from NIST (as seen on NOVA!), musicians from Grande Orquesta...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/emergence-exploring-quantum-technology-through-music-and-dance",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "84b86ef9de31",
-          "title": "Trailblazers Film Festival 2026: Her Lens, Her Legacy",
-          "start": "2026-11-14T18:00:00-07:00",
-          "end": "2026-11-14T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Neptune Mountaineering",
-          "venueKey": "neptune-mountaineering",
-          "city": "Boulder",
-          "category": "festivals",
-          "tags": [
-            "festival",
-            "film"
-          ],
-          "size": "L",
-          "url": "https://calendar.colorado.edu/event/trailblazers-film-festival-2026-her-lens-her-legacy",
-          "description": "The 2026 Trailblazers Film Festival, Her Lens, Her Legacy, celebrates BIPOC women who are changing the narrative of who and how we see in the outdoors. CU Boulder Assistant Professor MG Evangelista will join the festival as a panelist.",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/trailblazers-film-festival-2026-her-lens-her-legacy",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "3d92a6c80d43",
-          "title": "Jazz Composers Orchestra: Locally Sourced",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/jazz-composers-orchestra-locally-sourced",
-          "description": "The inaugural performance of CU Boulder's Thompson Jazz Composers’ Orchestra presents an exciting program of original compositions and arrangements by the creative voices of the Thompson Jazz Studies Program. Directed by Assistant Professor of Jazz Studies Annie Booth, and featuring works by stud...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/jazz-composers-orchestra-locally-sourced",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "a209e955bceb",
-          "title": "Dance Against Progress: Episode 2 of 4",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "University Theatre",
-          "venueKey": "university-theatre",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-          "description": "Choreography by CU Students & Faculty Original choreography by dance students and faculty that collide research questions with Hip-Hop, contemporary, experimental and (insert style here). Transforming the performance space into a laboratory, these dances question long-hyphenated parentheticals th...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "a57296e015ce",
-          "title": "The 150 Project: A New Play Rooted in Student Stories",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Old Main",
-          "venueKey": "old-main",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/the-150-project-a-new-play-rooted-in-student-stories-7756",
-          "description": "In celebration of CU Boulder’s 150th anniversary, the Department of Theatre & Dance partners with the acclaimed Tectonic Theatre Project, creators of The Laramie Project, to premiere a new work rooted in student voices. Working with Tectonic artist Jimmy Maize, CU Boulder students will delve into...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/the-150-project-a-new-play-rooted-in-student-stories-7756",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "b752856a447f",
-          "title": "Polyester and Pearls: A 1970s Songbook",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-          "description": "CU Boulder’s Musical Theatre students bring fresh energy to the unforgettable pop sound of the 1970s in an intimate, cabaret-style revue inspired by venues like New York’s legendary 54 Below. This one-act performance features songs by Burt Bacharach, the Carpenters, Carole King and other favorite...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "88f56bca0a3c",
-          "title": "Odesza Laser and Liquid Sky show",
-          "start": "2026-11-14T20:30:00-07:00",
-          "end": "2026-11-14T21:30:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/copy-of-odesza-laser-and-liquid-sky-show",
-          "description": "Immerse yourself in a journey through the sonic evolution of Odesza spanning the past decade, as our dome engineers blend captivating liquid sky, laser and space visuals with the group's electrifying beats in real-time. Join us as we traverse through time and space with an ever-evolving playlist...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/copy-of-odesza-laser-and-liquid-sky-show",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "94cfeb1ef764",
-          "title": "John Summit Laser & Liquid Sky Show",
-          "start": "2026-11-14T22:00:00-07:00",
-          "end": "2026-11-14T23:00:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "learning-business",
-          "tags": [
-            "conference"
-          ],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/copy-of-john-summit-laser-liquid-sky-show",
-          "description": "A rising star in the electronic realm, known for his dynamic blends of house techno beats. His tracks are characterized by infectious rhythms and captivating melodies, drawing listeners onto the dance floor with their energetic vibes.",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/copy-of-john-summit-laser-liquid-sky-show",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
         {
           "id": "e804c7e87ef4",
           "title": "GBYO Fall Concert",
@@ -5536,6 +5292,28 @@
           ]
         },
         {
+          "id": "7c54f57b1b1f",
+          "title": "The Dark Side of the Moon Laser Spectacular",
+          "start": "2027-01-08T20:30:00-07:00",
+          "end": "2027-01-08T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+          "description": "Experience the Dark Side of the Moon like never before! This one of a kind laser show can only be seen here at Fiske Planetarium. Join us as we take you on a journey through the universe to the beat of the greatest album of all time. Soar through the cosmos as the eye popping lasers and booming g...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "c373f7a73bab",
           "title": "Drifting North: The Arctic Pulse",
           "start": "2027-01-09T14:30:00-07:00",
@@ -5600,6 +5378,28 @@
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/stars-aurora-of-winter",
               "fetchedAt": "2026-12-08T07:13:29Z"
+            }
+          ]
+        },
+        {
+          "id": "88cf1d28797e",
+          "title": "Classic Rock: Dome of Legends Laser & Liquid Sky show",
+          "start": "2027-01-09T20:30:00-07:00",
+          "end": "2027-01-09T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/classic-rock-dome-of-legends-laser-liquid-sky-show",
+          "description": "Journey through time and space with the legends of the early classic rock era. Featuring the iconic sounds of Led Zeppelin, Jimi Hendrix, Aerosmith, ZZ Top, Deep Purple, The Rolling Stones, Van Halen, and more. This laser and liquid sky experience transforms the dome into a cosmic concert. From s...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/classic-rock-dome-of-legends-laser-liquid-sky-show",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -5760,6 +5560,28 @@
           ]
         },
         {
+          "id": "ab5a6ffc37f8",
+          "title": "Flashback at Fiske A Laser Show for the Decades",
+          "start": "2027-01-15T20:30:00-07:00",
+          "end": "2027-01-15T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/flashback-at-fiske-a-laser-show-for-the-decades",
+          "description": "Take a journey through the decades guided by the iconic music of the times and all original laser work crafted by our dome wizards. This music show features hit songs spanning 50 years, from Fiske's open in 1975 to 2025.",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/flashback-at-fiske-a-laser-show-for-the-decades",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "9b2c534212b1",
           "title": "We Are Stars",
           "start": "2027-01-16T13:00:00-07:00",
@@ -5780,6 +5602,28 @@
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/we-are-stars-9384",
               "fetchedAt": "2026-12-08T07:13:29Z"
+            }
+          ]
+        },
+        {
+          "id": "ea086bf2b9cc",
+          "title": "Grateful Dead on the Dome Liquid Sky show",
+          "start": "2027-01-16T20:30:00-07:00",
+          "end": "2027-01-16T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/grateful-dead-on-the-dome-liquid-sky-show",
+          "description": "Did you see the Grateful Dead at Folsom Field in 1972? 1980? Wish you could have? Or, maybe you want to relive those days. Either way, join us at Fiske for our closest-to-home Grateful Dead show yet! We'll be playing the Dead's Folsom hits from 40+ years ago to mind-melting, trippy Liquid Sky vis...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/grateful-dead-on-the-dome-liquid-sky-show",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -5846,6 +5690,138 @@
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/faculty-tuesdays-jennifer-dedominici-mezzo-soprano-and-andrew-garland-baritone",
               "fetchedAt": "2026-12-08T07:13:29Z"
+            }
+          ]
+        },
+        {
+          "id": "4b25a427da58",
+          "title": "5000 Eyes: Mapping the Universe with DESI",
+          "start": "2027-01-29T19:00:00-07:00",
+          "end": "2027-01-29T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/5000-eyes-mapping-the-universe-with-desi-7193",
+          "description": "The Dark Energy Spectroscopic Instrument (DESI) is creating the most detailed map of our nearby universe. Installed on the Mayall telescope on Kitt Peak in Southern Arizona, DESI's 5000 independently operated robots can measure the light from thousands of galaxies at once. Join us as we explore t...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/5000-eyes-mapping-the-universe-with-desi-7193",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "ec9ed99c2f45",
+          "title": "The Dark Side of the Moon Laser Spectacular",
+          "start": "2027-01-29T20:30:00-07:00",
+          "end": "2027-01-29T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+          "description": "Experience the Dark Side of the Moon like never before! This one of a kind laser show can only be seen here at Fiske Planetarium. Join us as we take you on a journey through the universe to the beat of the greatest album of all time. Soar through the cosmos as the eye popping lasers and booming g...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "ceca5511e131",
+          "title": "Cosmic Mashups",
+          "start": "2027-01-30T19:00:00-07:00",
+          "end": "2027-01-30T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/cosmic-mashups",
+          "description": "Supermassive black holes are found in most galaxies and we're beginning to uncover how the merging of galaxies activate galactic centers. This engaging fulldome film was produced by Fiske Planetarium in collaboration with APS Professor, Dr. Julie Comerford and former graduate student Dr. Becky Ne...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/cosmic-mashups",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "b8f161c564b1",
+          "title": "The Dark Side of the Moon Laser Spectacular",
+          "start": "2027-01-30T20:30:00-07:00",
+          "end": "2027-01-30T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+          "description": "Experience the Dark Side of the Moon like never before! This one of a kind laser show can only be seen here at Fiske Planetarium. Join us as we take you on a journey through the universe to the beat of the greatest album of all time. Soar through the cosmos as the eye popping lasers and booming g...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/the-dark-side-of-the-moon-laser-spectacular",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "0e431baae98f",
+          "title": "Climate Change in Our Backyard",
+          "start": "2027-01-31T13:00:00-07:00",
+          "end": "2027-01-31T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/climate-change-in-our-backyard-1636",
+          "description": "As we develop a much larger picture about our Earth as a whole, we are coming to see it as a complex, interconnected, remarkable world, and one that humans have impacted directly. Explore the role of carbon dioxide in our atmosphere, the natural temperature variations that the Earth has experienc...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/climate-change-in-our-backyard-1636",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "3ec2c8307a5d",
+          "title": "Drifting North: The Arctic Pulse",
+          "start": "2027-01-31T14:30:00-07:00",
+          "end": "2027-01-31T15:30:00-07:00",
+          "allDay": false,
+          "venue": "Fiske Planetarium and Science Center",
+          "venueKey": "fiske-planetarium-and-science-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/drifting-north-the-arctic-pulse-7337",
+          "description": "Follow an international team of scientists from over twenty countries who embark on an epic year-long expedition to the Central Arctic.The Multidisciplinary Drifting Observatory for the Arctic Climate (MOSAiC) team froze the German Icebreaker R/V Polarstern into the sea ice for a year. For a year...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/drifting-north-the-arctic-pulse-7337",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -9975,142 +9951,8 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "a209e955bceb",
-          "title": "Dance Against Progress: Episode 2 of 4",
-          "start": "2026-11-14T14:00:00-07:00",
-          "end": "2026-11-14T15:00:00-07:00",
-          "allDay": false,
-          "venue": "University Theatre",
-          "venueKey": "university-theatre",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-          "description": "Choreography by CU Students & Faculty Original choreography by dance students and faculty that collide research questions with Hip-Hop, contemporary, experimental and (insert style here). Transforming the performance space into a laboratory, these dances question long-hyphenated parentheticals th...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "b752856a447f",
-          "title": "Polyester and Pearls: A 1970s Songbook",
-          "start": "2026-11-14T14:00:00-07:00",
-          "end": "2026-11-14T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-          "description": "CU Boulder’s Musical Theatre students bring fresh energy to the unforgettable pop sound of the 1970s in an intimate, cabaret-style revue inspired by venues like New York’s legendary 54 Below. This one-act performance features songs by Burt Bacharach, the Carpenters, Carole King and other favorite...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "3d92a6c80d43",
-          "title": "Jazz Composers Orchestra: Locally Sourced",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "symphony"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/jazz-composers-orchestra-locally-sourced",
-          "description": "The inaugural performance of CU Boulder's Thompson Jazz Composers’ Orchestra presents an exciting program of original compositions and arrangements by the creative voices of the Thompson Jazz Studies Program. Directed by Assistant Professor of Jazz Studies Annie Booth, and featuring works by stud...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/jazz-composers-orchestra-locally-sourced",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "a209e955bceb",
-          "title": "Dance Against Progress: Episode 2 of 4",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "University Theatre",
-          "venueKey": "university-theatre",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-          "description": "Choreography by CU Students & Faculty Original choreography by dance students and faculty that collide research questions with Hip-Hop, contemporary, experimental and (insert style here). Transforming the performance space into a laboratory, these dances question long-hyphenated parentheticals th...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/dance-against-progress-episode-2-of-4",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "a57296e015ce",
-          "title": "The 150 Project: A New Play Rooted in Student Stories",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Old Main",
-          "venueKey": "old-main",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/the-150-project-a-new-play-rooted-in-student-stories-7756",
-          "description": "In celebration of CU Boulder’s 150th anniversary, the Department of Theatre & Dance partners with the acclaimed Tectonic Theatre Project, creators of The Laramie Project, to premiere a new work rooted in student voices. Working with Tectonic artist Jimmy Maize, CU Boulder students will delve into...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/the-150-project-a-new-play-rooted-in-student-stories-7756",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "b752856a447f",
-          "title": "Polyester and Pearls: A 1970s Songbook",
-          "start": "2026-11-14T19:30:00-07:00",
-          "end": "2026-11-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-          "description": "CU Boulder’s Musical Theatre students bring fresh energy to the unforgettable pop sound of the 1970s in an intimate, cabaret-style revue inspired by venues like New York’s legendary 54 Below. This one-act performance features songs by Burt Bacharach, the Carpenters, Carole King and other favorite...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/polyester-and-pearls-a-1970s-songbook",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "6c13f58c83d8",
           "title": "Polyester and Pearls: A 1970s Songbook",
@@ -14444,96 +14286,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "45d23619effd",
-          "title": "BOCO Flamenco presents Flamenco Jazz Alicia Camiña",
-          "start": "2026-12-14T18:00:00-07:00",
-          "end": "2026-12-14T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Gordon Gamm Theater",
-          "venueKey": "gordon-gamm-theater",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/boco-flamenco-presents-flamenco-jazz-alicia-camina/",
-          "description": "TICKETS Saxophonist, composer, producer, and Selmer artist Alicia Camiña Ginés is one of the standout voices in contemporary jazz, known for her singular fusion with flamenco. Born in Seville in 1997, she took up the saxophone at age seven and went on to study at the Conservatorio Superior de Mús...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boco-flamenco-presents-flamenco-jazz-alicia-camina/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "3d56f0e65ad7",
-          "title": "Cinema Classics with Jeffrey Kash: Little Women",
-          "start": "2026-12-14T19:00:00-07:00",
-          "end": "2026-12-14T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/cinema-classics-with-jeffrey-kash-little-women/",
-          "description": "TICKETS Of the many screen adaptations of this Louisa May Alcott classic, this was not the first, as there were to silent versions from 1917 and 1918. But this version is considered very faithful to the original, and Katharine Hepburn’s portrayal of Jo has been widely praised. The film was nomina...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/cinema-classics-with-jeffrey-kash-little-women/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "b11e7c545796",
-          "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
-          "start": "2026-12-14T19:00:00-07:00",
-          "end": "2026-12-14T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Grace Gamm Theatre",
-          "venueKey": "grace-gamm-theatre",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-14/",
-          "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-14/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "e806336e5e5b",
           "title": "Paper Tiger | Dec 16 – 20",
@@ -14917,8 +14671,8 @@
           ]
         },
         {
-          "id": "1202cd490925",
-          "title": "Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+          "id": "11b35013a34e",
+          "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
           "start": "2026-12-19T14:00:00-07:00",
           "end": "2026-12-19T16:00:00-07:00",
           "allDay": false,
@@ -14932,7 +14686,7 @@
           "size": "M",
           "costTier": "$$",
           "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-19/",
-          "description": "TICKETS A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, storytelling, and seasonal traditions. The stirring sound of bagpipes, spirited fiddling, Highland dancing, and...",
+          "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
           "location": {
             "lat": 40.0193115,
             "lon": -105.261067,
@@ -14942,7 +14696,7 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-19/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -15121,6 +14875,36 @@
           ]
         },
         {
+          "id": "61569a0a502a",
+          "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+          "start": "2026-12-20T14:00:00-07:00",
+          "end": "2026-12-20T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
+          "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "e2de4aa31dbf",
           "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
           "start": "2026-12-20T14:00:00-07:00",
@@ -15144,36 +14928,6 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-20/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "f3dea0e8519a",
-          "title": "Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
-          "start": "2026-12-20T14:00:00-07:00",
-          "end": "2026-12-20T16:00:00-07:00",
-          "allDay": false,
-          "venue": "Gordon Gamm Theater",
-          "venueKey": "gordon-gamm-theater",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
-          "description": "TICKETS A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, storytelling, and seasonal traditions. The stirring sound of bagpipes, spirited fiddling, Highland dancing, and...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -15269,8 +15023,8 @@
           ]
         },
         {
-          "id": "dee7e740144d",
-          "title": "Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+          "id": "d92bec5fa0ae",
+          "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
           "start": "2026-12-21T19:00:00-07:00",
           "end": "2026-12-21T21:00:00-07:00",
           "allDay": false,
@@ -15284,7 +15038,7 @@
           "size": "M",
           "costTier": "$$",
           "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-21/",
-          "description": "TICKETS A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, storytelling, and seasonal traditions. The stirring sound of bagpipes, spirited fiddling, Highland dancing, and...",
+          "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
           "location": {
             "lat": 40.0193115,
             "lon": -105.261067,
@@ -15294,13 +15048,13 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-21/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
         {
-          "id": "4a35413d9226",
-          "title": "Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+          "id": "f3b075f0aa4e",
+          "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
           "start": "2026-12-22T14:00:00-07:00",
           "end": "2026-12-22T16:00:00-07:00",
           "allDay": false,
@@ -15314,7 +15068,7 @@
           "size": "M",
           "costTier": "$$",
           "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
-          "description": "TICKETS A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, storytelling, and seasonal traditions. The stirring sound of bagpipes, spirited fiddling, Highland dancing, and...",
+          "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
           "location": {
             "lat": 40.0193115,
             "lon": -105.261067,
@@ -15324,7 +15078,35 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
+          "id": "919ddb535a55",
+          "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+          "start": "2026-12-22T19:00:00-07:00",
+          "end": "2026-12-22T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Grace Gamm Theatre",
+          "venueKey": "grace-gamm-theatre",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
+          "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -16684,6 +16466,38 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/1/",
               "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "e5506c93ed98",
+          "title": "Then and Now: Children of Holocaust Survivors Speak Screening and Panel Discussion",
+          "start": "2027-01-10T15:00:00-07:00",
+          "end": "2027-01-10T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Grace Gamm Theatre",
+          "venueKey": "grace-gamm-theatre",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film",
+            "kids",
+            "lecture"
+          ],
+          "size": "S",
+          "costTier": "free",
+          "url": "https://thedairy.org/event/then-and-now-children-of-holocaust-survivors-speak-screening-and-panel-discussion/",
+          "description": "REGISTER “Then and Now: Children of Holocaust Survivors Speak” is an intimate look at the personal experiences of eight adult children of Holocaust survivors. The participants describe, with a frankness rarely seen, their experiences of being raised by Holocaust survivors and the effect on their...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/then-and-now-children-of-holocaust-survivors-speak-screening-and-panel-discussion/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -19297,55 +19111,8 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "ac0940b32455",
-          "title": "Centennial State Ballet Presents \"The Nutcracker\"",
-          "start": "2026-11-14T10:30:00-07:00",
-          "end": "2026-11-14T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "holiday-seasonal",
-          "tags": [
-            "dance",
-            "nutcracker"
-          ],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17606458",
-          "description": "The Centennial State Ballet will perform excerpts from their ballet The Nutcracker A simple reading of the story will be read in between the dancers performing. Seating may be limited so plan to arrive early. This event is open to all ages.",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17606458",
-              "fetchedAt": "2026-11-27T07:14:11Z"
-            }
-          ]
-        },
-        {
-          "id": "14ea628e6d20",
-          "title": "Views of Nature The Galapagos Archipelago",
-          "start": "2026-11-14T13:00:00-07:00",
-          "end": "2026-11-14T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17448299",
-          "description": "These islands and the surrounding ocean are a stunning wildlife sanctuary. 97% of this vast area is a national park administered by the government of Ecuador as a permanent sanctuary for the many species of flora and fauna found here. Many of these are unique to the Galapagos while others visit t...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17448299",
-              "fetchedAt": "2026-11-27T07:14:11Z"
-            }
-          ]
-        },
         {
           "id": "c90fd122283a",
           "title": "Family LEGO Club",
@@ -20609,11 +20376,33 @@
               "fetchedAt": "2026-12-14T07:25:48Z"
             }
           ]
+        },
+        {
+          "id": "e86b0a9513f8",
+          "title": "Erie Twinkle Babies",
+          "start": "2026-12-07T13:15:00-07:00",
+          "end": "2026-12-07T13:45:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17605846",
+          "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17605846",
+              "fetchedAt": "2026-12-14T07:25:48Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "c75cedfee82b",
@@ -20643,7 +20432,7 @@
       ]
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20717,7 +20506,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -20738,53 +20527,6 @@
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "29eb5e999533",
-          "title": "Saturday Storytime",
-          "start": "2026-11-14T10:30:00-07:00",
-          "end": "2026-11-14T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
-          "description": "Kids and caregivers - join us for stories, songs, and interactive fun perfect for all ages! Please check the Storytime sign in the Lobby for the most updated location information, and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SaturdayStorytimeAugDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "f7f2c2b67d9a",
-          "title": "Conversations in English - Drop In",
-          "start": "2026-11-14T11:00:00-07:00",
-          "end": "2026-11-14T12:15:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -24539,6 +24281,30 @@
           ]
         },
         {
+          "id": "acaa65b9a874",
+          "title": "Teen Dungeons & Dragons - Register or Drop-In",
+          "start": "2027-01-30T13:30:00-07:00",
+          "end": "2027-01-30T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
+          "description": "Teens 11-17 - Curious about Dungeons and Dragons or already love to play? Join Community Quests for DandD sessions - join one or more, held once a month on a Wednesday or Saturday. Each session is led by a professional Game Master. Everything is provided: just bring your imagination! No experienc...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "bfa3713be36f",
           "title": "Dandelion Collective - Positive Play",
           "start": "2027-01-30T14:00:00-07:00",
@@ -24581,30 +24347,6 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/puzzlecontestJan2027",
               "fetchedAt": "2026-11-17T07:13:48Z"
-            }
-          ]
-        },
-        {
-          "id": "4c02fa51ec73",
-          "title": "Teen Dungeons & Dragons - Register or Drop-In",
-          "start": "2027-01-31T13:30:00-07:00",
-          "end": "2027-01-31T16:30:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
-          "description": "Teens 11-17 - Curious about Dungeons and Dragons or already love to play? Join Community Quests for DandD sessions - join one or more, held once a month on a Wednesday or Saturday. Each session is led by a professional Game Master. Everything is provided: just bring your imagination! No experienc...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
-              "fetchedAt": "2026-12-12T07:13:59Z"
             }
           ]
         },
@@ -28022,6 +27764,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "16c193ff007f",
+          "title": "Teen Dungeons & Dragons - Register or Drop-In",
+          "start": "2027-03-27T13:30:00-06:00",
+          "end": "2027-03-27T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
+          "description": "Teens 11-17 - Curious about Dungeons and Dragons or already love to play? Join Community Quests for DandD sessions - join one or more, held once a month on a Wednesday or Saturday. Each session is led by a professional Game Master. Everything is provided: just bring your imagination! No experienc...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/dndJanApril2027",
+              "fetchedAt": "2026-12-15T07:17:02Z"
             }
           ]
         },
@@ -31775,34 +31541,34 @@
               "fetchedAt": "2026-12-14T07:25:48Z"
             }
           ]
+        },
+        {
+          "id": "ef0e66200e67",
+          "title": "Conversations in English - Drop In",
+          "start": "2027-06-12T11:00:00-06:00",
+          "end": "2027-06-12T12:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
+          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "7875c30dde41",
-          "title": "Tour Longmont Public Media",
-          "start": "2026-12-14T12:00:00-07:00",
-          "end": "2026-12-14T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-          "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-              "fetchedAt": "2026-12-14T07:25:48Z"
-            }
-          ]
-        },
         {
           "id": "cb40a7084c26",
           "title": "Orientation: Intro to Podcasting at Longmont Public Media",
@@ -32011,19 +31777,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -32053,7 +31819,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -32061,23 +31827,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32192,11 +31958,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "8df961f14fbb",
@@ -32442,31 +32208,31 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "bc1e39ddfcd9",
@@ -32497,7 +32263,7 @@
       ]
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32527,7 +32293,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "5fd77c1694af",
@@ -32541,6 +32307,7 @@
           "category": "outdoors-recreation",
           "tags": [],
           "size": "S",
+          "costTier": "$",
           "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317502320/",
           "description": "Let's keep our weekly trend going! 3.6 (a quick climb up .4, for heart rate) easy country miles, rolling fields, ponds, views, horses. This time we won't add the 3 extra miles! check day of in case of cold weather. Parking is just past Boulder Reservoir. Bathroom halfway. No dogs please. Lastly,...",
           "location": {
@@ -32581,6 +32348,32 @@
           ]
         },
         {
+          "id": "4169f55303ff",
+          "title": "Weekly In-town: Chautauqua... Enchanted Mesa to McClintock",
+          "start": "2026-12-29T13:00:00-07:00",
+          "end": "2026-12-29T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Chataqua Park",
+          "venueKey": "chataqua-park",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
+          "description": "For those of you/us who only have a couple hours, this is super pretty - maybe 75 minutes. Lots of woods and Forest. I cant figure out the mileage, but I expect 3.5 to 4.... Too many little trails to keep track, but I promise not to get too lost. Meet at the ticket booth right next to the auditor...",
+          "location": {
+            "address": "Baseline Road, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "04f07aa99b08",
           "title": "Betasso Preserve - 8.4 miles and 950 feet EG",
           "start": "2027-01-23T09:30:00-07:00",
@@ -32608,33 +32401,8 @@
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "d72b5215e554",
-          "title": "Write Together - BWA @ Broomfield",
-          "start": "2026-12-14T08:00:00-07:00",
-          "end": "2026-12-14T11:00:00-07:00",
-          "allDay": false,
-          "venue": "La Belle French Bakery",
-          "venueKey": "la-belle-french-bakery",
-          "city": "Broomfield",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317566586/",
-          "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
-          "location": {
-            "address": "1170 Hwy 287 N, Broomfield, CO, Broomfield, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317566586/",
-              "fetchedAt": "2026-11-20T07:13:46Z"
-            }
-          ]
-        },
         {
           "id": "de1d09dec157",
           "title": "BWA Evening Write Together",
@@ -32856,19 +32624,44 @@
               "fetchedAt": "2026-12-14T07:25:48Z"
             }
           ]
+        },
+        {
+          "id": "fde2699e1c62",
+          "title": "Writers Who Read: Transcription - Ben Lerner",
+          "start": "2027-01-03T14:30:00-07:00",
+          "end": "2027-01-03T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Public Library",
+          "venueKey": "boulder-public-library",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317140486/",
+          "description": "January's hybrid meeting—IN PERSON at the Boulder Library Main Branch second floor Arapahoe Meeting Room & ONLINE (see link when you register)—is Transcription by Ben Lerner (USA, 2026) on Sunday starting at 2:30 pm (for 2 hours). A broken iPhone, an important interview, and a faulty memory kick...",
+          "location": {
+            "address": "1001 Arapahoe Ave, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317140486/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -32939,7 +32732,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33064,15 +32857,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -33143,19 +32936,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "c994a2c4c062",
@@ -33264,11 +33057,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "9655d9cbd67b",
@@ -33538,11 +33331,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "67bf71ee9806",
@@ -33592,6 +33385,31 @@
           ]
         },
         {
+          "id": "89689f0405a3",
+          "title": "Coffee & Community at East Simpson",
+          "start": "2026-12-20T09:00:00-07:00",
+          "end": "2026-12-20T11:00:00-07:00",
+          "allDay": false,
+          "venue": "East Simpson Coffee Company",
+          "venueKey": "east-simpson-coffee-company",
+          "city": "Lafayette",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/nocomustachians/events/317827406/",
+          "description": "Join us to hang out and build community with others interested in financial independence. Everyone is welcome, no matter where on the path you are. We’ll kick things off with some informal social time to connect and get to know one another, followed by a group discussion shaped by the questions t...",
+          "location": {
+            "address": "201 E Simpson St, Lafayette, CO, Lafayette, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-nocomustachians",
+              "url": "https://www.meetup.com/nocomustachians/events/317827406/",
+              "fetchedAt": "2026-12-15T07:17:02Z"
+            }
+          ]
+        },
+        {
           "id": "346fb4a2b780",
           "title": "4th Thursdays Book Club - Replaceable You: Adventures in Human Anatomy",
           "start": "2027-01-28T18:00:00-07:00",
@@ -33619,7 +33437,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "976aea2f955f",
@@ -33703,11 +33521,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "b05103c692fb",
@@ -33737,7 +33555,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33769,7 +33587,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "2767d688484c",
@@ -34031,19 +33849,19 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34096,33 +33914,8 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "b9f37aaa0775",
-          "title": "Guided Tour of Heritage in Motion with Exhibit Curator Binisha Shrestha",
-          "start": "2026-12-14T11:00:00-07:00",
-          "end": "2026-12-14T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Museum of Boulder",
-          "venueKey": "museum-of-boulder",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "museum",
-            "tour"
-          ],
-          "size": "S",
-          "url": "https://museumofboulder.org/events/guided-tour-of-heritage-in-motion-with-exhibit-curator-binisha-shrestha/2026-12-14/",
-          "description": "Monday, October 5 at 11AM – 12PM CANCELED: Monday, November 16 at 11AM – 12PM Monday, December 14 at 11AM – 12PM REGISTER HERE Join us for a special insider tour of Heritage in Motion with curator Binisha Shrestha. Spend an hour immersed in stories, personal insights, and cultural connections as...",
-          "sources": [
-            {
-              "name": "museum-of-boulder",
-              "url": "https://museumofboulder.org/events/guided-tour-of-heritage-in-motion-with-exhibit-curator-binisha-shrestha/2026-12-14/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "685bce5558a2",
           "title": "Manitas Creativas with Luna Cultura",
@@ -34151,32 +33944,8 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": [
-        {
-          "id": "e9750d59912a",
-          "title": "Parents Night Out - Postponed",
-          "start": "2026-11-14T17:00:00-07:00",
-          "end": "2026-11-14T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/17916050",
-          "description": "PARENTS NIGHT OUT!!! This is the Drop-Off Program that you know and love! For kids ages 5 and above only. We provide pizza, popcorn, juice, crafts, games and a movie! Drop-off is at 5pm or after. Pick up your child between 7:15-7:30pm. Waivers and emergency contact forms need to be filled out if...",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/17916050",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "cf5f4095a282",
           "title": "Monday Nederland Writers",
@@ -34728,27 +34497,6 @@
           ]
         },
         {
-          "id": "d82f6292936b",
-          "title": "Monday Nederland Writers",
-          "start": "2026-12-21T13:00:00-07:00",
-          "end": "2026-12-21T15:15:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/15820334",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/15820334",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
           "id": "f95e70981d37",
           "title": "Wild Bear Storytime",
           "start": "2026-12-22T10:30:00-07:00",
@@ -34768,27 +34516,6 @@
             {
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/15917174",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "b78802abe04e",
-          "title": "Monday Nederland Writers",
-          "start": "2026-12-28T13:00:00-07:00",
-          "end": "2026-12-28T15:15:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/15820335",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/15820335",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -38537,7 +38264,7 @@
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-14T07:25:48Z",
+      "fetchedAt": "2026-12-15T07:17:02Z",
       "events": []
     }
   }
