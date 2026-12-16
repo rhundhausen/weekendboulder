@@ -8017,5 +8017,355 @@
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
+  },
+  {
+    "id": "9655d9cbd67b",
+    "title": "St. Vrain Greenway Morning Nature Walk",
+    "start": "2026-12-15T09:00:00-07:00",
+    "end": "2026-12-15T11:00:00-07:00",
+    "allDay": false,
+    "venue": "St. Vrain Greenway trailhead",
+    "venueKey": "st-vrain-greenway-trailhead",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/316623516/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/316623516/",
+        "fetchedAt": "2026-11-17T18:16:42Z"
+      }
+    ]
+  },
+  {
+    "id": "5076346aa6f1",
+    "title": "Toddler Storytime",
+    "start": "2026-12-15T10:00:00-07:00",
+    "end": "2026-12-15T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-15/",
+    "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "007c4655baa9",
+    "title": "Toddler Stay & Play",
+    "start": "2026-12-15T10:30:00-07:00",
+    "end": "2026-12-15T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-15/",
+    "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "ac5caecb90be",
+    "title": "Babies and Bells Storytime",
+    "start": "2026-12-15T10:30:00-07:00",
+    "end": "2026-12-15T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BabiesandBells2026",
+    "description": "Join us for holiday songs, rhymes, books and bounces! Opening Song: “Buenos Dias/Good Morning” Song: “Every Little Cell” Song: “Ring those bells” Book 1: “The Joyful Book” by Todd Parr Song: “If You’re Joyful and You Know It” Song: “I Heard a Little Jingle” Book 2: “A Little Book About Winter” by...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BabiesandBells2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d79d94c530da",
+    "title": "Wild Bear Storytime",
+    "start": "2026-12-15T10:30:00-07:00",
+    "end": "2026-12-15T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/15917173",
+    "description": "Connect with the natural world, yourself, and your community through children’s stories! Every Tuesday at 10:30 at the Nederland Library. Free program for littles and their grownups. See wildbear.org for more information.",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/15917173",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "5fd77c1694af",
+    "title": "Weekly In-town:Sage and Eagle Trail Lollipop",
+    "start": "2026-12-15T13:00:00-07:00",
+    "end": "2026-12-15T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Eagle Trailhead",
+    "venueKey": "eagle-trailhead",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317502320/",
+    "description": "Let's keep our weekly trend going! 3.6 (a quick climb up .4, for heart rate) easy country miles, rolling fields, ponds, views, horses. This time we won't add the 3 extra miles! check day of in case of cold weather. Parking is just past Boulder Reservoir. Bathroom halfway. No dogs please. Lastly,...",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317502320/",
+        "fetchedAt": "2026-11-26T07:14:23Z"
+      }
+    ]
+  },
+  {
+    "id": "afb83c276bfb",
+    "title": "Makerspace - Drop In",
+    "start": "2026-12-15T15:30:00-07:00",
+    "end": "2026-12-15T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInsepDec2026",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInsepDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7b8897ff17c5",
+    "title": "Snacks & Antojitos",
+    "start": "2026-12-15T16:00:00-07:00",
+    "end": "2026-12-15T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-15/",
+    "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "2419b1619eb1",
+    "title": "Open Chess Night @ the Library",
+    "start": "2026-12-15T17:30:00-07:00",
+    "end": "2026-12-15T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-15/",
+    "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "f9894c69b064",
+    "title": "NCL Library Search Committee Meeting",
+    "start": "2026-12-15T17:30:00-07:00",
+    "end": "2026-12-15T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/18257657",
+    "description": "Planning Meeting for Search Committee. Open to the public.",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/18257657",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "9ccd95091779",
+    "title": "High School Equivalency Test Prep for Adults - Register",
+    "start": "2026-12-15T18:00:00-07:00",
+    "end": "2026-12-15T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/GED2026_AprilDec",
+    "description": "Adults - need help preparing for the GED or High School Equivalency (HiSET) test? The Coal Creek Adult Education Center (CCAEC) and The Lafayette Public Library have partnered to bring High School Equivalency preparation classes to Lafayette. Earning your High School Equivalency Diploma will impr...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/GED2026_AprilDec",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "aa38eb0c8c98",
+    "title": "[Online] English Conversation Group",
+    "start": "2026-12-15T18:00:00-07:00",
+    "end": "2026-12-15T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Virtual Meeting",
+    "venueKey": "virtual-meeting",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-15/",
+    "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "c23d706db087",
+    "title": "Teen Dungeons & Dragons",
+    "start": "2026-12-15T18:00:00-07:00",
+    "end": "2026-12-15T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/dungeons-dragons/2026-12-15/",
+    "description": "For 6th-12th graders Teen Room Registration is not required This program is in English Calling all D&D lovers! 6th-12th graders who have some experience playing Dungeons & Dragons are invited to come and play friendly campaigns. The most experienced players will Dungeon Master and more experience...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/dungeons-dragons/2026-12-15/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "de1d09dec157",
+    "title": "BWA Evening Write Together",
+    "start": "2026-12-15T18:00:00-07:00",
+    "end": "2026-12-15T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Cafe Luna",
+    "venueKey": "cafe-luna",
+    "city": "Longmont",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/314783851/",
+    "description": "Hello, writers. We are a standing writing event. Join us every third Tuesday of the month, from six to eight p.m., at Longmont's Luna Café for a quiet, relaxed, and comfortable writing session. Writers, poets, screenwriters, and related, from seasoned professionals to those just beginning, all ar...",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/314783851/",
+        "fetchedAt": "2026-11-24T07:14:12Z"
+      }
+    ]
+  },
+  {
+    "id": "b05103c692fb",
+    "title": "AI for Good",
+    "start": "2026-12-15T18:15:00-07:00",
+    "end": "2026-12-15T20:15:00-07:00",
+    "allDay": false,
+    "venue": "Ann and H.J. Smead Aerospace Engineering Sciences",
+    "venueKey": "ann-and-h-j-smead-aerospace-engineering-sciences",
+    "city": "Boulder",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/rmaiig/events/317658930/",
+    "description": "The Rocky Mountain AI Interest Group (RMAIIG) will host an in-person meeting in Boulder on Tuesday, December 15th, at 6:15 pm MT on “AI for Good.” Thanks to our pizza sponsor, Invent Data ([inventdata.com](inventdata.com)), which is a Colorado startup that provides real-world training data for AI...",
+    "sources": [
+      {
+        "name": "meetup-rmaiig",
+        "url": "https://www.meetup.com/rmaiig/events/317658930/",
+        "fetchedAt": "2026-12-02T07:22:43Z"
+      }
+    ]
   }
 ]
