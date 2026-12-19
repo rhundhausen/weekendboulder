@@ -5513,6 +5513,30 @@
     ]
   },
   {
+    "id": "3c7ac26520c6",
+    "title": "Book Dragons - 3rd-5th Book Club",
+    "start": "2026-12-09T16:15:00-07:00",
+    "end": "2026-12-09T17:15:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/BookDragons",
+    "description": "If you treasure books like gold and love to get lost in a good story, you might be a book dragon! This is a book club geared toward school age children, grades 3-5. Come join us for lively discussion and fun activities every 2nd Wednesday of the month and together we'll choose the books for futur...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/BookDragons",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
     "id": "16f584dafa56",
     "title": "Bitter Christmas | Dec 9 – 13",
     "start": "2026-12-09T16:30:00-07:00",
@@ -5842,6 +5866,31 @@
     ]
   },
   {
+    "id": "051a1dbdea80",
+    "title": "Erie Tales for Tots Storytime",
+    "start": "2026-12-10T09:30:00-07:00",
+    "end": "2026-12-10T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17606031",
+    "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills to them to participate with the storytellers and the other chil...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17606031",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
     "id": "0f5046b43e35",
     "title": "Wapiti Loop in Heil Valley Ranch",
     "start": "2026-12-10T09:30:00-07:00",
@@ -6071,6 +6120,31 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/art-sip-winter-solstice-paper-garland/",
         "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "11e9d9653b60",
+    "title": "Erie Family Storytime",
+    "start": "2026-12-10T16:15:00-07:00",
+    "end": "2026-12-10T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17606072",
+    "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17606072",
+        "fetchedAt": "2026-12-19T07:10:34Z"
       }
     ]
   },
@@ -9204,6 +9278,29 @@
     ]
   },
   {
+    "id": "7a6e046b86fa",
+    "title": "Weekly in Town: North Teller/Chalk Cliffs 4 miles",
+    "start": "2026-12-17T13:00:00-07:00",
+    "end": "2026-12-18T14:30:00-07:00",
+    "allDay": false,
+    "venue": "North Teller Farm Trailhead",
+    "venueKey": "north-teller-farm-trailhead",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317619944/",
+    "description": "Let's do 4 miles close to home. Lots of birds, a quick incline with great views. we'll go to the road intersection... we will be hiking at a 2 to 2.5 mph pace. No dogs and no bathrooms here. Off Valmont (not arapahoe!)..just west of 95th street. 8700 Valmont Rd, Boulder, CO 80301 It's time for du...",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317619944/",
+        "fetchedAt": "2026-12-01T07:22:52Z"
+      }
+    ]
+  },
+  {
     "id": "b3118e33ef48",
     "title": "Hikes for Seniors: Winter at the Preserve",
     "start": "2026-12-17T13:00:00-07:00",
@@ -9663,6 +9760,527 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/if-then-iphigenia-dec-17-19/2026-12-17/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b1e6427401ab",
+    "title": "Winter Reading BINGO Begins",
+    "start": "2026-12-18T00:00:00-07:00",
+    "end": "2026-12-18T23:59:59-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "food-drink",
+    "tags": [
+      "bingo",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/winter-reading-bingo-begins/",
+    "description": "Download BINGO Boards Download BINGO boards starting Dec. 18 at 9 am. This winter, join us for a fun and free way to read your way through the season with our Winter Reading BINGO program! Whether you’re an adult or a kid, this exciting challenge encourages you to explore new books, try different...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/winter-reading-bingo-begins/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "a140808c7973",
+    "title": "All Out League",
+    "start": "2026-12-18T04:00:00-07:00",
+    "end": "2026-12-18T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-18/",
+    "description": "(AOL) is a pro-diversity, anti-gang sports league for middle and high school students. AOL emphasizes sportsmanship, selflessness and new friendships. Sports include basketball, soccer, flag football, volleyball, ultimate Frisbee and many more. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-18/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "2a125894cb69",
+    "title": "Superior Business Builders Group - 2026",
+    "start": "2026-12-18T09:00:00-07:00",
+    "end": "2026-12-18T10:30:00-07:00",
+    "allDay": false,
+    "venue": "Blue Sport Stable",
+    "venueKey": "blue-sport-stable",
+    "city": "Superior",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://member.superiorchamber.com/events/details/superior-business-builders-group-march-2026-12-18-2026-16184",
+    "description": "Superior Business Builders is a monthly gathering designed to foster local business growth, spark innovation, and build strong connections within our community. Join fellow business leaders in a supportive, collaborative space to exchange experiences, develop new skills, and gain fresh perspectiv...",
+    "sources": [
+      {
+        "name": "superior-chamber",
+        "url": "https://member.superiorchamber.com/events/details/superior-business-builders-group-march-2026-12-18-2026-16184",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9e26817fc9de",
+    "title": "All Ages Storytime: Friday",
+    "start": "2026-12-18T10:00:00-07:00",
+    "end": "2026-12-18T10:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2026-12-18/",
+    "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Friday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adult...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2026-12-18/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "ec208d5d797f",
+    "title": "STORYTIME!",
+    "start": "2026-12-18T10:15:00-07:00",
+    "end": "2026-12-18T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/15820256",
+    "description": "Stories! Song! Movement! Music! Play! Every Friday morning from 10:15am - 11:30am we hold Storytimes for ages 0-4 year olds. From 10:15am-10:45am we read books, sing songs, learn some ASL, and get the wiggles out! From 10:45m - 11:30 am we have free play, bring out the toys (and sometimes bubbles...",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/15820256",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "280b15b87cd7",
+    "title": "Latkes and Lights Storytime",
+    "start": "2026-12-18T10:30:00-07:00",
+    "end": "2026-12-18T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LatkesandLights2026",
+    "description": "Families - join Library staff to celebrate the Hanukkah season with songs, stories, and a craft (but...no actual latkes!). Opening Song: \"Good Morning” Book 1: \"The Three Latkes” by Eric A. Kimmel Song: “Dreidel Dreidel Dreidel “ Book 2: \"Is it Hannukkah Yet” by Chris Barash and Illustrated by Al...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LatkesandLights2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3f0fbc0c0fcc",
+    "title": "All Ages Stay & Play Friday",
+    "start": "2026-12-18T10:30:00-07:00",
+    "end": "2026-12-18T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2026-12-18/",
+    "description": "Library Meeting Rooms All ages (best for birth-4 years old) No registration required This program is presented in English Join us for open play for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Meet n...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2026-12-18/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "3641ad94f1c6",
+    "title": "Councilmember Alex Kalkhofer - Skyride 101",
+    "start": "2026-12-18T11:00:00-07:00",
+    "end": "2026-12-18T12:00:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://longmontcolorado.gov/event/councilmember-alex-kalkhofer-skyride-101/",
+    "description": "Curious about riding the new AL bus from Longmont to Denver International Airport? Join Councilmember Kalkhofer for Skyride 101, a hands-on session on how to plan your trip, pay your fare, and catch the bus with confidence. Bring your questions and learn how easy it can be to skip the airport par...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/councilmember-alex-kalkhofer-skyride-101/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "ccbc2ad97d1f",
+    "title": "Pella Crossing Noon Hour Nature Walk",
+    "start": "2026-12-18T12:00:00-07:00",
+    "end": "2026-12-18T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Pella Crossing",
+    "venueKey": "pella-crossing",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/316623517/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/316623517/",
+        "fetchedAt": "2026-11-25T07:14:39Z"
+      }
+    ]
+  },
+  {
+    "id": "ecfb4d6d5f4d",
+    "title": "Council at the Parks with Councilmember Alex Kalkhofer",
+    "start": "2026-12-18T13:00:00-07:00",
+    "end": "2026-12-18T14:30:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-2/",
+    "description": "Stop by for an informal conversation with Councilmember Kalkhofer. Drop in anytime from 1 to 2:30 p.m. to share what’s on your mind. Open to all Longmont residents. Tuesday, Dec. 8: Garden Acres Park Friday, Dec. 18: Flanders Park Monday, Jan. 4: Hover Acres Park Thursday, Jan. 14: Pratt Park Tue...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-2/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "7ac68e0eae16",
+    "title": "Makerspace - Reserve",
+    "start": "2026-12-18T14:30:00-07:00",
+    "end": "2026-12-18T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsNov13Dec182026",
+    "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsNov13Dec182026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "94d47e92bec9",
+    "title": "Art",
+    "start": "2026-12-18T15:00:00-07:00",
+    "end": "2026-12-18T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/art-2/2026-12-18/",
+    "description": "Come try a new art project on Monday afternoons with Lydia, a local art teacher and student therapist. Join us at the art table to relax, hang out, and get creative! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/art-2/2026-12-18/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "9df1bc3743ed",
+    "title": "Paper Tiger | Dec 16 – 20",
+    "start": "2026-12-18T16:00:00-07:00",
+    "end": "2026-12-18T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/paper-tiger-dec-16-20/2026-12-18/",
+    "description": "TICKETS In James Gray’s deeply felt and intense crime thriller, set in 1986 New York, a naïve engineer, Irwin (Miles Teller) accepts a seemingly lucrative business proposition from his brother, Gary (Adam Driver), a former cop. But when Irwin witnesses something he wasn’t meant to see at the Gowa...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/paper-tiger-dec-16-20/2026-12-18/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "011587ca16c8",
+    "title": "Fatherland | Dec 16 – 20",
+    "start": "2026-12-18T18:30:00-07:00",
+    "end": "2026-12-18T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/fatherland-dec-16-20/2026-12-18/",
+    "description": "TICKETS At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika—actress, writer and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins, from U.S. dominated Frankfurt to Soviet controlled...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/fatherland-dec-16-20/2026-12-18/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "790994127131",
+    "title": "Season of Light",
+    "start": "2026-12-18T19:00:00-07:00",
+    "end": "2026-12-18T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+    "description": "Light up the cold, dark season with a warm, bright holiday show! Season of Light explores the reasons humans are so fascinated with lighting up our lives during the December holiday season. It's an exploration of the astronomical meanings behind seasonal traditions, including the \"Star over Bethl...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "8c40f8825d10",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-18T19:00:00-07:00",
+    "end": "2026-12-18T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-18/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-18/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "976aea2f955f",
+    "title": "Pool Night @ Zoosters",
+    "start": "2026-12-18T19:00:00-07:00",
+    "end": "2026-12-18T21:00:00-07:00",
+    "allDay": false,
+    "venue": "300 Nickel Street",
+    "venueKey": "300-nickel-street",
+    "city": "Broomfield",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/northern-burbs-active-adults/events/316803686/",
+    "description": "HEADS UP: This is a Friday Night Event, not our normal Saturday afternoon, Please be aware of the time for this event. Here’s our 4th NB Pool Event at Zooster’s for Fall /Winter 2026. Winter is now upon us and it's time for one last get together before we all head off for our Christmas obligation...",
+    "sources": [
+      {
+        "name": "meetup-northern-burbs-active-adults",
+        "url": "https://www.meetup.com/northern-burbs-active-adults/events/316803686/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "6f311a6b554a",
+    "title": "If, Then: Iphigenia | Dec. 17-19",
+    "start": "2026-12-18T19:30:00-07:00",
+    "end": "2026-12-18T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/if-then-iphigenia-dec-17-19/2026-12-18/",
+    "description": "TICKETS You’ve seen the Odyssey. But what about the teenage girl who started it all? Before the Trojan horse, before the burning of an empire, before a clever man sailed for ten years to find home, the fate of ancient Greece burned in the body of a teenage girl: Iphigenia. Join us for a ONE WEEKE...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/if-then-iphigenia-dec-17-19/2026-12-18/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "a7b962d7800f",
+    "title": "Christmas in Mexico!: Mariachi Garibaldi de Jaime Cuéllar & Ballet Folklórico del Río Grande",
+    "start": "2026-12-18T19:30:00-07:00",
+    "end": "2026-12-18T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Macky Auditorium",
+    "venueKey": "macky-auditorium",
+    "city": "Boulder",
+    "category": "performing-arts",
+    "tags": [
+      "dance"
+    ],
+    "size": "L",
+    "url": "https://calendar.colorado.edu/event/christmas-in-mexico-mariachi-garibaldi-de-jaime-cuellar-ballet-folklorico-del-rio-grande",
+    "description": "Celebrate the season with Campana Sobre Campana: Christmas in Mexico! featuring Mariachi Garibaldi de Jaime Cuéllar and Ballet Folklórico del Rio Grande. Named for the beloved Andalusian carol, this festive program blends cherished Mexican holiday traditions with dazzling music and dance. Experie...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/christmas-in-mexico-mariachi-garibaldi-de-jaime-cuellar-ballet-folklorico-del-rio-grande",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      },
+      {
+        "name": "cu-presents",
+        "url": "https://calendar.colorado.edu/event/christmas-in-mexico-mariachi-garibaldi-de-jaime-cuellar-ballet-folklorico-del-rio-grande",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "4d49c514ee88",
+    "title": "Improvarama Improv Comedy Show - Friday Dec 18th!",
+    "start": "2026-12-18T20:00:00-07:00",
+    "end": "2026-12-18T22:00:00-07:00",
+    "allDay": false,
+    "venue": "The Louisville Underground",
+    "venueKey": "the-louisville-underground",
+    "city": "Louisville",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.meetup.com/improvbouldermeetup/events/317331163/",
+    "description": "This is a ticketed event: [Get tickets here](https://www.eventbrite.com/e/improvarama-tickets-2002094722209) Join us on Friday, December 18th 8pm for our monthly Improv Comedy show, Improvarama at Louisville Underground Your suggestions will drive the show as these performers make up the funny ri...",
+    "sources": [
+      {
+        "name": "meetup-improvbouldermeetup",
+        "url": "https://www.meetup.com/improvbouldermeetup/events/317331163/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "6a2008eb501f",
+    "title": "Stars & Aurora of Winter",
+    "start": "2026-12-18T20:30:00-07:00",
+    "end": "2026-12-18T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/stars-aurora-of-winter",
+    "description": "Enjoy the breathtaking magic of Alaska's dazzling northern lights - the Aurora Borealis! The film, Above Alaska from the University of Alaska Anchorage, Planetarium & Visualization Theater, will take us on a musical journey across the peaceful frozen landscapes and snow-covered mountains of the f...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/stars-aurora-of-winter",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "c80bbc7d5095",
+    "title": "Friday Night Weird: Don’t Open Till Christmas",
+    "start": "2026-12-18T20:30:00-07:00",
+    "end": "2026-12-18T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/friday-night-weird-dont-open-till-christmas/",
+    "description": "TICKETS Whatever you do, DON’T OPEN TILL CHRISTMAS. An unsung 1980s holiday slayride from the makers of PIECES, this unhinged slasher follows a psychopath as they slaughter anyone who’s unlucky enough to be dressed like Santa Claus during the holiday season. The twisted maniac dishes out stabbing...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/friday-night-weird-dont-open-till-christmas/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
