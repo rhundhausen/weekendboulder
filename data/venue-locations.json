@@ -57,10 +57,17 @@
     "from": "feed",
     "checked": "2026-11-24"
   },
+  "benson-earth-sciences": {
+    "lat": 40.008189720193,
+    "lon": -105.265698219009,
+    "address": "2200 Colorado Avenue, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "betasso-preserve-trailhead": {
     "address": "Betasso Road, Boulder, CO, Boulder, CO",
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "blue-sport-stable": {
     "lat": 39.951520342668,
@@ -78,7 +85,7 @@
   },
   "boulder-bookaholics": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boulder-country-club": {
     "lat": 40.065384808949,
@@ -89,7 +96,7 @@
   },
   "boulder-county": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boulder-county-courthouse": {
     "lat": 40.01813179574,
@@ -97,6 +104,10 @@
     "address": "1300 Pearl St, Boulder, CO 80302",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "boulder-dance": {
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "boulder-location-to-be-determined": {
     "from": "none",
@@ -125,7 +136,7 @@
   },
   "boulder-startups": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boulder-theater": {
     "lat": 40.018806,
@@ -136,11 +147,11 @@
   },
   "boulder-university-womens-club": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boulder-wilderness-hiking": {
     "from": "none",
-    "checked": "2026-12-06"
+    "checked": "2026-12-20"
   },
   "cafe-luna": {
     "lat": 40.172380305404,
@@ -189,7 +200,12 @@
     "lon": -105.2674507,
     "address": "2249 Williard Drive, Boulder, CO 80309",
     "from": "zip",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
+  },
+  "chataqua-park": {
+    "address": "Baseline Road, Boulder, CO, Boulder, CO",
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "chautauqua": {
     "lat": 40.000010724647,
@@ -212,11 +228,15 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "cinemark-century-boulder": {
+    "from": "none",
+    "checked": "2026-12-20"
+  },
   "city-of-longmont": {
     "lat": 40.1644594,
     "lon": -105.1005744,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "commissioners-hearing-room": {
     "lat": 40.018877,
@@ -231,6 +251,20 @@
     "address": "75 Waneka Pkwy, Lafayette, CO 80026",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "cristol-chemistry": {
+    "lat": 40.0074782,
+    "lon": -105.2711251,
+    "address": "1606 Central Campus Mall, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
+  "cu-art-museum": {
+    "lat": 40.007586,
+    "lon": -105.2704886,
+    "address": "1085 18th Street, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "dairy-arts-center": {
     "lat": 40.0193115,
@@ -307,7 +341,7 @@
     "lat": 40.0375995,
     "lon": -105.052333,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "erie-ice-rink": {
     "lat": 40.050073,
@@ -336,6 +370,11 @@
     "address": "2414 Regent Drive, Boulder, CO 80309",
     "from": "page",
     "checked": "2026-12-13"
+  },
+  "flatirons-vista-trailhead": {
+    "address": "Flatirons Vista North, Boulder, CO 80303, USA, Boulder, CO, Boulder, CO",
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "foothills-community-park": {
     "lat": 40.0573451,
@@ -393,6 +432,10 @@
     "from": "manual",
     "checked": "2026-12-02"
   },
+  "https-longmontcolorado-gov-event-councilmember-jake-marsing-virtual-office-hours-5": {
+    "from": "none",
+    "checked": "2026-12-20"
+  },
   "imig-music": {
     "lat": 40.0061261,
     "lon": -105.2689505,
@@ -428,6 +471,13 @@
     "from": "page",
     "checked": "2026-12-06"
   },
+  "kiln-co-working-space": {
+    "lat": 40.020383541104,
+    "lon": -105.268139700519,
+    "address": "2101 Pearl Street, Boulder, CO",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "la-belle-french-bakery": {
     "lat": 39.933006901639,
     "lon": -105.090569532794,
@@ -448,6 +498,13 @@
     "address": "2530 Frontier Ave, Boulder, CO 80301",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "left-hand-grange-park": {
+    "lat": 40.101552662542,
+    "lon": -105.159554287356,
+    "address": "8296 Niwot Rd, Niwot, CO 80503",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "liquid-mechanics-brewing-company": {
     "lat": 39.998549098736,
@@ -519,8 +576,11 @@
     "checked": "2026-11-27"
   },
   "marshall-mesa-trailhead": {
-    "from": "none",
-    "checked": "2026-11-29"
+    "lat": 39.9757693,
+    "lon": -105.1275117,
+    "address": "CO-170, Louisville, CO, Louisville, CO",
+    "from": "address",
+    "checked": "2026-12-20"
   },
   "mary-rippon-theatre": {
     "lat": 40.0073338,
@@ -551,7 +611,7 @@
   },
   "muenzinger-auditorium": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "museum-of-boulder": {
     "lat": 40.019990349996,
@@ -605,6 +665,13 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "old-main": {
+    "lat": 40.0092235,
+    "lon": -105.2733574,
+    "address": "1600 Pleasant Street, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "our-center-outreach-united-resource-center": {
     "lat": 40.16235756228,
     "lon": -105.098098501841,
@@ -618,6 +685,13 @@
     "address": "700 Ken Pratt Blvd #200, Longmont, CO 80501",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "pegasus-coffeehouse": {
+    "lat": 39.98005485032,
+    "lon": -105.108325274636,
+    "address": "1280 Centaur Village Dr #4, Lafayette, CO 80026",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "pella-crossing": {
     "lat": 40.18364391,
@@ -714,6 +788,13 @@
     "from": "address",
     "checked": "2026-11-27"
   },
+  "student-recreation-center": {
+    "lat": 40.0101253,
+    "lon": -105.2690316,
+    "address": "1855 Pleasant Street, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "superior-chamber": {
     "from": "none",
     "checked": "2026-11-29"
@@ -793,7 +874,7 @@
   },
   "this-meeting-will-be-held-in-person-blue-sport-stable": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "town-of-lyons": {
     "from": "none",
@@ -824,6 +905,13 @@
     "from": "manual",
     "checked": "2026-12-02"
   },
+  "university-memorial-center": {
+    "lat": 40.00603611622,
+    "lon": -105.271318845388,
+    "address": "1669 Euclid Avenue, Boulder, CO 80309",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "university-theatre": {
     "lat": 40.0080797,
     "lon": -105.2736136,
@@ -837,7 +925,7 @@
   },
   "virtual-via-zoom": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "walden-ponds-wildlife-habitat": {
     "lat": 40.044004,
