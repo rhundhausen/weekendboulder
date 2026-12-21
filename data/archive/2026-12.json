@@ -8009,6 +8009,28 @@
     ]
   },
   {
+    "id": "9ed72b022e0c",
+    "title": "Book Lovers' Book Club",
+    "start": "2026-12-14T13:00:00-07:00",
+    "end": "2026-12-14T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/13372943",
+    "description": "Do you love reading and lively conversation? Looking for a fun way to enjoy books, meet new people and share opinions about what you've read? Join the Book Lover's Book Club to discuss fiction and non-fiction books. This is an in-person book club.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/13372943",
+        "fetchedAt": "2026-12-21T07:13:46Z"
+      }
+    ]
+  },
+  {
     "id": "dda74fb338de",
     "title": "Monday Nederland Writers",
     "start": "2026-12-14T13:00:00-07:00",
@@ -10818,6 +10840,337 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/paper-tiger-dec-16-20/2026-12-19/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "1d1aebdc79d6",
+    "title": "Twin Peaks Dog Club Dog Agility Trials",
+    "start": "2026-12-20T08:00:00-07:00",
+    "end": "2026-12-20T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Indoor Arena",
+    "venueKey": "indoor-arena",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials-3/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/twin-peaks-dog-club-dog-agility-trials-3/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "89689f0405a3",
+    "title": "Coffee & Community at East Simpson",
+    "start": "2026-12-20T09:00:00-07:00",
+    "end": "2026-12-20T11:00:00-07:00",
+    "allDay": false,
+    "venue": "East Simpson Coffee Company",
+    "venueKey": "east-simpson-coffee-company",
+    "city": "Lafayette",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nocomustachians/events/317827406/",
+    "description": "Join us to hang out and build community with others interested in financial independence. Everyone is welcome, no matter where on the path you are. We’ll kick things off with some informal social time to connect and get to know one another, followed by a group discussion shaped by the questions t...",
+    "sources": [
+      {
+        "name": "meetup-nocomustachians",
+        "url": "https://www.meetup.com/nocomustachians/events/317827406/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "de9d15351faf",
+    "title": "Last Chance Gift Fest",
+    "start": "2026-12-20T10:00:00-07:00",
+    "end": "2026-12-20T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Exhibit Building",
+    "venueKey": "exhibit-building",
+    "city": "Longmont",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://bouldercounty.gov/event/last-chance-gift-fest-6/",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/last-chance-gift-fest-6/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "6ec4452b85cb",
+    "title": "Board Games at Pegasus (Lafayette)",
+    "start": "2026-12-20T12:00:00-07:00",
+    "end": "2026-12-20T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Pegasus Coffeehouse",
+    "venueKey": "pegasus-coffeehouse",
+    "city": "Lafayette",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-board-games/events/317837057/",
+    "description": "We are a community bringing people together through board games! We meet on Sundays at Pegasus Coffeehouse, a gamer-friendly site in Lafayette. What to bring: * Games! Optional, but feel free to bring good/interesting ones you can teach, we like variety! * A good attitude, and willingness to lear...",
+    "sources": [
+      {
+        "name": "meetup-boulder-board-games",
+        "url": "https://www.meetup.com/boulder-board-games/events/317837057/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "62c1ee25f6e2",
+    "title": "Season of Light",
+    "start": "2026-12-20T13:00:00-07:00",
+    "end": "2026-12-20T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Fiske Planetarium and Science Center",
+    "venueKey": "fiske-planetarium-and-science-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+    "description": "Light up the cold, dark season with a warm, bright holiday show! Season of Light explores the reasons humans are so fascinated with lighting up our lives during the December holiday season. It's an exploration of the astronomical meanings behind seasonal traditions, including the \"Star over Bethl...",
+    "sources": [
+      {
+        "name": "cu-boulder-events",
+        "url": "https://calendar.colorado.edu/event/season-of-light-8906",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "08cca0e90011",
+    "title": "Family American Sign Language (ASL) with Instructor",
+    "start": "2026-12-20T14:00:00-07:00",
+    "end": "2026-12-20T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/family-american-sign-language/2026-12-20/",
+    "description": "Library Meeting Rooms No registration required For children age 5+ and their grown ups This program is presented in American Sign Language (ASL) 3rd Sundays Discover the fun of American Sign Language (ASL) together! Join us each month for a playful, hands-on learning experience where children and...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/family-american-sign-language/2026-12-20/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "5b7be62f84d6",
+    "title": "Paper Tiger | Dec 16 – 20",
+    "start": "2026-12-20T14:00:00-07:00",
+    "end": "2026-12-20T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/paper-tiger-dec-16-20/2026-12-20/",
+    "description": "TICKETS In James Gray’s deeply felt and intense crime thriller, set in 1986 New York, a naïve engineer, Irwin (Miles Teller) accepts a seemingly lucrative business proposition from his brother, Gary (Adam Driver), a former cop. But when Irwin witnesses something he wasn’t meant to see at the Gowa...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/paper-tiger-dec-16-20/2026-12-20/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "61569a0a502a",
+    "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+    "start": "2026-12-20T14:00:00-07:00",
+    "end": "2026-12-20T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
+    "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-20/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "e2de4aa31dbf",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-20T14:00:00-07:00",
+    "end": "2026-12-20T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-20/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-20/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "20ad1f2f27cd",
+    "title": "Absolute Beginner East Coast Swing Lesson at the Avalon Ballroom!",
+    "start": "2026-12-20T16:15:00-07:00",
+    "end": "2026-12-20T17:15:00-07:00",
+    "allDay": false,
+    "venue": "Boulder Dance",
+    "venueKey": "boulder-dance",
+    "city": "Boulder",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/boulder-dance/events/317844281/",
+    "description": "Worried if you have two left feet? Never danced before, or it's been such a long time you can't remember the steps? Not sure how to keep the beat while dancing? Having trouble with your balance during turns? This class is for you! Absolutely no experience and no partner needed! This class, in the...",
+    "sources": [
+      {
+        "name": "meetup-boulder-dance",
+        "url": "https://www.meetup.com/boulder-dance/events/317844281/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "310a8c9be090",
+    "title": "Fatherland | Dec 16 – 20",
+    "start": "2026-12-20T16:30:00-07:00",
+    "end": "2026-12-20T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/fatherland-dec-16-20/2026-12-20/",
+    "description": "TICKETS At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika—actress, writer and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins, from U.S. dominated Frankfurt to Soviet controlled...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/fatherland-dec-16-20/2026-12-20/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "c4000d605e75",
+    "title": "Winter Solstice Night Walk at Walden Ponds Wildlife Habitat",
+    "start": "2026-12-20T16:30:00-07:00",
+    "end": "2026-12-20T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Walden Ponds Wildlife Habitat",
+    "venueKey": "walden-ponds-wildlife-habitat",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/winter-solstice-night-walden-ponds/",
+    "description": "On the longest night of the year, experience what the night has to offer. Join volunteer naturalists for a flat, easy, 1-mile walk around the ponds at Walden Ponds. Explore open space after hours and discover the secrets of the dark, including local nocturnal wildlife and the winter constellation...",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/winter-solstice-night-walden-ponds/",
+        "fetchedAt": "2026-11-18T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "1066869be8ae",
+    "title": "December Cinema Club: Fatherland",
+    "start": "2026-12-20T18:00:00-07:00",
+    "end": "2026-12-20T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Dairy Arts Center",
+    "venueKey": "dairy-arts-center",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://thedairy.org/event/december-cinema-club-fatherland/",
+    "description": "TICKETS Immediately following the screening, join us in the MacMillan Family Lobby for a discussion facilitated by the Dairy Arts Center staff and programming committee. Pizza & soda provided! Film Ticket is NOT included in this reservation – please make sure to purchase your ticket separately! N...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/december-cinema-club-fatherland/",
+        "fetchedAt": "2026-12-17T07:12:11Z"
+      }
+    ]
+  },
+  {
+    "id": "4d45e73a484d",
+    "title": "Songs and Stories for the Longest Night (night 1)",
+    "start": "2026-12-20T19:00:00-07:00",
+    "end": "2026-12-20T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/songs-and-stories-for-the-longest-night-night-1/",
+    "description": "TICKETS As the longest nights of the year approach, gather in warmth and community for an unforgettable evening of music and storytelling. Songs and Stories for the Longest Night is more than a concert—it’s an evening to connect, reflect, and celebrate the beauty of light in the darkness. Micki B...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/songs-and-stories-for-the-longest-night-night-1/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
