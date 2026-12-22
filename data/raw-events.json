@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-21T07:00:00Z",
+  "asOf": "2026-12-22T01:38:36Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "c22525c40ead",
@@ -215,6 +215,54 @@
           ]
         },
         {
+          "id": "1a46edfacce9",
+          "title": "Career Exploration",
+          "start": "2027-01-06T13:00:00-07:00",
+          "end": "2027-01-06T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/career-exploration-36/",
+          "description": "Career Exploration, Virtual, 1.5 hours If you are unsure about your next career move this workshop is for you. The career assessment tools we offer will give you insights into new jobs and careers that would be your best fit. To sign up for a workshop go to Connecting Colorado and create an accou...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/career-exploration-36/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "1c53b3ea4a40",
+          "title": "Interview Preparation",
+          "start": "2027-01-07T09:00:00-07:00",
+          "end": "2027-01-07T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/interview-preparation-35/",
+          "description": "Interview Preparation – Virtual, 2 hours Learn how to interview successfully using a simple formula to showcase your skills and how to prepare good answers to the tough interview questions. To sign up for a workshop go to Connecting Colorado and create an account and look under Events. A link to...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/interview-preparation-35/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "8e67ecb9b10e",
           "title": "Front Range Agility Club UKI Dog Agility",
           "start": "2027-01-08T09:00:00-07:00",
@@ -375,6 +423,54 @@
           ]
         },
         {
+          "id": "5e5fba46501f",
+          "title": "Essential Skills",
+          "start": "2027-01-11T13:00:00-07:00",
+          "end": "2027-01-11T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/essential-skills-16/",
+          "description": "Essential Skills – Virtual, 1.5 hours This workshop focuses on the core skills needed to succeed in today’s evolving workplace and build long-term career growth. Participants will learn which essential skills are most valued by employers and examine current and emerging labor market trends that h...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/essential-skills-16/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "59f085d1dc49",
+          "title": "Updating and Tailoring Your Resume",
+          "start": "2027-01-14T13:00:00-07:00",
+          "end": "2027-01-14T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/updating-and-tailoring-your-resume-50/",
+          "description": "Updating and Tailoring Your Resume, Virtual workshop – 1.5 hours Learn what the current trends are in resume writing and how to tailor your resume to the position to get your resume noticed. To sign up for a workshop, go to Connecting Colorado to create an account, and click on Workshops. A link...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/updating-and-tailoring-your-resume-50/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "f7a9cbdec30f",
           "title": "Denver Samoyed Association Dog Agility Trial",
           "start": "2027-01-16T07:00:00-07:00",
@@ -507,6 +603,54 @@
           ]
         },
         {
+          "id": "2645ac551945",
+          "title": "Future of Work",
+          "start": "2027-01-19T13:00:00-07:00",
+          "end": "2027-01-19T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/future-of-work-33/",
+          "description": "Future of Work – Virtual, 2 hours The future of work may seem uncertain, scary, even exciting. Many jobs will change, some will disappear & others will be created. There will be AI, automation, & even some robots. Learn about future of work trends & how to prepare to be a thriving part of this fu...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/future-of-work-33/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "64c7882073d6",
+          "title": "Get Strategic About Your Job Search",
+          "start": "2027-01-20T13:00:00-07:00",
+          "end": "2027-01-20T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/get-strategic-about-your-job-search-32/",
+          "description": "Get Strategic About Your Job Search, Virtual, 1.5 hours Tap into the hidden job market and discover the importance of networking in your job search. 50% of jobs are never advertised or posted. Learn innovative ways to find the hidden jobs and get referred. To sign up for a workshop go to Connecti...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/get-strategic-about-your-job-search-32/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "2fad5c2f4f57",
           "title": "Wolf Moon Night Hike",
           "start": "2027-01-22T16:45:00-07:00",
@@ -591,6 +735,30 @@
           ]
         },
         {
+          "id": "a70c6be1188f",
+          "title": "Capable & Confident in the Job Search",
+          "start": "2027-01-25T09:00:00-07:00",
+          "end": "2027-01-25T10:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-32/",
+          "description": "Capable & Confident in the Job Search Virtual, 1.5 hour Job hunting has many layers and can be difficult to navigate. If you’re discouraged and frustrated, this workshop is for you. Get re-energized for job search and build confidence for that next interview. To sign up for this workshop, go to C...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-32/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "e94f3f0f1520",
           "title": "The Wonder of Winter",
           "start": "2027-01-25T18:00:00-07:00",
@@ -611,6 +779,30 @@
               "name": "boulder-county",
               "url": "https://bouldercounty.gov/event/the-wonder-of-winter-2/",
               "fetchedAt": "2026-12-12T07:13:59Z"
+            }
+          ]
+        },
+        {
+          "id": "04eb0b1dc15e",
+          "title": "Overcoming Difficult Work Histories",
+          "start": "2027-01-26T09:00:00-07:00",
+          "end": "2027-01-26T10:30:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/overcoming-difficult-work-histories-33/",
+          "description": "Overcoming Difficult Work Histories – Virtual, 1.5 hours A bad boss, a toxic workplace, getting fired, burnout… it’s not just you. Many workers have had a difficult work experience that continues to impact them and their work long after leaving that job. Learn about resources to process your expe...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/overcoming-difficult-work-histories-33/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -2464,7 +2656,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2593,7 +2785,7 @@
       ]
     },
     "carousel-of-happiness": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "12e21efc7f1b",
@@ -2620,7 +2812,7 @@
       ]
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2642,102 +2834,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
               "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
-        {
-          "id": "be3c81d9cb0c",
-          "title": "Bilingual Storytime",
-          "start": "2026-12-21T10:00:00-07:00",
-          "end": "2026-12-21T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-21/",
-          "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-21/",
-              "fetchedAt": "2026-12-16T07:12:42Z"
-            }
-          ]
-        },
-        {
-          "id": "f9193c215447",
-          "title": "Councilmember Jake Marsing - Virtual Office Hours",
-          "start": "2026-12-21T10:00:00-07:00",
-          "end": "2026-12-21T12:00:00-07:00",
-          "allDay": false,
-          "venue": "HTTPS://Longmontcolorado.Gov/Event/Councilmember-Jake-Marsing-Virtual-Office-Hours-5/",
-          "venueKey": "https-longmontcolorado-gov-event-councilmember-jake-marsing-virtual-office-hours-5",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/councilmember-jake-marsing-virtual-office-hours-5/",
-          "description": "Your City Council wants to hear from you to learn how they can better serve Longmont. You’re invited to Councilmember Jake Marsing’s virtual office hours to chat about questions, concerns and challenges that you are facing. The office hours will be hosted on Microsoft Teams at the designated time...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/councilmember-jake-marsing-virtual-office-hours-5/",
-              "fetchedAt": "2026-12-16T07:12:42Z"
-            }
-          ]
-        },
-        {
-          "id": "77f3bdd5f17f",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-12-21T10:30:00-07:00",
-          "end": "2026-12-21T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-21/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-21/",
-              "fetchedAt": "2026-12-16T07:12:42Z"
-            }
-          ]
-        },
-        {
-          "id": "391c047639ff",
-          "title": "Best Books of 2026 Storytime",
-          "start": "2026-12-21T14:00:00-07:00",
-          "end": "2026-12-21T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/best-books-of-2026-storytime/",
-          "description": "Library Meeting Rooms No registration required This program is in English Join us for the Library’s annual celebration of our favorite kids’ and teens’ books from the past year! Event includes a 30-minute all-ages storytime highlighting the best books of 2026 from 2-2:30 pm, bookmarks to take hom...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/best-books-of-2026-storytime/",
-              "fetchedAt": "2026-12-16T07:12:42Z"
             }
           ]
         },
@@ -3220,6 +3316,101 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-12-26/",
               "fetchedAt": "2026-12-21T07:13:46Z"
+            }
+          ]
+        },
+        {
+          "id": "8445ad12a162",
+          "title": "Kids' Creative Movement Class",
+          "start": "2026-12-27T14:00:00-07:00",
+          "end": "2026-12-27T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
+          "description": "Best for 3-5 year-olds with caregivers Library Meeting Rooms No registration required This program will be presented in English Join Mimi Ferrie, a movement educator and community leader at Anima Arts, for creative movement classes celebrating the way children experience the world: through curios...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "7201f7e5a38c",
+          "title": "Bilingual Storytime",
+          "start": "2026-12-28T10:00:00-07:00",
+          "end": "2026-12-28T10:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
+          "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "bcb2b8f0bf6c",
+          "title": "All Ages Stay & Play Monday",
+          "start": "2026-12-28T10:30:00-07:00",
+          "end": "2026-12-28T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
+          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "d60f56911a14",
+          "title": "Navigators",
+          "start": "2026-12-28T16:00:00-07:00",
+          "end": "2026-12-28T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Youth Center",
+          "venueKey": "longmont-youth-center",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
+          "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         }
@@ -3736,11 +3927,11 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "e2f2f882d127",
@@ -9982,7 +10173,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14324,7 +14515,7 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "533f3d7fe604",
@@ -15258,36 +15449,6 @@
           ]
         },
         {
-          "id": "3569f5337836",
-          "title": "Boulder Ensemble Theatre Company (BETC): New Year’s Eve Spectacular",
-          "start": "2026-12-31T07:00:00-07:00",
-          "end": "2026-12-31T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Gordon Gamm Theater",
-          "venueKey": "gordon-gamm-theater",
-          "city": "Boulder",
-          "category": "holiday-seasonal",
-          "tags": [
-            "new-years"
-          ],
-          "size": "L",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
-          "description": "TICKETS Join our New Year’s Eve tradition! Chat over drinks then laugh to the novel, nifty, 1940s-era improv comedy of The King Penny Radio Show – directed by Libby Zambrano and Matt Zambrano. We’ll toast 2027 at 9pm (Nova Scotia time!) then kick up our heels to the music of the Dave Fulker Band!",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
           "id": "a5f3e0fcd0e5",
           "title": "Nova ’78 | Dec 29 – Jan 3",
           "start": "2026-12-31T17:00:00-07:00",
@@ -15313,6 +15474,36 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-31/",
+              "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "3569f5337836",
+          "title": "Boulder Ensemble Theatre Company (BETC): New Year’s Eve Spectacular",
+          "start": "2026-12-31T19:00:00-07:00",
+          "end": "2026-12-31T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "holiday-seasonal",
+          "tags": [
+            "new-years"
+          ],
+          "size": "L",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
+          "description": "TICKETS Join our New Year’s Eve tradition! Chat over drinks then laugh to the novel, nifty, 1940s-era improv comedy of The King Penny Radio Show – directed by Libby Zambrano and Matt Zambrano. We’ll toast 2027 at 9pm (Nova Scotia time!) then kick up our heels to the music of the Dave Fulker Band!",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -15682,6 +15873,156 @@
           ]
         },
         {
+          "id": "4d919f9e21e7",
+          "title": "Minotaur",
+          "start": "2027-01-06T16:00:00-07:00",
+          "end": "2027-01-06T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/minotaur/2027-01-06/",
+          "description": "TICKETS Jan 6-10 The latest from Oscar® nominated writer-director Andrey Zvyagintsev (Loveless, Leviathan), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/minotaur/2027-01-06/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "be1ef92dbf03",
+          "title": "Nuisance Bear",
+          "start": "2027-01-06T19:00:00-07:00",
+          "end": "2027-01-06T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/nuisance-bear/2027-01-06/",
+          "description": "TICKETS Jan 6-10 For thousands of years, polar bears have migrated along the shores of Hudson Bay in northern Canada. Today, that ancient rhythm collides with a human world of tourism, surveillance, and control. Nuisance Bear immerses viewers in the experience of a polar bear forced to navigate t...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nuisance-bear/2027-01-06/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "499f3bffc07e",
+          "title": "Nuisance Bear",
+          "start": "2027-01-07T16:30:00-07:00",
+          "end": "2027-01-07T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/nuisance-bear/2027-01-07/",
+          "description": "TICKETS Jan 6-10 For thousands of years, polar bears have migrated along the shores of Hudson Bay in northern Canada. Today, that ancient rhythm collides with a human world of tourism, surveillance, and control. Nuisance Bear immerses viewers in the experience of a polar bear forced to navigate t...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nuisance-bear/2027-01-07/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "c5d5730f6058",
+          "title": "Minotaur",
+          "start": "2027-01-07T19:00:00-07:00",
+          "end": "2027-01-07T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/minotaur/2027-01-07/",
+          "description": "TICKETS Jan 6-10 The latest from Oscar® nominated writer-director Andrey Zvyagintsev (Loveless, Leviathan), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/minotaur/2027-01-07/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "5d994cb68436",
+          "title": "Minotaur",
+          "start": "2027-01-08T15:30:00-07:00",
+          "end": "2027-01-08T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/minotaur/2027-01-08/",
+          "description": "TICKETS Jan 6-10 The latest from Oscar® nominated writer-director Andrey Zvyagintsev (Loveless, Leviathan), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/minotaur/2027-01-08/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "4bbd312f59aa",
           "title": "The Strawberry Film & Panel Discussion",
           "start": "2027-01-08T18:00:00-07:00",
@@ -15709,6 +16050,126 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/the-strawberry-film-panel-discussion/",
               "fetchedAt": "2026-12-03T07:22:40Z"
+            }
+          ]
+        },
+        {
+          "id": "ea48b04c8a2c",
+          "title": "Nuisance Bear",
+          "start": "2027-01-08T18:30:00-07:00",
+          "end": "2027-01-08T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/nuisance-bear/2027-01-08/",
+          "description": "TICKETS Jan 6-10 For thousands of years, polar bears have migrated along the shores of Hudson Bay in northern Canada. Today, that ancient rhythm collides with a human world of tourism, surveillance, and control. Nuisance Bear immerses viewers in the experience of a polar bear forced to navigate t...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nuisance-bear/2027-01-08/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "b8c4136d302d",
+          "title": "Friday Night Weird: Light Pillar",
+          "start": "2027-01-08T20:30:00-07:00",
+          "end": "2027-01-08T22:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/friday-night-weird-light-pillar/",
+          "description": "TICKETS Jan 8 In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to act in the studio’s movies. Unable to pay Zha’s salary, the studio’s owner offers him a virtual reality headset as partial compensation. Zha is soo...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/friday-night-weird-light-pillar/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "f0e6515f4971",
+          "title": "Nuisance Bear",
+          "start": "2027-01-09T17:00:00-07:00",
+          "end": "2027-01-09T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/nuisance-bear/2027-01-09/",
+          "description": "TICKETS Jan 6-10 For thousands of years, polar bears have migrated along the shores of Hudson Bay in northern Canada. Today, that ancient rhythm collides with a human world of tourism, surveillance, and control. Nuisance Bear immerses viewers in the experience of a polar bear forced to navigate t...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nuisance-bear/2027-01-09/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "cdb3b4024ca9",
+          "title": "Minotaur",
+          "start": "2027-01-09T19:00:00-07:00",
+          "end": "2027-01-09T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/minotaur/2027-01-09/",
+          "description": "TICKETS Jan 6-10 The latest from Oscar® nominated writer-director Andrey Zvyagintsev (Loveless, Leviathan), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/minotaur/2027-01-09/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -15804,6 +16265,36 @@
           ]
         },
         {
+          "id": "cfcbbffe7558",
+          "title": "Minotaur",
+          "start": "2027-01-10T14:00:00-07:00",
+          "end": "2027-01-10T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/minotaur/2027-01-10/",
+          "description": "TICKETS Jan 6-10 The latest from Oscar® nominated writer-director Andrey Zvyagintsev (Loveless, Leviathan), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times. Russia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/minotaur/2027-01-10/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "e5506c93ed98",
           "title": "Then and Now: Children of Holocaust Survivors Speak Screening and Panel Discussion",
           "start": "2027-01-10T15:00:00-07:00",
@@ -15862,6 +16353,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/2/",
               "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "684f6e8743fe",
+          "title": "Nuisance Bear",
+          "start": "2027-01-10T17:00:00-07:00",
+          "end": "2027-01-10T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/nuisance-bear/2027-01-10/",
+          "description": "TICKETS Jan 6-10 For thousands of years, polar bears have migrated along the shores of Hudson Bay in northern Canada. Today, that ancient rhythm collides with a human world of tourism, surveillance, and control. Nuisance Bear immerses viewers in the experience of a polar bear forced to navigate t...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nuisance-bear/2027-01-10/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -15925,6 +16446,36 @@
           ]
         },
         {
+          "id": "8e806e07ef0c",
+          "title": "All of a Sudden",
+          "start": "2027-02-06T19:00:00-07:00",
+          "end": "2027-02-06T22:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/all-of-a-sudden/2027-02-06/",
+          "description": "TICKETS Feb 6-7 Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will pro...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/all-of-a-sudden/2027-02-06/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "7e952a9e010d",
           "title": "Ars Nova Singers Presents: Sound & Motion",
           "start": "2027-02-06T19:30:00-07:00",
@@ -15951,6 +16502,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/ars-nova-singers-presents-sound-motion/2027-02-06/",
               "fetchedAt": "2026-12-05T07:12:04Z"
+            }
+          ]
+        },
+        {
+          "id": "cef097b5acba",
+          "title": "All of a Sudden",
+          "start": "2027-02-07T14:00:00-07:00",
+          "end": "2027-02-07T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/all-of-a-sudden/2027-02-07/",
+          "description": "TICKETS Feb 6-7 Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will pro...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/all-of-a-sudden/2027-02-07/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -16045,6 +16626,186 @@
           ]
         },
         {
+          "id": "5972d756000e",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-10T16:30:00-07:00",
+          "end": "2027-02-10T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-10/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-10/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "cd40a8de823a",
+          "title": "Coward",
+          "start": "2027-02-10T19:00:00-07:00",
+          "end": "2027-02-10T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/coward/2027-02-10/",
+          "description": "TICKETS Feb 10-14 Set at the height of World War I in the shadows of the Belgian trenches, Lukas Dhont’s COWARD unfolds as an epic, intimate journey of youthful self discovery through love, art, and survival. Pierre arrives at the front lines as a young soldier eager to find his footing in a worl...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/coward/2027-02-10/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "e1427fbb6556",
+          "title": "Coward",
+          "start": "2027-02-11T16:30:00-07:00",
+          "end": "2027-02-11T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/coward/2027-02-11/",
+          "description": "TICKETS Feb 10-14 Set at the height of World War I in the shadows of the Belgian trenches, Lukas Dhont’s COWARD unfolds as an epic, intimate journey of youthful self discovery through love, art, and survival. Pierre arrives at the front lines as a young soldier eager to find his footing in a worl...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/coward/2027-02-11/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "59beb834f520",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-11T19:00:00-07:00",
+          "end": "2027-02-11T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-11/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-11/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "1c5966abb817",
+          "title": "Coward",
+          "start": "2027-02-12T15:30:00-07:00",
+          "end": "2027-02-12T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/coward/2027-02-12/",
+          "description": "TICKETS Feb 10-14 Set at the height of World War I in the shadows of the Belgian trenches, Lukas Dhont’s COWARD unfolds as an epic, intimate journey of youthful self discovery through love, art, and survival. Pierre arrives at the front lines as a young soldier eager to find his footing in a worl...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/coward/2027-02-12/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "b9266752f955",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-12T18:00:00-07:00",
+          "end": "2027-02-12T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-12/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-12/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "b5aae05b647f",
           "title": "CU Boulder 2nd Year Creative Writing MFA Reading",
           "start": "2027-02-12T19:00:00-07:00",
@@ -16101,6 +16862,66 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/mariposa-collective-resilience/2027-02-12/",
               "fetchedAt": "2026-11-20T07:13:46Z"
+            }
+          ]
+        },
+        {
+          "id": "b03224be555d",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-13T16:00:00-07:00",
+          "end": "2027-02-13T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "51c63ac4ae1a",
+          "title": "Coward",
+          "start": "2027-02-13T18:00:00-07:00",
+          "end": "2027-02-13T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/coward/2027-02-13/",
+          "description": "TICKETS Feb 10-14 Set at the height of World War I in the shadows of the Belgian trenches, Lukas Dhont’s COWARD unfolds as an epic, intimate journey of youthful self discovery through love, art, and survival. Pierre arrives at the front lines as a young soldier eager to find his footing in a worl...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/coward/2027-02-13/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -16165,6 +16986,156 @@
           ]
         },
         {
+          "id": "f8cf4cbf5d9b",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-14T14:00:00-07:00",
+          "end": "2027-02-14T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-14/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-14/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "e762d29795c9",
+          "title": "Coward",
+          "start": "2027-02-14T16:30:00-07:00",
+          "end": "2027-02-14T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/coward/2027-02-14/",
+          "description": "TICKETS Feb 10-14 Set at the height of World War I in the shadows of the Belgian trenches, Lukas Dhont’s COWARD unfolds as an epic, intimate journey of youthful self discovery through love, art, and survival. Pierre arrives at the front lines as a young soldier eager to find his footing in a worl...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/coward/2027-02-14/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "dcacdc11e23f",
+          "title": "Bunker",
+          "start": "2027-02-17T16:30:00-07:00",
+          "end": "2027-02-17T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-17/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-17/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "dbad37e503a2",
+          "title": "High Ground",
+          "start": "2027-02-17T19:00:00-07:00",
+          "end": "2027-02-17T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/high-ground/2027-02-17/",
+          "description": "TICKETS Feb 17-21 In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a lake in the remote backcountry of Yosemite National Park. What followed was anything but ordinary. A group of ultra athletic, dare-devil young climbers from the legendary Camp 4...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/high-ground/2027-02-17/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "5bc23209900d",
+          "title": "High Ground",
+          "start": "2027-02-18T16:30:00-07:00",
+          "end": "2027-02-18T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/high-ground/2027-02-18/",
+          "description": "TICKETS Feb 17-21 In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a lake in the remote backcountry of Yosemite National Park. What followed was anything but ordinary. A group of ultra athletic, dare-devil young climbers from the legendary Camp 4...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/high-ground/2027-02-18/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "505b6ea6114e",
           "title": "Music at the Dairy presents Alash",
           "start": "2027-02-18T19:00:00-07:00",
@@ -16223,6 +17194,66 @@
           ]
         },
         {
+          "id": "d7eeb8c2430b",
+          "title": "Bunker",
+          "start": "2027-02-18T19:00:00-07:00",
+          "end": "2027-02-18T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-18/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-18/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "d8b7a30fa28c",
+          "title": "Bunker",
+          "start": "2027-02-19T16:00:00-07:00",
+          "end": "2027-02-19T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-19/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-19/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "775c1b94970d",
           "title": "COmpass REsonance: JOURNEY OF A THOUSAND PIPES featuring Christopher Holman",
           "start": "2027-02-19T18:30:00-07:00",
@@ -16253,6 +17284,36 @@
           ]
         },
         {
+          "id": "a1154dbcca29",
+          "title": "High Ground",
+          "start": "2027-02-19T18:30:00-07:00",
+          "end": "2027-02-19T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/high-ground/2027-02-19/",
+          "description": "TICKETS Feb 17-21 In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a lake in the remote backcountry of Yosemite National Park. What followed was anything but ordinary. A group of ultra athletic, dare-devil young climbers from the legendary Camp 4...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/high-ground/2027-02-19/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "3b0149d2af52",
           "title": "Local Theater Company: Faster Horses | Feb 18 – Mar 13",
           "start": "2027-02-19T19:00:00-07:00",
@@ -16277,6 +17338,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/local-theater-company-faster-horses/2027-02-19/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "3b9e42820921",
+          "title": "High Ground",
+          "start": "2027-02-20T17:00:00-07:00",
+          "end": "2027-02-20T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/high-ground/2027-02-20/",
+          "description": "TICKETS Feb 17-21 In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a lake in the remote backcountry of Yosemite National Park. What followed was anything but ordinary. A group of ultra athletic, dare-devil young climbers from the legendary Camp 4...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/high-ground/2027-02-20/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -16339,6 +17430,36 @@
           ]
         },
         {
+          "id": "e2ce63778908",
+          "title": "Bunker",
+          "start": "2027-02-20T19:30:00-07:00",
+          "end": "2027-02-20T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-20/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-20/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "30f581dbca88",
           "title": "MAD LIBrarians",
           "start": "2027-02-21T11:00:00-07:00",
@@ -16369,6 +17490,36 @@
           ]
         },
         {
+          "id": "5902c68a80b6",
+          "title": "High Ground",
+          "start": "2027-02-21T14:00:00-07:00",
+          "end": "2027-02-21T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/high-ground/2027-02-21/",
+          "description": "TICKETS Feb 17-21 In the winter of 1976, a small plane carrying millions of dollars’ worth of marijuana crashed into a lake in the remote backcountry of Yosemite National Park. What followed was anything but ordinary. A group of ultra athletic, dare-devil young climbers from the legendary Camp 4...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/high-ground/2027-02-21/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
           "id": "d88ee52004f0",
           "title": "Local Theater Company: Faster Horses | Feb 18 – Mar 13",
           "start": "2027-02-21T14:00:00-07:00",
@@ -16393,6 +17544,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/local-theater-company-faster-horses/2027-02-21/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "4da1649cfea8",
+          "title": "Bunker",
+          "start": "2027-02-21T16:00:00-07:00",
+          "end": "2027-02-21T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-21/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-21/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -18445,7 +19626,7 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "b2b598c0e04f",
@@ -19554,11 +20735,11 @@
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-20T07:12:13Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -19632,7 +20813,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -30693,23 +31874,23 @@
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -30866,7 +32047,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -30874,23 +32055,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -31005,11 +32186,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "7d15b0e7bdd5",
@@ -31257,35 +32438,35 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -31315,7 +32496,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "be00e76fe95b",
@@ -31518,10 +32699,10 @@
           ]
         },
         {
-          "id": "f28c0c9f304f",
+          "id": "432a08e96002",
           "title": "Shanahan Ridge, Mesa and Big Bluestem - 5 miles and 880ft EG",
-          "start": "2027-02-02T10:00:00-07:00",
-          "end": "2027-02-02T13:00:00-07:00",
+          "start": "2027-02-04T10:00:00-07:00",
+          "end": "2027-02-04T13:00:00-07:00",
           "allDay": false,
           "venue": "Shanahan Trailhead",
           "venueKey": "shanahan-trailhead",
@@ -31530,7 +32711,7 @@
           "tags": [],
           "size": "S",
           "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317903333/",
-          "description": "Let's hike the Shanahan-North Fork trail up to Mesa trail. We will follow the Mesa trail to Upper Big Bluestem trail and return to the trailhead via Lower Big Bluestem and the Bluestem Connector trails for a total of 5 miles and about 880 feet elevation gain. Please bring micro spikes, layers, wa...",
+          "description": "Let's hike the Shanahan-North Fork trail up to Mesa trail. We will follow the Mesa trail to Upper Big Bluestem trail and return to the trailhead via Lower Big Bluestem and the Bluestem Connector trails for a total of 5 miles and about 880 feet elevation gain. We will hike at a pace of approximate...",
           "location": {
             "address": "South Boulder Boulder, CO United States, Boulder, CO, Boulder, CO"
           },
@@ -31538,40 +32719,15 @@
             {
               "name": "meetup-boulder-wilderness-hiking",
               "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317903333/",
-              "fetchedAt": "2026-12-21T07:13:46Z"
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
-        {
-          "id": "d46525748c50",
-          "title": "Write Together - BWA @ Broomfield",
-          "start": "2026-12-21T08:00:00-07:00",
-          "end": "2026-12-21T11:00:00-07:00",
-          "allDay": false,
-          "venue": "La Belle French Bakery",
-          "venueKey": "la-belle-french-bakery",
-          "city": "Broomfield",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/",
-          "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
-          "location": {
-            "address": "1170 Hwy 287 N, Broomfield, CO, Broomfield, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/",
-              "fetchedAt": "2026-12-07T07:16:39Z"
-            }
-          ]
-        },
         {
           "id": "303eb4e88965",
           "title": "BWA Movie night: It's a Wonderful Life",
@@ -31798,19 +32954,44 @@
               "fetchedAt": "2026-12-18T07:12:55Z"
             }
           ]
+        },
+        {
+          "id": "d3c0aede4d51",
+          "title": "BWA Write (Work) Together",
+          "start": "2027-01-14T08:00:00-07:00",
+          "end": "2027-01-14T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Neptune Café & Bar",
+          "venueKey": "neptune-cafe-and-bar",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+          "description": "Though writing tends to be a solitary activity, sometimes having a partner or three nearby with their heads down, crafting away, can help our own concentration and process. It's also nice to know that we're not alone in this love of storytelling or trying to turn our thoughts into coherent senten...",
+          "location": {
+            "address": "633 S Broadway, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -31908,7 +33089,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -32033,15 +33214,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -32139,19 +33320,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -32291,11 +33472,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "1b2ec5027b72",
@@ -32400,31 +33581,6 @@
               "name": "meetup-longmont-walks",
               "url": "https://www.meetup.com/longmont-walks/events/316623523/",
               "fetchedAt": "2026-12-05T07:12:04Z"
-            }
-          ]
-        },
-        {
-          "id": "a34cdeabf662",
-          "title": "Longmont Walks Land Listening",
-          "start": "2027-01-03T10:00:00-07:00",
-          "end": "2027-01-03T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Left Hand Grange Park",
-          "venueKey": "left-hand-grange-park",
-          "city": "Niwot",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/longmont-walks/events/317888499/",
-          "description": "# TYPE: Community & Reflective Walk | PACE: Conversational and contemplative with stops | TERRAIN: Dirt trails and sidewalks | DISTANCE: Approximately 2.4 miles | Join us for a walk through the beautiful trails of Niwot as we welcome the new year, connect with our community, and take some intenti...",
-          "location": {
-            "address": "8296 Niwot Rd, Niwot, CO 80503, USA, Niwot, CO, Niwot, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-longmont-walks",
-              "url": "https://www.meetup.com/longmont-walks/events/317888499/",
-              "fetchedAt": "2026-12-20T07:12:13Z"
             }
           ]
         },
@@ -32562,15 +33718,42 @@
               "fetchedAt": "2026-12-17T07:12:11Z"
             }
           ]
+        },
+        {
+          "id": "42636684a0a8",
+          "title": "Pella Crossing Noon Hour Nature Walk",
+          "start": "2027-01-22T12:00:00-07:00",
+          "end": "2027-01-22T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Pella Crossing",
+          "venueKey": "pella-crossing",
+          "city": "Longmont",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/longmont-walks/events/317381917/",
+          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
+          "location": {
+            "address": "11600 N 75th St, Longmont, CO, Longmont, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-longmont-walks",
+              "url": "https://www.meetup.com/longmont-walks/events/317381917/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
         }
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "346fb4a2b780",
@@ -32600,7 +33783,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "cec9ba900fa9",
@@ -32661,15 +33844,15 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -32701,7 +33884,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "3c711b1551f2",
@@ -32969,15 +34152,15 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -33008,7 +34191,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -33061,7 +34244,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-20T07:12:13Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -33091,7 +34274,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": [
         {
           "id": "ed2d630772be",
@@ -37316,15 +38499,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-21T07:13:46Z",
+      "fetchedAt": "2026-12-22T01:38:36Z",
       "events": []
     }
   }
