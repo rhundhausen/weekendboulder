@@ -8120,6 +8120,28 @@
     ]
   },
   {
+    "id": "89eda20a5416",
+    "title": "Free Help Tech",
+    "start": "2026-12-14T16:00:00-07:00",
+    "end": "2026-12-14T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/15679826",
+    "description": "Need help with your tech device? Drop in for one-on-one assistance to install apps like Libby, Hoopla, and Kanopy, or get help with your smartphone, tablet, or laptop. We’ll offer tips and troubleshooting to the best of our ability. Sessions are limited to 15 minutes when others are waiting.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/15679826",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
     "id": "bad92c1a0ba2",
     "title": "Navigators",
     "start": "2026-12-14T16:00:00-07:00",
@@ -11172,6 +11194,329 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/songs-and-stories-for-the-longest-night-night-1/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "673ada65c467",
+    "title": "Makerspace Closed Dec. 21-Jan. 1",
+    "start": "2026-12-21",
+    "allDay": true,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerspaceClosureDec2026",
+    "description": "The Studio 775 Makerspace is closed for scheduled downtime and maintenance. Makerspace drop-in hours resume starting Tuesday, Jan. 2. Visit the Makerspace online at https://lafayetteco.gov/Makerspace to learn about the equipment we have, programs we offer, and tools available for making designs.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerspaceClosureDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d46525748c50",
+    "title": "Write Together - BWA @ Broomfield",
+    "start": "2026-12-21T08:00:00-07:00",
+    "end": "2026-12-21T11:00:00-07:00",
+    "allDay": false,
+    "venue": "La Belle French Bakery",
+    "venueKey": "la-belle-french-bakery",
+    "city": "Broomfield",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/",
+    "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/",
+        "fetchedAt": "2026-12-07T07:16:39Z"
+      }
+    ]
+  },
+  {
+    "id": "be3c81d9cb0c",
+    "title": "Bilingual Storytime",
+    "start": "2026-12-21T10:00:00-07:00",
+    "end": "2026-12-21T10:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-21/",
+    "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-21/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "f9193c215447",
+    "title": "Councilmember Jake Marsing - Virtual Office Hours",
+    "start": "2026-12-21T10:00:00-07:00",
+    "end": "2026-12-21T12:00:00-07:00",
+    "allDay": false,
+    "venue": "HTTPS://Longmontcolorado.Gov/Event/Councilmember-Jake-Marsing-Virtual-Office-Hours-5/",
+    "venueKey": "https-longmontcolorado-gov-event-councilmember-jake-marsing-virtual-office-hours-5",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/councilmember-jake-marsing-virtual-office-hours-5/",
+    "description": "Your City Council wants to hear from you to learn how they can better serve Longmont. You’re invited to Councilmember Jake Marsing’s virtual office hours to chat about questions, concerns and challenges that you are facing. The office hours will be hosted on Microsoft Teams at the designated time...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/councilmember-jake-marsing-virtual-office-hours-5/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "77f3bdd5f17f",
+    "title": "All Ages Stay & Play Monday",
+    "start": "2026-12-21T10:30:00-07:00",
+    "end": "2026-12-21T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-21/",
+    "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-21/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "c22525c40ead",
+    "title": "Get Strategic About Your Job Search",
+    "start": "2026-12-21T13:00:00-07:00",
+    "end": "2026-12-21T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Virtual via Zoom",
+    "venueKey": "virtual-via-zoom",
+    "city": "Other",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/get-strategic-about-your-job-search-31/",
+    "description": "Get Strategic About Your Job Search, Virtual, 1.5 hours Tap into the hidden job market and discover the importance of networking in your job search. 50% of jobs are never advertised or posted. Learn innovative ways to find the hidden jobs and get referred. To sign up for a workshop go to Connecti...",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/get-strategic-about-your-job-search-31/",
+        "fetchedAt": "2026-11-17T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "391c047639ff",
+    "title": "Best Books of 2026 Storytime",
+    "start": "2026-12-21T14:00:00-07:00",
+    "end": "2026-12-21T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/best-books-of-2026-storytime/",
+    "description": "Library Meeting Rooms No registration required This program is in English Join us for the Library’s annual celebration of our favorite kids’ and teens’ books from the past year! Event includes a 30-minute all-ages storytime highlighting the best books of 2026 from 2-2:30 pm, bookmarks to take hom...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/best-books-of-2026-storytime/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "dfb05fda15ff",
+    "title": "See December 14 - Water Advisory Board",
+    "start": "2026-12-21T15:00:00-07:00",
+    "end": "2026-12-21T17:00:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/water-advisory-board-11/",
+    "description": "The Water Advisory Board meetings are held in the Eagle Conference Room at 1100 South Sherman Street, Longmont, CO 80501. To attend, please contact Heather McIntyre, Recording Secretary, at heather.mcintyre@longmontcolorado.gov. Click to visit the City’s Agenda Management Portal to search for mor...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/water-advisory-board-11/",
+        "fetchedAt": "2026-12-16T07:12:42Z"
+      }
+    ]
+  },
+  {
+    "id": "0bdc8e09050d",
+    "title": "Navigators",
+    "start": "2026-12-21T16:00:00-07:00",
+    "end": "2026-12-21T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-21/",
+    "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-21/",
+        "fetchedAt": "2026-12-17T07:12:11Z"
+      }
+    ]
+  },
+  {
+    "id": "fc6281bff957",
+    "title": "High School Group",
+    "start": "2026-12-21T16:00:00-07:00",
+    "end": "2026-12-21T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-21/",
+    "description": "In High School Group, you will build community by getting to know yourself and others. Whether you’re into creating, discovering new places, or just looking to try something different, this group is all about making meaningful connections and experiences and connections. The Zone opens: 3 pm Snac...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-21/",
+        "fetchedAt": "2026-12-17T07:12:11Z"
+      }
+    ]
+  },
+  {
+    "id": "7a4faca66ef9",
+    "title": "Writers Group - Drop In",
+    "start": "2026-12-21T18:00:00-07:00",
+    "end": "2026-12-21T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
+    "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b090dbce03a6",
+    "title": "Drop-in Writers Group (for Adults)",
+    "start": "2026-12-21T18:00:00-07:00",
+    "end": "2026-12-21T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-21/",
+    "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-21/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "533f3d7fe604",
+    "title": "Songs and Stories for the Longest Night (night 2)",
+    "start": "2026-12-21T19:00:00-07:00",
+    "end": "2026-12-21T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/songs-and-stories-for-the-longest-night-night-2/",
+    "description": "TICKETS As the longest nights of the year approach, gather in warmth and community for an unforgettable evening of music and storytelling. Songs and Stories for the Longest Night is more than a concert—it’s an evening to connect, reflect, and celebrate the beauty of light in the darkness. Liz Bar...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/songs-and-stories-for-the-longest-night-night-2/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d92bec5fa0ae",
+    "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+    "start": "2026-12-21T19:00:00-07:00",
+    "end": "2026-12-21T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-21/",
+    "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-21/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
       }
     ]
   }
