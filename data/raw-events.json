@@ -1,33 +1,9 @@
 {
-  "asOf": "2026-12-22T07:00:00Z",
+  "asOf": "2026-12-23T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "491ad6ee3a5b",
-          "title": "Capable & Confident in the Job Search",
-          "start": "2026-12-22T13:00:00-07:00",
-          "end": "2026-12-22T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Virtual via Zoom",
-          "venueKey": "virtual-via-zoom",
-          "city": "Other",
-          "category": "learning-business",
-          "tags": [
-            "workshop"
-          ],
-          "size": "S",
-          "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-31/",
-          "description": "Capable & Confident in the Job Search Virtual, 1.5 hour Job hunting has many layers and can be difficult to navigate. If you’re discouraged and frustrated, this workshop is for you. Get re-energized for job search and build confidence for that next interview. To sign up for this workshop, go to C...",
-          "sources": [
-            {
-              "name": "boulder-county",
-              "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-31/",
-              "fetchedAt": "2026-11-17T07:13:48Z"
-            }
-          ]
-        },
         {
           "id": "e7661cfc2d69",
           "title": "Niwot Auction New Years Day Auction",
@@ -423,6 +399,30 @@
           ]
         },
         {
+          "id": "1ac25070b811",
+          "title": "Career Club – VIRTUAL",
+          "start": "2027-01-14T09:00:00-07:00",
+          "end": "2027-01-14T10:00:00-07:00",
+          "allDay": false,
+          "venue": "Virtual via Zoom",
+          "venueKey": "virtual-via-zoom",
+          "city": "Other",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/career-club-virtual/",
+          "description": "A virtual group space designed to provide an informational environment to ask questions, share experiences, learn from peers, and receive general career guidance from Workforce Boulder County’s Training Team. Unlike workshops, Career Club follows an open-ended format and does not utilize a standa...",
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/career-club-virtual/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "59f085d1dc49",
           "title": "Updating and Tailoring Your Resume",
           "start": "2027-01-14T13:00:00-07:00",
@@ -603,6 +603,33 @@
           ]
         },
         {
+          "id": "a39571820855",
+          "title": "Career Club – IN PERSON – LONGMONT OFFICE",
+          "start": "2027-01-20T10:00:00-07:00",
+          "end": "2027-01-20T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Workforce Longmont Office",
+          "venueKey": "workforce-longmont-office",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/career-club-in-person-longmont-office/",
+          "description": "An in-person group space designed to provide an informational environment to ask questions, share experiences, learn from peers, and receive general career guidance from Workforce Boulder County’s Training Team. Unlike workshops, Career Club follows an open-ended format and does not utilize a sta...",
+          "location": {
+            "address": "515 Coffman St, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/career-club-in-person-longmont-office/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "64c7882073d6",
           "title": "Get Strategic About Your Job Search",
           "start": "2027-01-20T13:00:00-07:00",
@@ -779,6 +806,33 @@
               "name": "boulder-county",
               "url": "https://bouldercounty.gov/event/overcoming-difficult-work-histories-33/",
               "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "62b60a98b263",
+          "title": "Career Club – IN PERSON – LONGMONT OFFICE",
+          "start": "2027-01-27T10:00:00-07:00",
+          "end": "2027-01-27T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Workforce Longmont Office",
+          "venueKey": "workforce-longmont-office",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/career-club-in-person-longmont-office-2/",
+          "description": "An in-person group space designed to provide an informational environment to ask questions, share experiences, learn from peers, and receive general career guidance from Workforce Boulder County’s Training Team. Unlike workshops, Career Club follows an open-ended format and does not utilize a sta...",
+          "location": {
+            "address": "515 Coffman St, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/career-club-in-person-longmont-office-2/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -2632,7 +2686,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2788,7 +2842,7 @@
       ]
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2810,123 +2864,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
               "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
-        {
-          "id": "621fefbeba4e",
-          "title": "Toddler Storytime",
-          "start": "2026-12-22T10:00:00-07:00",
-          "end": "2026-12-22T10:20:00-07:00",
-          "allDay": false,
-          "venue": "City of Longmont",
-          "venueKey": "city-of-longmont",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-22/",
-          "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-22/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "9365f73b5828",
-          "title": "Toddler Stay & Play",
-          "start": "2026-12-22T10:30:00-07:00",
-          "end": "2026-12-22T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-22/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-22/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "9b042f480b07",
-          "title": "Open LEGO Build!",
-          "start": "2026-12-22T14:00:00-07:00",
-          "end": "2026-12-22T16:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/open-lego-build-2/2026-12-22/",
-          "description": "Library Meeting Rooms Registration is not required K-5th graders Let’s get the LEGOs out! The building space (also known as the Library Meeting Rooms) will be open for builders in kindergarten through 5th grade. Drop in anytime during the program. This program is generously supported by the Frien...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/open-lego-build-2/2026-12-22/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "140c6d798e0a",
-          "title": "Snacks & Antojitos",
-          "start": "2026-12-22T16:00:00-07:00",
-          "end": "2026-12-22T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-22/",
-          "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-22/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "e3d89559fcb2",
-          "title": "Open Chess Night @ the Library",
-          "start": "2026-12-22T17:30:00-07:00",
-          "end": "2026-12-22T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-22/",
-          "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-22/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
             }
           ]
         },
@@ -3440,11 +3377,129 @@
               "fetchedAt": "2026-12-22T07:12:09Z"
             }
           ]
+        },
+        {
+          "id": "67935e6b93a6",
+          "title": "[Online] English Conversation Group",
+          "start": "2026-12-29T18:00:00-07:00",
+          "end": "2026-12-29T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Virtual Meeting",
+          "venueKey": "virtual-meeting",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
+          "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "695fa520498a",
+          "title": "Baby Storytime",
+          "start": "2026-12-30T10:00:00-07:00",
+          "end": "2026-12-30T10:20:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
+          "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "9cf9de47950e",
+          "title": "Baby Stay & Play",
+          "start": "2026-12-30T10:30:00-07:00",
+          "end": "2026-12-30T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
+          "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "97c8f4fe7942",
+          "title": "Noon Year's Eve Party",
+          "start": "2026-12-31T11:00:00-07:00",
+          "end": "2026-12-31T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/noon-years-party-2/",
+          "description": "For K-5th graders Meeting Room A/B No registration required This program is in English Join us for a special kids’ Noon Year’s Eve Party! We’ll ring in 2027 with a dance party, photo booth, and different New Year’s traditions, crafts, and activities from around the world.",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/noon-years-party-2/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "4136720f84ec",
+          "title": "Noon Year's Eve Ice Skating Party",
+          "start": "2026-12-31T11:30:00-07:00",
+          "end": "2026-12-31T12:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Ice Pavilion",
+          "venueKey": "longmont-ice-pavilion",
+          "city": "Longmont",
+          "category": "sports",
+          "tags": [
+            "ice-skating"
+          ],
+          "size": "M",
+          "url": "https://longmontcolorado.gov/event/noon-years-eve-ice-skating-party-2/",
+          "description": "Enjoy festive party favors during this holiday open skate! Arrive at the Longmont Ice Pavilion by 11:30 am to participate in the noon countdown. Regular admission fees apply. Open skate is from 10 am to 4 pm on Dec. 31.",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/noon-years-eve-ice-skating-party-2/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3954,58 +4009,12 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "a7960827c84e",
-          "title": "Double Feature: Dream to Fly & CAPCOM Go! The Apollo Story",
-          "start": "2026-11-22T13:00:00-07:00",
-          "end": "2026-11-22T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/double-feature-dream-to-fly-capcom-go-the-apollo-story-7296",
-          "description": "Join us for our Double Features where we combine our favorite fulldome shows. Dream to Fly - Have you ever dreamt you were flying? Have you ever thought how wonderful would it be to fly free as a bird? Discover the mystery of flight with Leonardo da Vinci, Montgolfier brothers, Wright brothers an...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/double-feature-dream-to-fly-capcom-go-the-apollo-story-7296",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "9bc6d4e4c0e0",
-          "title": "Double Feature: The Incredible Sun & One Sky",
-          "start": "2026-11-22T14:30:00-07:00",
-          "end": "2026-11-22T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "family-friendly"
-          ],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/double-feature-the-incredible-sun-one-sky-8371",
-          "description": "Join us for our family-friendly Double Features where we combine our favorite fulldome shows. The Incredible Sun - Every second the Sun emits million times more energy than the world consumes every year. Where does such a huge amount of power come from? Discover our star through the breathtaking...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/double-feature-the-incredible-sun-one-sky-8371",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
         {
           "id": "afaf45653655",
           "title": "The Nutcracker",
@@ -7747,6 +7756,28 @@
           ]
         },
         {
+          "id": "43cd6e0e92ef",
+          "title": "Students as Partners Spring Showcase 2027",
+          "start": "2027-04-07T15:00:00-06:00",
+          "end": "2027-04-07T17:00:00-06:00",
+          "allDay": false,
+          "venue": "Center for Academic Success and Engagement",
+          "venueKey": "center-for-academic-success-and-engagement",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/students-as-partners-spring-showcase-2027",
+          "description": "Join us in celebrating the inspiring work of this spring’s Students as Partners (SaP) teams. This collaborative program brings faculty and undergraduate students together to co-create student-centered solutions that enhance teaching and learning at CU Boulder. At the showcase, you’ll hear directl...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/students-as-partners-spring-showcase-2027",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "0d8d72729aba",
           "title": "CU Boulder Wind Symphony: Second Spring 2027 Concert",
           "start": "2027-04-07T19:30:00-06:00",
@@ -10064,7 +10095,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14406,66 +14437,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "f3b075f0aa4e",
-          "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
-          "start": "2026-12-22T14:00:00-07:00",
-          "end": "2026-12-22T16:00:00-07:00",
-          "allDay": false,
-          "venue": "Gordon Gamm Theater",
-          "venueKey": "gordon-gamm-theater",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
-          "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
-              "fetchedAt": "2026-12-15T07:17:02Z"
-            }
-          ]
-        },
-        {
-          "id": "919ddb535a55",
-          "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
-          "start": "2026-12-22T19:00:00-07:00",
-          "end": "2026-12-22T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Grace Gamm Theatre",
-          "venueKey": "grace-gamm-theatre",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
-          "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
-              "fetchedAt": "2026-12-15T07:17:02Z"
-            }
-          ]
-        },
         {
           "id": "aaa18a111783",
           "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
@@ -16457,6 +16430,36 @@
           ]
         },
         {
+          "id": "f3ffec7fa2c5",
+          "title": "Improv for All with Brian McManus",
+          "start": "2027-02-09T18:00:00-07:00",
+          "end": "2027-02-09T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Grace Gamm Theatre",
+          "venueKey": "grace-gamm-theatre",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "comedy"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/improv-for-all-with-brian-mcmanus/",
+          "description": "TICKETS Improv is one of the most effective tools we can use to build confidence, better learn to trust our instincts, develop collaboration skills, and find joy in the unknown. This workshop focuses on active listening, emotional truth, spontaneity, and staying present in the moment (in other wo...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/improv-for-all-with-brian-mcmanus/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "5972d756000e",
           "title": "The Friend’s House Is Here",
           "start": "2027-02-10T16:30:00-07:00",
@@ -16697,6 +16700,36 @@
           ]
         },
         {
+          "id": "c032eb371d2b",
+          "title": "Friday Night Weird: Eight Postcards from Utopia",
+          "start": "2027-02-12T20:30:00-07:00",
+          "end": "2027-02-12T22:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/friday-night-weird-eight-postcards-from-utopia/",
+          "description": "TICKETS Feb 12 Eight Postcards from Utopia is a found-footage documentary assembled exclusively out of post-socialist Romanian advertisements. Drawing from the debris of Romania!s long transition period, the film speaks about love and death, the human body and its frailty, the natural and the sup...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/friday-night-weird-eight-postcards-from-utopia/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "b03224be555d",
           "title": "The Friend’s House Is Here",
           "start": "2027-02-13T16:00:00-07:00",
@@ -16826,7 +16859,9 @@
           "venueKey": "boedecker-theater",
           "city": "Boulder",
           "category": "arts-culture",
-          "tags": [],
+          "tags": [
+            "film"
+          ],
           "size": "S",
           "costTier": "$",
           "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-14/",
@@ -17171,6 +17206,36 @@
           ]
         },
         {
+          "id": "ff0aedc8c54f",
+          "title": "Friday Night Weird: Ugly Cry",
+          "start": "2027-02-19T20:30:00-07:00",
+          "end": "2027-02-19T22:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/friday-night-weird-ugly-cry/",
+          "description": "TICKETS Feb 19 When Delaney’s boyfriend leaves town to shoot a splashy zombie movie, she becomes obsessed with a character she’s auditioning for after she learns the producers think she has an “ugly cry.” But when she tries to make her cry prettier, her performance suffers. Can she contort hersel...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/friday-night-weird-ugly-cry/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "3b9e42820921",
           "title": "High Ground",
           "start": "2027-02-20T17:00:00-07:00",
@@ -17437,6 +17502,66 @@
           ]
         },
         {
+          "id": "2faca17f1597",
+          "title": "Rose",
+          "start": "2027-02-24T19:00:00-07:00",
+          "end": "2027-02-24T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/rose/2027-02-24/",
+          "description": "TICKETS Feb 24-28 We only imagine and invent ourselves. Oscar® nominee Sandra Hüller (Anatomy of a Fall, The Zone of Interest) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer’s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rose/2027-02-24/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "2321891c84ae",
+          "title": "Rose",
+          "start": "2027-02-25T16:30:00-07:00",
+          "end": "2027-02-25T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/rose/2027-02-25/",
+          "description": "TICKETS Feb 24-28 We only imagine and invent ourselves. Oscar® nominee Sandra Hüller (Anatomy of a Fall, The Zone of Interest) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer’s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rose/2027-02-25/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "42afc519be7b",
           "title": "Cameron Winter at Carnegie Hall",
           "start": "2027-02-25T19:00:00-07:00",
@@ -17491,6 +17616,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/local-theater-company-faster-horses/2027-02-25/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "7f8fc2ebdbe2",
+          "title": "Rose",
+          "start": "2027-02-26T16:00:00-07:00",
+          "end": "2027-02-26T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/rose/2027-02-26/",
+          "description": "TICKETS Feb 24-28 We only imagine and invent ourselves. Oscar® nominee Sandra Hüller (Anatomy of a Fall, The Zone of Interest) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer’s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rose/2027-02-26/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -17553,6 +17708,122 @@
           ]
         },
         {
+          "id": "2d9126bc9fe8",
+          "title": "Nosilla Dance Project Presents What if? | February 26 – 28, 2027",
+          "start": "2027-02-26T19:30:00-07:00",
+          "end": "2027-02-26T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-26/",
+          "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-26/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "e97242124626",
+          "title": "Friday Night Weird: Game",
+          "start": "2027-02-26T20:30:00-07:00",
+          "end": "2027-02-26T22:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/friday-night-weird-game/",
+          "description": "TICKETS Feb 26 In late summer 1993, a tense and claustrophobic battle of wills and wits unfolds after aging raver David (Marc Bessant) steals a stash of money and drugs, then crashes his car deep in the woods. Trapped in the wreckage, injured and helpless, he hangs suspended between life and deat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/friday-night-weird-game/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "f336490c091a",
+          "title": "From One to Another: Artist Talk",
+          "start": "2027-02-27T13:00:00-07:00",
+          "end": "2027-02-27T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Dairy Arts Center",
+          "venueKey": "dairy-arts-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "M",
+          "costTier": "free",
+          "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
+          "description": "TICKETS What we carry we pass on. From One to Another brings together artist whose work explores inheritance, memory, culture, and transformation curated by Tya Alisa Anthony, the exhibition considers the stories, traditions, materials, and ways of seeing that move between generations, communitie...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "91b96be23eda",
+          "title": "Rose",
+          "start": "2027-02-27T17:30:00-07:00",
+          "end": "2027-02-27T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/rose/2027-02-27/",
+          "description": "TICKETS Feb 24-28 We only imagine and invent ourselves. Oscar® nominee Sandra Hüller (Anatomy of a Fall, The Zone of Interest) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer’s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rose/2027-02-27/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "8699e7e7146a",
           "title": "Local Theater Company: Faster Horses | Feb 18 – Mar 13",
           "start": "2027-02-27T19:00:00-07:00",
@@ -17577,6 +17848,34 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/local-theater-company-faster-horses/2027-02-27/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "753c24039c93",
+          "title": "Nosilla Dance Project Presents What if? | February 26 – 28, 2027",
+          "start": "2027-02-27T19:30:00-07:00",
+          "end": "2027-02-27T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-27/",
+          "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-27/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -17607,6 +17906,64 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/cameron-winter-at-carnegie-hall/2027-02-27/",
               "fetchedAt": "2026-12-22T07:12:09Z"
+            }
+          ]
+        },
+        {
+          "id": "33ae36ce72f6",
+          "title": "Rose",
+          "start": "2027-02-28T13:00:00-07:00",
+          "end": "2027-02-28T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/rose/2027-02-28/",
+          "description": "TICKETS Feb 24-28 We only imagine and invent ourselves. Oscar® nominee Sandra Hüller (Anatomy of a Fall, The Zone of Interest) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer’s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolat...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/rose/2027-02-28/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "7609fd3f0f8b",
+          "title": "Nosilla Dance Project Presents What if? | February 26 – 28, 2027",
+          "start": "2027-02-28T14:00:00-07:00",
+          "end": "2027-02-28T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-28/",
+          "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-28/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -17665,6 +18022,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/cameron-winter-at-carnegie-hall/2027-02-28/",
               "fetchedAt": "2026-12-22T07:12:09Z"
+            }
+          ]
+        },
+        {
+          "id": "b690aa8dfe95",
+          "title": "The Room with Greg Sestero in person",
+          "start": "2027-02-28T17:30:00-07:00",
+          "end": "2027-02-28T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/the-room-with-greg-sestero-in-person/",
+          "description": "TICKETS Feb 28 The event includes a screening of The Room, Q&A with NYT bestselling author/ Room costar Greg Sestero, meet & greet and some exclusive bonus clips of Bob Odenkirk’s tribute of The Room! This cult classic turned sincere, big-budget-style incompetence into unforgettable comedy—and ga...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-room-with-greg-sestero-in-person/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -19605,7 +19992,7 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "b2b598c0e04f",
@@ -20736,11 +21123,11 @@
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20814,7 +21201,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -31875,31 +32262,8 @@
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "65148aa9fb7e",
-          "title": "Intro to Davinci Resolve Editing Class",
-          "start": "2026-12-22T12:00:00-07:00",
-          "end": "2026-12-22T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-          "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
         {
           "id": "a851b3262196",
           "title": "Tour Longmont Public Media",
@@ -32107,19 +32471,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -32276,7 +32640,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -32284,23 +32648,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32415,11 +32779,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "7d15b0e7bdd5",
@@ -32667,35 +33031,35 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32725,34 +33089,8 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "be00e76fe95b",
-          "title": "Flatirons Vista North Trail to Springbrook Loop Trail",
-          "start": "2026-12-22T09:30:00-07:00",
-          "end": "2026-12-22T12:30:00-07:00",
-          "allDay": false,
-          "venue": "Flatirons Vista Trailhead",
-          "venueKey": "flatirons-vista-trailhead",
-          "city": "Boulder",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317862258/",
-          "description": "A good, easy foothills hike. We do Springbrook Loop a fair amount but this time, let's start from Flatirons Vista and do a figure 8. Length: 8.3 miles Elevation Gain: 757 ft Rated: Moderate (due to distance) Pace: 2.5-3.0 mph More Info: https://www.alltrails.com/explore/trail/us/colorado/flatiron...",
-          "location": {
-            "address": "Flatirons Vista North, Boulder, CO 80303, USA, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-wilderness-hiking",
-              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317862258/",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
         {
           "id": "4169f55303ff",
           "title": "Weekly In-town: Chautauqua... Enchanted Mesa to McClintock",
@@ -32978,39 +33316,37 @@
               "fetchedAt": "2026-12-21T07:13:46Z"
             }
           ]
+        },
+        {
+          "id": "432a08e96002",
+          "title": "Shanahan Ridge, Mesa and Big Bluestem - 5 miles and 880ft EG",
+          "start": "2027-02-04T10:00:00-07:00",
+          "end": "2027-02-04T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Shanahan Trailhead",
+          "venueKey": "shanahan-trailhead",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317903333/",
+          "description": "Let's hike the Shanahan-North Fork trail up to Mesa trail. We will follow the Mesa trail to Upper Big Bluestem trail and return to the trailhead via Lower Big Bluestem and the Bluestem Connector trails for a total of 5 miles and about 880 feet elevation gain. We will hike at a pace of approximate...",
+          "location": {
+            "address": "South Boulder Boulder, CO United States, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317903333/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "303eb4e88965",
-          "title": "BWA Movie night: It's a Wonderful Life",
-          "start": "2026-12-22T16:05:00-07:00",
-          "end": "2026-12-22T18:05:00-07:00",
-          "allDay": false,
-          "venue": "Cinemark Century Boulder",
-          "venueKey": "cinemark-century-boulder",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317897251/",
-          "description": "Hi all, Bring on the Christmas cheer with us Tuesday night with the classic, It's a Wonderful Life. The movie is at 4:05 pm, and I'll go from there to either True Food Kitchen or BJ's for a little refreshment and discussion. See you then if you can make it! Happy holidays, Rick",
-          "location": {
-            "address": "1700 29th St, Boulder, CO 80301, USA, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317897251/",
-              "fetchedAt": "2026-12-21T07:13:46Z"
-            }
-          ]
-        },
         {
           "id": "fb4a82ea6b66",
           "title": "BWA Write (Work) Together",
@@ -33198,7 +33534,7 @@
           "category": "arts-culture",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbpb/",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317920844/",
           "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
           "location": {
             "address": "1170 Hwy 287 N, Broomfield, CO, Broomfield, CO"
@@ -33206,7 +33542,7 @@
           "sources": [
             {
               "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbpb/",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317920844/",
               "fetchedAt": "2026-12-18T07:12:55Z"
             }
           ]
@@ -33235,19 +33571,44 @@
               "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
+        },
+        {
+          "id": "f4fdf3d25189",
+          "title": "Children's Fiction Group",
+          "start": "2027-01-14T09:00:00-07:00",
+          "end": "2027-01-14T12:00:00-07:00",
+          "allDay": false,
+          "venue": "The District",
+          "venueKey": "the-district",
+          "city": "Lafayette",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+          "description": "If you're writing anything from board books to middle grade books (ages 0-12), join us every other Thursday, 9 AM to 12 noon at Lafayette's The District at 400 W. South Boulder Rd. Together we'll work on our writing projects, share resources, and provide feedback and support, etc.. Around the mid...",
+          "location": {
+            "address": "400 W South Boulder Rd, Lafayette, CO 80026, USA, Lafayette, CO, Lafayette, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -33345,7 +33706,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33470,15 +33831,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "9ae53a4fba39",
@@ -33576,19 +33937,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -33728,39 +34089,12 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
-        {
-          "id": "1b2ec5027b72",
-          "title": "St. Vrain Greenway Morning Nature Walk",
-          "start": "2026-12-22T09:00:00-07:00",
-          "end": "2026-12-22T11:00:00-07:00",
-          "allDay": false,
-          "venue": "St. Vrain Greenway trailhead",
-          "venueKey": "st-vrain-greenway-trailhead",
-          "city": "Longmont",
-          "category": "outdoors-recreation",
-          "tags": [
-            "hike"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/longmont-walks/events/316623518/",
-          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
-          "location": {
-            "address": "County Line Road 1 and Quicksilver Road,, Longmont, CO, Longmont, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-longmont-walks",
-              "url": "https://www.meetup.com/longmont-walks/events/316623518/",
-              "fetchedAt": "2026-11-25T07:14:39Z"
-            }
-          ]
-        },
         {
           "id": "15bf5393693e",
           "title": "St. Vrain Greenway Morning Nature Walk",
@@ -34001,15 +34335,42 @@
               "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
+        },
+        {
+          "id": "bec797b34fb7",
+          "title": "St. Vrain Greenway Morning Nature Walk",
+          "start": "2027-01-26T09:00:00-07:00",
+          "end": "2027-01-26T11:00:00-07:00",
+          "allDay": false,
+          "venue": "St. Vrain Greenway trailhead",
+          "venueKey": "st-vrain-greenway-trailhead",
+          "city": "Longmont",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/longmont-walks/events/317381919/",
+          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+          "location": {
+            "address": "County Line Road 1 and Quicksilver Road,, Longmont, CO, Longmont, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-longmont-walks",
+              "url": "https://www.meetup.com/longmont-walks/events/317381919/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
         }
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "346fb4a2b780",
@@ -34039,7 +34400,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "cec9ba900fa9",
@@ -34100,15 +34461,41 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
-      "events": []
+      "fetchedAt": "2026-12-23T07:12:33Z",
+      "events": [
+        {
+          "id": "92d600f7535d",
+          "title": "AI and Healthcare",
+          "start": "2027-01-20T18:30:00-07:00",
+          "end": "2027-01-20T20:30:00-07:00",
+          "allDay": false,
+          "venue": "5-POINT LIFE Center Innovation Campus",
+          "venueKey": "5-point-life-center-innovation-campus",
+          "city": "Broomfield",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/rmaiig/events/317922635/",
+          "description": "The Rocky Mountain AI Interest Group (RMAIIG) will host an in-person meeting at a NEW LOCATION on Wednesday, Jan 20th, at 6:30 pm MT on “AI and Healthcare: Overview and Trends for 2027.” Please note the new location below for our January meeting. Long before ChatGPT, healthcare began using AI and...",
+          "location": {
+            "address": "1025 Eldorado Blvd., Broomfield, CO, Broomfield, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-rmaiig",
+              "url": "https://www.meetup.com/rmaiig/events/317922635/",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        }
+      ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -34140,7 +34527,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "3c711b1551f2",
@@ -34408,15 +34795,15 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34447,7 +34834,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34500,7 +34887,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34530,7 +34917,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": [
         {
           "id": "ed2d630772be",
@@ -35088,27 +35475,6 @@
           ]
         },
         {
-          "id": "f4a25c464d32",
-          "title": "Zero Waste Subcommittee Meeting",
-          "start": "2027-01-06T13:00:00-07:00",
-          "end": "2027-01-06T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18000967",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18000967",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
           "id": "41f1a280ca94",
           "title": "STORYTIME!",
           "start": "2027-01-08T10:15:00-07:00",
@@ -35130,6 +35496,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/18000798",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "765c0cd9c042",
+          "title": "Last day to turn in Reviews for WRP 26-27",
+          "start": "2027-01-10T13:00:00-07:00",
+          "end": "2027-01-10T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323740",
+          "description": "Today - Sunday 10th Januarty is your FINAL day to submit two book reviews and WIN a library beanie! Winter Reading Program 2027- Cozy up with a couple of good books and earn a Library beanie! Register for the NCL 2026-2027 Winter Reading Program here or at the front desk. Read two books that are...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323740",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35173,6 +35561,27 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983390",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "546416336470",
+          "title": "Zero Waste Subcommittee Meeting",
+          "start": "2027-01-13T13:00:00-07:00",
+          "end": "2027-01-13T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18000967",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18000967",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35221,6 +35630,30 @@
           ]
         },
         {
+          "id": "72d0bd027dc5",
+          "title": "Beginning Harmonica Workshop Part I",
+          "start": "2027-01-14T17:30:00-07:00",
+          "end": "2027-01-14T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323135",
+          "description": "Thursday, January 14: Beginning Harmonica Workshop Part I Thursday, January 21: Harmonica Workshop Part 2 Ever wanted to pack a little mountain music in your pocket? Don’t miss this two-part workshop for Library patrons over the age of 12 to learn the basics of Harmonica. The harmonica is the ult...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323135",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "0a0e341671f0",
           "title": "STORYTIME!",
           "start": "2027-01-15T10:15:00-07:00",
@@ -35246,6 +35679,30 @@
           ]
         },
         {
+          "id": "28a5ae444535",
+          "title": "Stuffy Sleepover!",
+          "start": "2027-01-15T15:30:00-07:00",
+          "end": "2027-01-15T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323317",
+          "description": "Stuffy Sleepover: Friday January 15, 3:30 - 5pm Saturday 16 10:30-11:30am It’s here again! Our cutest program of the year! DROP-OFF YOUR STUFFY Friday, January 16th, between 3:30-5pm. Decorate a custom sized pillowcase to make your plushy a sleeping bag. Drink hot chocolate, help us tuck in your...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323317",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "7a1bfeb5a7c7",
           "title": "Monday Nederland Writers",
           "start": "2027-01-18T13:00:00-07:00",
@@ -35267,8 +35724,8 @@
           ]
         },
         {
-          "id": "1defd8a6044e",
-          "title": "Philosophy Club",
+          "id": "9121f3a552a6",
+          "title": "January postponed - Philosophy Club",
           "start": "2027-01-19T17:15:00-07:00",
           "end": "2027-01-19T19:00:00-07:00",
           "allDay": false,
@@ -35279,12 +35736,36 @@
           "tags": [],
           "size": "S",
           "url": "https://nederland.libcal.com/event/17983374",
-          "description": "meets from 5pm-7pm on the third Tuesday of every month. We welcome newcomers and all suggestions for future topics.",
+          "description": "Philosophy Club meets from 5pm-7pm on the third Tuesday of every month. We welcome newcomers and all suggestions for future topics.",
           "sources": [
             {
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983374",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "e9d10c0009f8",
+          "title": "Beginning Harmonica Workshop Part I",
+          "start": "2027-01-21T17:30:00-07:00",
+          "end": "2027-01-21T18:30:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "workshop"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323136",
+          "description": "Thursday, January 14: Beginning Harmonica Workshop Part I Thursday, January 21: Harmonica Workshop Part 2 Ever wanted to pack a little mountain music in your pocket? Don’t miss this two-part workshop for Library patrons over the age of 12 to learn the basics of Harmonica. The harmonica is the ult...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323136",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35335,6 +35816,30 @@
           ]
         },
         {
+          "id": "f958171b0157",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-01-26T15:30:00-07:00",
+          "end": "2027-01-26T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323438",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323438",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "0c5b8113d851",
           "title": "Indian Peaks Radio Club",
           "start": "2027-01-26T18:30:00-07:00",
@@ -35353,6 +35858,29 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983278",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "c9059f43da3b",
+          "title": "Adult Makers Club - National Geographic Collage Night",
+          "start": "2027-01-28T17:30:00-07:00",
+          "end": "2027-01-28T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://nederland.libcal.com/event/18323098",
+          "description": "Come dig through stacks of vintage magazines, and create a surreal collage while listening to some soothing tunes and making new friends! We’ll provide vintage National Geographic magazines, collage materials, shared scissors, glue sticks, mod-podge (and hopefully, a thrifted frame for each guest...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323098",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35399,6 +35927,30 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983320",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "8a507b5be6a4",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-02-02T15:30:00-07:00",
+          "end": "2027-02-02T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323439",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323439",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35466,6 +36018,30 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983321",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "647a275c084f",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-02-09T15:30:00-07:00",
+          "end": "2027-02-09T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323440",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323440",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35538,6 +36114,30 @@
           ]
         },
         {
+          "id": "fbc46d1b259d",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-02-16T15:30:00-07:00",
+          "end": "2027-02-16T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323441",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323441",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "675f9efeaf91",
           "title": "Philosophy Club",
           "start": "2027-02-16T17:15:00-07:00",
@@ -35602,6 +36202,30 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983323",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "fda549e88539",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-02-23T15:30:00-07:00",
+          "end": "2027-02-23T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323442",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323442",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -35674,6 +36298,30 @@
           ]
         },
         {
+          "id": "96e88ef03e95",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-03-02T15:30:00-07:00",
+          "end": "2027-03-02T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323443",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323443",
+              "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
           "id": "443d3a103c7a",
           "title": "Zero Waste Subcommittee Meeting",
           "start": "2027-03-03T13:00:00-07:00",
@@ -35737,6 +36385,30 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983325",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "7bb2f2560c55",
+          "title": "Kids Afterschool Makers Club",
+          "start": "2027-03-09T15:30:00-07:00",
+          "end": "2027-03-09T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18323444",
+          "description": "Kids After-school Makers Club Tuesdays, 3:30 - 5pm January 26 - March 9 This one is for 1st - 5th Graders who love to get crafty and make stuff! At this fun Afterschool Makers Club we will be working on arts, crafts, STEAM and collaborative makers projects in 2D, 3D, mixed media, fabric, clay, pa...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18323444",
+              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -38865,15 +39537,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-22T07:12:09Z",
+      "fetchedAt": "2026-12-23T07:12:33Z",
       "events": []
     }
   }
