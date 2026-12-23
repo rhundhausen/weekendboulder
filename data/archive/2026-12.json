@@ -11519,5 +11519,312 @@
         "fetchedAt": "2026-12-15T07:17:02Z"
       }
     ]
+  },
+  {
+    "id": "1b2ec5027b72",
+    "title": "St. Vrain Greenway Morning Nature Walk",
+    "start": "2026-12-22T09:00:00-07:00",
+    "end": "2026-12-22T11:00:00-07:00",
+    "allDay": false,
+    "venue": "St. Vrain Greenway trailhead",
+    "venueKey": "st-vrain-greenway-trailhead",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/316623518/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/316623518/",
+        "fetchedAt": "2026-11-25T07:14:39Z"
+      }
+    ]
+  },
+  {
+    "id": "be00e76fe95b",
+    "title": "Flatirons Vista North Trail to Springbrook Loop Trail",
+    "start": "2026-12-22T09:30:00-07:00",
+    "end": "2026-12-22T12:30:00-07:00",
+    "allDay": false,
+    "venue": "Flatirons Vista Trailhead",
+    "venueKey": "flatirons-vista-trailhead",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317862258/",
+    "description": "A good, easy foothills hike. We do Springbrook Loop a fair amount but this time, let's start from Flatirons Vista and do a figure 8. Length: 8.3 miles Elevation Gain: 757 ft Rated: Moderate (due to distance) Pace: 2.5-3.0 mph More Info: https://www.alltrails.com/explore/trail/us/colorado/flatiron...",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317862258/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "621fefbeba4e",
+    "title": "Toddler Storytime",
+    "start": "2026-12-22T10:00:00-07:00",
+    "end": "2026-12-22T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-22/",
+    "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-22/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "9365f73b5828",
+    "title": "Toddler Stay & Play",
+    "start": "2026-12-22T10:30:00-07:00",
+    "end": "2026-12-22T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-22/",
+    "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-22/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "f95e70981d37",
+    "title": "Wild Bear Storytime",
+    "start": "2026-12-22T10:30:00-07:00",
+    "end": "2026-12-22T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/15917174",
+    "description": "Connect with the natural world, yourself, and your community through children’s stories! Every Tuesday at 10:30 at the Nederland Library. Free program for littles and their grownups. See wildbear.org for more information.",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/15917174",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "65148aa9fb7e",
+    "title": "Intro to Davinci Resolve Editing Class",
+    "start": "2026-12-22T12:00:00-07:00",
+    "end": "2026-12-22T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "491ad6ee3a5b",
+    "title": "Capable & Confident in the Job Search",
+    "start": "2026-12-22T13:00:00-07:00",
+    "end": "2026-12-22T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Virtual via Zoom",
+    "venueKey": "virtual-via-zoom",
+    "city": "Other",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-31/",
+    "description": "Capable & Confident in the Job Search Virtual, 1.5 hour Job hunting has many layers and can be difficult to navigate. If you’re discouraged and frustrated, this workshop is for you. Get re-energized for job search and build confidence for that next interview. To sign up for this workshop, go to C...",
+    "sources": [
+      {
+        "name": "boulder-county",
+        "url": "https://bouldercounty.gov/event/capable-confident-in-the-job-search-31/",
+        "fetchedAt": "2026-11-17T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "9b042f480b07",
+    "title": "Open LEGO Build!",
+    "start": "2026-12-22T14:00:00-07:00",
+    "end": "2026-12-22T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/open-lego-build-2/2026-12-22/",
+    "description": "Library Meeting Rooms Registration is not required K-5th graders Let’s get the LEGOs out! The building space (also known as the Library Meeting Rooms) will be open for builders in kindergarten through 5th grade. Drop in anytime during the program. This program is generously supported by the Frien...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/open-lego-build-2/2026-12-22/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "f3b075f0aa4e",
+    "title": "Sold Out – Rocky Mountain Revels Presents: A Scottish Christmas Revels | DEC. 19-22",
+    "start": "2026-12-22T14:00:00-07:00",
+    "end": "2026-12-22T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Gordon Gamm Theater",
+    "venueKey": "gordon-gamm-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
+    "description": "SOLD OUT Sorry! Saturday, Sunday, and Tuesday are sold out; come see us this Wednesday night in Denver! Click here>> A Scottish Christmas Revels A Celebration of the Winter Solstice Gather with Rocky Mountain Revels at the Dairy Arts Center for a joyous celebration of Scotland’s music, dance, sto...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/rocky-mountain-revels-presents-a-scottish-christmas-revels/2026-12-22/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "140c6d798e0a",
+    "title": "Snacks & Antojitos",
+    "start": "2026-12-22T16:00:00-07:00",
+    "end": "2026-12-22T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-22/",
+    "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-22/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "303eb4e88965",
+    "title": "BWA Movie night: It's a Wonderful Life",
+    "start": "2026-12-22T16:05:00-07:00",
+    "end": "2026-12-22T18:05:00-07:00",
+    "allDay": false,
+    "venue": "Cinemark Century Boulder",
+    "venueKey": "cinemark-century-boulder",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317897251/",
+    "description": "Hi all, Bring on the Christmas cheer with us Tuesday night with the classic, It's a Wonderful Life. The movie is at 4:05 pm, and I'll go from there to either True Food Kitchen or BJ's for a little refreshment and discussion. See you then if you can make it! Happy holidays, Rick",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317897251/",
+        "fetchedAt": "2026-12-21T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "e3d89559fcb2",
+    "title": "Open Chess Night @ the Library",
+    "start": "2026-12-22T17:30:00-07:00",
+    "end": "2026-12-22T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-22/",
+    "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-22/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "919ddb535a55",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-22T19:00:00-07:00",
+    "end": "2026-12-22T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
   }
 ]
