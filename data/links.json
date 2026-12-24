@@ -2346,6 +2346,12 @@
       "checkedAt": "2026-12-21T07:17:16Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2027-01-02/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/all-out-league-2/2026-12-04/": {
       "verdict": "ok",
       "status": 200,
@@ -2676,6 +2682,12 @@
       "checkedAt": "2026-12-15T07:21:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/english-conversation-group-2/2027-01-02/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/english-conversation-group/2026-12-05/": {
       "verdict": "ok",
       "status": 200,
@@ -2844,6 +2856,12 @@
       "checkedAt": "2026-12-03T07:26:51Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/loteria-mexicana-9/2027-01-03/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/make-and-take-station-pinecone-gnomes/": {
       "verdict": "ok",
       "status": 200,
@@ -2878,6 +2896,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-19T07:14:25Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/make-it-better/2026-12-31/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/mental-wellness-activities-with-clinica-family-health-self-affirmations/": {
@@ -6546,6 +6570,12 @@
       "checkedAt": "2026-12-21T07:17:16Z",
       "failures": 0
     },
+    "https://www.meetup.com/boulder-dance/events/317317350/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boulder-dance/events/317317431/": {
       "verdict": "ok",
       "status": 200,
@@ -7234,6 +7264,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-15T07:21:56Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/nocomustachians/events/317935875/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-24T07:03:37Z",
       "failures": 0
     },
     "https://www.meetup.com/northern-burbs-active-adults/events/316803686/": {

@@ -8186,6 +8186,28 @@
     ]
   },
   {
+    "id": "9f873ea4419b",
+    "title": "Teen Chess Club",
+    "start": "2026-12-14T17:15:00-07:00",
+    "end": "2026-12-14T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/etccst",
+    "description": "Love to play Chess or interested in learning how to play Chess? If so, please join us! This session of Teen Chess Club meets the second Monday of each month from July to December. No experience necessary. Registration required.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/etccst",
+        "fetchedAt": "2026-12-24T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "e2787349c00d",
     "title": "Maker Mondays: Felted Mushroom Ornament - Register",
     "start": "2026-12-14T17:30:00-07:00",
@@ -8515,6 +8537,30 @@
     ]
   },
   {
+    "id": "3f71e2398284",
+    "title": "DIY Gifts 3rd-5th Grades",
+    "start": "2026-12-15T16:00:00-07:00",
+    "end": "2026-12-15T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/16141701",
+    "description": "Let's get into the gift giving spirit! Please join us to make some homemade gifts for your family, friends and teachers. This event is for children in 3rd - 5th grades. Registration required.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/16141701",
+        "fetchedAt": "2026-12-24T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "7b8897ff17c5",
     "title": "Snacks & Antojitos",
     "start": "2026-12-15T16:00:00-07:00",
@@ -8533,6 +8579,30 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-15/",
         "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "7e3e3864d7b3",
+    "title": "Tales 2 Tails",
+    "start": "2026-12-15T16:00:00-07:00",
+    "end": "2026-12-15T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/erietales2tales1",
+    "description": "Independent readers can come practice reading aloud with a furry pal. A friendly, well-trained therapy dog from Caring Canines will give elementary aged readers an opportunity to improve their literacy skills by sharing stories aloud. The dog's non-judgmental presence and silent appreciation for...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/erietales2tales1",
+        "fetchedAt": "2026-12-24T07:00:19Z"
       }
     ]
   },
@@ -11824,6 +11894,273 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-3/",
         "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "9ab657146ce8",
+    "title": "Baby Storytime",
+    "start": "2026-12-23T10:00:00-07:00",
+    "end": "2026-12-23T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-23/",
+    "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-23/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "41147222ac4a",
+    "title": "Baby Stay & Play",
+    "start": "2026-12-23T10:30:00-07:00",
+    "end": "2026-12-23T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-23/",
+    "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-23/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "0ea98d5dd85c",
+    "title": "Free Holiday Lunch",
+    "start": "2026-12-23T11:30:00-07:00",
+    "end": "2026-12-23T12:30:00-07:00",
+    "allDay": false,
+    "venue": "Josephine Commons",
+    "venueKey": "josephine-commons",
+    "city": "Lafayette",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://member.superiorchamber.com/events/details/free-holiday-lunch-16837",
+    "description": "Join us for a free community lunch at the Coal Creek Cafe in honor of the holiday season, on December 23rd from 11:30am-12:30pm. Take a look at our other upcoming free cafe lunches HERE!",
+    "sources": [
+      {
+        "name": "superior-chamber",
+        "url": "https://member.superiorchamber.com/events/details/free-holiday-lunch-16837",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "a1b66e559fed",
+    "title": "Kids Gaming Club",
+    "start": "2026-12-23T16:00:00-07:00",
+    "end": "2026-12-23T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/kids-gaming-club/2026-12-23/",
+    "description": "For 1st-2nd graders Library Meeting Rooms No registration required This program is in English Join our gaming club for 1st-2nd graders! We’ll play on the Library’s Nintendo Switch on our big projector screen in the Meeting Rooms. Feel free to bring your own Switch too, if you’d like. All levels w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/kids-gaming-club/2026-12-23/",
+        "fetchedAt": "2026-12-18T07:12:55Z"
+      }
+    ]
+  },
+  {
+    "id": "aaa18a111783",
+    "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-23T16:00:00-07:00",
+    "end": "2026-12-23T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film",
+      "kids"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-23/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-23/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b9a84c56eb9a",
+    "title": "Teen Gaming Club",
+    "start": "2026-12-23T17:00:00-07:00",
+    "end": "2026-12-23T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/teen-gaming-club-9/2026-12-23/",
+    "description": "For 6th-12th graders Teen Room No registration necessary This program is in English Compete, cooperate and collaborate on our Nintendo Switch featuring a selection of games for 4-8 players. This program is generously supported by the Friends of the Longmont Library.",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/teen-gaming-club-9/2026-12-23/",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
+    "id": "207ef1db8d30",
+    "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-23T17:30:00-07:00",
+    "end": "2026-12-23T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-23/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-23/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "9ae53a4fba39",
+    "title": "December Cold Moon Walk",
+    "start": "2026-12-23T17:30:00-07:00",
+    "end": "2026-12-23T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Davidson Mesa Trailhead",
+    "venueKey": "davidson-mesa-trailhead",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulderramblers/events/317546474/",
+    "description": "TYPE: Walk | PACE: Gentle/Conversational | TERRAIN: Dirt/Gravel Trails | DISTANCE: 3.3 miles | Walk Description: The final full moon of the year, the \"Cold Moon,\" appears on Wednesday, December 23. Moonrise happens at about 4:40 pm, but let's get outside and walk in the light of the full moon aft...",
+    "sources": [
+      {
+        "name": "meetup-boulderramblers",
+        "url": "https://www.meetup.com/boulderramblers/events/317546474/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      },
+      {
+        "name": "meetup-boulderwalks",
+        "url": "https://www.meetup.com/boulderramblers/events/317546474/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      }
+    ]
+  },
+  {
+    "id": "82475b12ba29",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-23T19:00:00-07:00",
+    "end": "2026-12-23T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-23/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-23/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "aaf3149ac9d1",
+    "title": "The Last Dive | Dec 23 – 28",
+    "start": "2026-12-23T19:00:00-07:00",
+    "end": "2026-12-23T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-23/",
+    "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-23/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7d15b0e7bdd5",
+    "title": "Wednesday Waltz Etc.",
+    "start": "2026-12-23T19:30:00-07:00",
+    "end": "2026-12-23T21:30:00-07:00",
+    "allDay": false,
+    "venue": "The Avalon Ballroom",
+    "venueKey": "the-avalon-ballroom",
+    "city": "Boulder",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-dance/events/315956651/",
+    "description": "Join us for a lovely evening of dancing to great tunes old and new. DJs play favorites and introduce you to some new tunes as well. Come enjoy a wide variety of dance music including waltzes, one-steps, swings, foxtrots, Latin and more. Everyone is welcome! No experience or partner necessary. Two...",
+    "sources": [
+      {
+        "name": "meetup-boulder-dance",
+        "url": "https://www.meetup.com/boulder-dance/events/315956651/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
   }
