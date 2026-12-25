@@ -8931,6 +8931,30 @@
     ]
   },
   {
+    "id": "e9ffc30a7fb7",
+    "title": "Mahjong Meetup",
+    "start": "2026-12-16T13:00:00-07:00",
+    "end": "2026-12-16T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "nightlife-social",
+    "tags": [
+      "meetup"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/mmu",
+    "description": "Love to play Mahjong? Come play at the library! Bring a friend or come meet new people. This self-guided open play event is not lead by an instructor. If you have a Mahjong set and/or National Mahjong card, please bring it along. This event will take place on the third Wednesday of each month. Re...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/mmu",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
     "id": "2109b950938d",
     "title": "Hot Chocolate Hikes",
     "start": "2026-12-16T15:00:00-07:00",
@@ -8951,6 +8975,28 @@
         "name": "colorado-chautauqua",
         "url": "https://www.chautauqua.com/event/hot-chocolate-hikes/2026-12-16/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "57352fbe4475",
+    "title": "Threads",
+    "start": "2026-12-16T16:00:00-07:00",
+    "end": "2026-12-16T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/erie_threads",
+    "description": "Gather to knit, crochet, cross-stitch embroider, latch hook, and hand sew in our cozy living room. Work on existing projects or learn something new. Share patterns, tips, and ideas with like-minded needle crafters. Please bring your own supplies. All experience levels and ages are welcome. No reg...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/erie_threads",
+        "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
   },
@@ -12160,6 +12206,244 @@
       {
         "name": "meetup-boulder-dance",
         "url": "https://www.meetup.com/boulder-dance/events/315956651/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "f2665e1fc72f",
+    "title": "Library and book drops closed",
+    "start": "2026-12-24",
+    "allDay": true,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/event/15032474",
+    "description": "The Library is closed in recognition of Christmas. The book drops will be locked from 5pm on Wednesday until 9am on Saturday.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/event/15032474",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "e8dd77f1a4e3",
+    "title": "Craft Storytime",
+    "start": "2026-12-24T10:00:00-07:00",
+    "end": "2026-12-24T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/craft-storytime-7/2026-12-24/",
+    "description": "For ages 3-5 Library Meeting Rooms No registration required This program is in English Enjoy stories, songs, movement, and a hands-on craft while building social-emotional, early literacy, and fine motor skills. Craft storytime is open for all ages, but the crafting portion is best for preschoole...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/craft-storytime-7/2026-12-24/",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
+    "id": "fb4a82ea6b66",
+    "title": "BWA Write (Work) Together",
+    "start": "2026-12-24T12:00:00-07:00",
+    "end": "2026-12-24T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Neptune Café & Bar",
+    "venueKey": "neptune-cafe-and-bar",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317314118/",
+    "description": "Hello writing lovers! Though writing tends to be a solitary activity, sometimes having a partner or three nearby with their heads down, writing away, can help our own concentration and process. It's also nice to know that we're not alone in this love of storytelling or trying to turn our thoughts...",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317314118/",
+        "fetchedAt": "2026-12-08T07:13:29Z"
+      }
+    ]
+  },
+  {
+    "id": "9dceba055df2",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-24T14:00:00-07:00",
+    "end": "2026-12-24T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-24/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-24/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "aa7362bedfb7",
+    "title": "The Last Dive | Dec 23 – 28",
+    "start": "2026-12-24T14:30:00-07:00",
+    "end": "2026-12-24T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-24/",
+    "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-24/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "ec45899904b8",
+    "title": "Make it Better",
+    "start": "2026-12-24T15:00:00-07:00",
+    "end": "2026-12-24T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-24/",
+    "description": "The world can be a cruel place, right? So what are you willing to do to Make It Better? In this weekly club, we cheer up the depressed and lonely, improve our natural environment, run kindness campaigns, and spread happiness to those around us! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-24/",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
+    "id": "7b8bdb3de282",
+    "title": "Navigators",
+    "start": "2026-12-24T16:00:00-07:00",
+    "end": "2026-12-24T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-24/",
+    "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-24/",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
+    "id": "47437dab3b5a",
+    "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-24T16:30:00-07:00",
+    "end": "2026-12-24T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film",
+      "kids"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-24/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-24/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "3c711b1551f2",
+    "title": "Makerspace Open House and Tours",
+    "start": "2026-12-24T17:00:00-07:00",
+    "end": "2026-12-24T18:00:00-07:00",
+    "allDay": false,
+    "venue": "5765 Arapahoe Ave unit b",
+    "venueKey": "5765-arapahoe-ave-unit-b",
+    "city": "Boulder",
+    "category": "community-civic",
+    "tags": [
+      "public-meeting"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/solidstatedepot/events/317708826/",
+    "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
+    "sources": [
+      {
+        "name": "meetup-solidstatedepot",
+        "url": "https://www.meetup.com/solidstatedepot/events/317708826/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "342ba3c5ce26",
+    "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-24T18:00:00-07:00",
+    "end": "2026-12-24T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-24/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-24/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
