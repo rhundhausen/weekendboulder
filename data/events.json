@@ -23,98 +23,6 @@
     ]
   },
   {
-    "id": "b879a917fe68",
-    "title": "Library and book drops closed",
-    "start": "2026-12-25",
-    "allDay": true,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/event/15032489",
-    "description": "The Library is closed in recognition of Christmas. The book drops will be locked from 5pm on Wednesday until 9am on Saturday.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/event/15032489",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "598e0d1f2aa2",
-    "title": "All Out League",
-    "start": "2026-12-25T04:00:00-07:00",
-    "end": "2026-12-25T17:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Youth Center",
-    "venueKey": "longmont-youth-center",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
-    "description": "(AOL) is a pro-diversity, anti-gang sports league for middle and high school students. AOL emphasizes sportsmanship, selflessness and new friendships. Sports include basketball, soccer, flag football, volleyball, ultimate Frisbee and many more. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
-        "fetchedAt": "2026-12-19T07:10:34Z"
-      }
-    ]
-  },
-  {
-    "id": "82b2ba309115",
-    "title": "Art",
-    "start": "2026-12-25T15:00:00-07:00",
-    "end": "2026-12-25T17:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Youth Center",
-    "venueKey": "longmont-youth-center",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
-    "description": "Come try a new art project on Monday afternoons with Lydia, a local art teacher and student therapist. Join us at the art table to relax, hang out, and get creative! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
-        "fetchedAt": "2026-12-20T07:12:13Z"
-      }
-    ]
-  },
-  {
-    "id": "e1662995e13e",
-    "title": "Hundreds of Beavers",
-    "start": "2026-12-25T17:00:00-07:00",
-    "end": "2026-12-25T18:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
-    "description": "TICKETS This was a Boe holiday favorite a couple of years ago, so it is back by popular demand. A 19th century, winter action-comedy, a drunken applejack salesman must go from zero to hero and become North America’s greatest fur trapper by defeating hundreds of beavers.” (Mike Cheslik, 2022, USA,...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
     "id": "d0e6981520bf",
     "title": "Christmas Tree Recycling",
     "start": "2026-12-26T00:00:00-07:00",
@@ -2125,6 +2033,30 @@
     ]
   },
   {
+    "id": "e5aa65f76271",
+    "title": "First Monday Craft Kits",
+    "start": "2027-01-04T10:30:00-07:00",
+    "end": "2027-01-04T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/first-monday-craft-kits-2/2027-01-04/",
+    "description": "Come to the Children’s Area of the library after 10:30 on the first Monday of the month to pick up a take-home craft kit and instructions. Kits are designed for children in pre-school through 2nd grade. Kits available while supplies last. This program is generously supported by the Friends of the...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/first-monday-craft-kits-2/2027-01-04/",
+        "fetchedAt": "2026-12-26T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "cc4fe7b4918b",
     "title": "Art Exhibit Removal",
     "start": "2027-01-04T11:00:00-07:00",
@@ -2171,28 +2103,6 @@
     ]
   },
   {
-    "id": "a851b3262196",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-04T12:00:00-07:00",
-    "end": "2027-01-04T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
     "id": "6950b80b4200",
     "title": "Monday Nederland Writers",
     "start": "2027-01-04T13:00:00-07:00",
@@ -2214,25 +2124,24 @@
     ]
   },
   {
-    "id": "1860a4c7b651",
-    "title": "Canva 101",
-    "start": "2027-01-04T14:30:00-07:00",
-    "end": "2027-01-04T15:30:00-07:00",
+    "id": "d291d1b52d68",
+    "title": "Council at the Parks with Councilmember Alex Kalkhofer",
+    "start": "2027-01-04T13:00:00-07:00",
+    "end": "2027-01-04T14:30:00-07:00",
     "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
     "city": "Longmont",
-    "category": "learning-business",
+    "category": "community-civic",
     "tags": [],
     "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/canva-101/",
-    "description": "About the Class: Want to create eye-catching graphics but don’t know where to start? In Canva for Beginners, you’ll learn the basics of this powerful, free design tool to create professional-looking visuals—no graphic design experience required! In this hands-on class, we’ll cover: ✅ Navigating C...",
+    "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-3/",
+    "description": "Stop by for an informal conversation with Councilmember Kalkhofer. Drop in anytime from 1 to 2:30 p.m. to share what’s on your mind. Open to all Longmont residents. Tuesday, Dec. 8: Garden Acres Park Friday, Dec. 18: Flanders Park Monday, Jan. 4: Hover Acres Park Thursday, Jan. 14: Pratt Park Tue...",
     "sources": [
       {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/canva-101/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-3/",
+        "fetchedAt": "2026-12-26T07:00:22Z"
       }
     ]
   },
@@ -2255,29 +2164,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJanMay2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "08a184e0afc5",
-    "title": "Audio Studio Orientation",
-    "start": "2027-01-04T18:00:00-07:00",
-    "end": "2027-01-04T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-    "description": "New to Longmont Public Media’s Audio Studio? This required orientation is a high-level introduction to the space so you can book and use it confidently. Greg Stone, LPM's audio studio co-captain, will cover what the studio is for, what’s available to members, basic workflow expectations, and the...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
       }
     ]
   },
@@ -2372,29 +2258,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "591c180e456e",
-    "title": "Intro to Davinci Resolve Editing Class",
-    "start": "2027-01-05T12:00:00-07:00",
-    "end": "2027-01-05T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
       }
     ]
   },
@@ -3889,28 +3752,6 @@
     ]
   },
   {
-    "id": "6ce3e10a25c5",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-11T12:00:00-07:00",
-    "end": "2027-01-11T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
     "id": "5756a641dce6",
     "title": "Monday Nederland Writers",
     "start": "2027-01-11T13:00:00-07:00",
@@ -4582,12 +4423,12 @@
     "category": "arts-culture",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317956929/",
     "description": "Though writing tends to be a solitary activity, sometimes having a partner or three nearby with their heads down, crafting away, can help our own concentration and process. It's also nice to know that we're not alone in this love of storytelling or trying to turn our thoughts into coherent senten...",
     "sources": [
       {
         "name": "meetup-boulder-writers-alliance-meetup",
-        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317956929/",
         "fetchedAt": "2026-12-22T01:38:36Z"
       }
     ]
@@ -4650,12 +4491,12 @@
     "category": "arts-culture",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317957474/",
     "description": "If you're writing anything from board books to middle grade books (ages 0-12), join us every other Thursday, 9 AM to 12 noon at Lafayette's The District at 400 W. South Boulder Rd. Together we'll work on our writing projects, share resources, and provide feedback and support, etc.. Around the mid...",
     "sources": [
       {
         "name": "meetup-boulder-writers-alliance-meetup",
-        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317957474/",
         "fetchedAt": "2026-12-23T07:12:33Z"
       }
     ]
@@ -4705,29 +4546,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/bilingualstorytimeJan-Apr2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "6440632b8f19",
-    "title": "Orientation: Intro to Podcasting at Longmont Public Media",
-    "start": "2027-01-14T12:30:00-07:00",
-    "end": "2027-01-14T14:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-    "description": "New to podcasting? This hands-on orientation is your starting point for making great audio and video content at Longmont Public Media. In just 90 minutes, you'll get comfortable in the studio and walk away ready to book your first session. What we'll cover: Studio Setup — Learn how the studio is...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
       }
     ]
   },
@@ -4793,12 +4611,12 @@
       "public-meeting"
     ],
     "size": "S",
-    "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbsb/",
+    "url": "https://www.meetup.com/solidstatedepot/events/317961080/",
     "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
     "sources": [
       {
         "name": "meetup-solidstatedepot",
-        "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbsb/",
+        "url": "https://www.meetup.com/solidstatedepot/events/317961080/",
         "fetchedAt": "2026-11-24T07:14:12Z"
       }
     ]
@@ -5477,51 +5295,6 @@
     ]
   },
   {
-    "id": "1896899f6951",
-    "title": "Speed Editing in DaVinci Resolve",
-    "start": "2027-01-18T12:00:00-07:00",
-    "end": "2027-01-18T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-    "description": "Want to take your editing skills on DaVinci Resolve to the next level? Join us for this hands-on class and discover how the Blackmagic Speed Editor Keyboard can revolutionize your workflow. Designed specifically for DaVinci Resolve, this powerful tool helps you edit your content faster and more e...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "7584a06ea9f7",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-18T12:00:00-07:00",
-    "end": "2027-01-18T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
     "id": "7a1bfeb5a7c7",
     "title": "Monday Nederland Writers",
     "start": "2027-01-18T13:00:00-07:00",
@@ -5587,29 +5360,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "5f19f0484bca",
-    "title": "Intro to Davinci Resolve Editing Class",
-    "start": "2027-01-19T12:00:00-07:00",
-    "end": "2027-01-19T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
       }
     ]
   },
@@ -25319,6 +25069,54 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
         "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "10d1795682b1",
+    "title": "Makerspace - Drop In",
+    "start": "2027-06-29T14:30:00-06:00",
+    "end": "2027-06-29T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+        "fetchedAt": "2026-12-26T07:00:22Z"
+      }
+    ]
+  },
+  {
+    "id": "5348be757c19",
+    "title": "Makerspace - Drop In",
+    "start": "2027-06-30T14:30:00-06:00",
+    "end": "2027-06-30T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+        "fetchedAt": "2026-12-26T07:00:22Z"
       }
     ]
   },

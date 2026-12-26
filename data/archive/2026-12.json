@@ -9096,6 +9096,28 @@
     ]
   },
   {
+    "id": "0e73f199c41a",
+    "title": "Eerie Reads Horror Book Club",
+    "start": "2026-12-16T18:00:00-07:00",
+    "end": "2026-12-16T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17077352",
+    "description": "Calling all horror enthusiasts! Want to discover your next favorite read, meet fellow horror fans, and share your opinions about what you’ve read? Join the Eerie Reads book club to discuss horror fiction books. This book club is for adults and meets in-person. Registration required. Pick up your...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17077352",
+        "fetchedAt": "2026-12-26T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "0e75fbc2d610",
     "title": "Conversations in Spanish - Drop In",
     "start": "2026-12-16T18:00:00-07:00",
@@ -9664,6 +9686,27 @@
         "name": "city-of-longmont",
         "url": "https://longmontcolorado.gov/event/tween-club-12/2026-12-17/",
         "fetchedAt": "2026-12-13T07:13:58Z"
+      }
+    ]
+  },
+  {
+    "id": "a4c7568a12c1",
+    "title": "Star Crossed Covers Erie Romance Book Club",
+    "start": "2026-12-17T16:00:00-07:00",
+    "end": "2026-12-17T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17970914",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17970914",
+        "fetchedAt": "2026-12-26T07:00:22Z"
       }
     ]
   },
@@ -12444,6 +12487,98 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-24/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b879a917fe68",
+    "title": "Library and book drops closed",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/event/15032489",
+    "description": "The Library is closed in recognition of Christmas. The book drops will be locked from 5pm on Wednesday until 9am on Saturday.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/event/15032489",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "598e0d1f2aa2",
+    "title": "All Out League",
+    "start": "2026-12-25T04:00:00-07:00",
+    "end": "2026-12-25T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
+    "description": "(AOL) is a pro-diversity, anti-gang sports league for middle and high school students. AOL emphasizes sportsmanship, selflessness and new friendships. Sports include basketball, soccer, flag football, volleyball, ultimate Frisbee and many more. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
+        "fetchedAt": "2026-12-19T07:10:34Z"
+      }
+    ]
+  },
+  {
+    "id": "82b2ba309115",
+    "title": "Art",
+    "start": "2026-12-25T15:00:00-07:00",
+    "end": "2026-12-25T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
+    "description": "Come try a new art project on Monday afternoons with Lydia, a local art teacher and student therapist. Join us at the art table to relax, hang out, and get creative! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
+        "fetchedAt": "2026-12-20T07:12:13Z"
+      }
+    ]
+  },
+  {
+    "id": "e1662995e13e",
+    "title": "Hundreds of Beavers",
+    "start": "2026-12-25T17:00:00-07:00",
+    "end": "2026-12-25T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
+    "description": "TICKETS This was a Boe holiday favorite a couple of years ago, so it is back by popular demand. A 19th century, winter action-comedy, a drunken applejack salesman must go from zero to hero and become North America’s greatest fur trapper by defeating hundreds of beavers.” (Mike Cheslik, 2022, USA,...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
