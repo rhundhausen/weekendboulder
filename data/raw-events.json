@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-25T07:00:00Z",
+  "asOf": "2026-12-26T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -2686,7 +2686,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2819,7 +2819,7 @@
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2841,50 +2841,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
               "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
-        {
-          "id": "598e0d1f2aa2",
-          "title": "All Out League",
-          "start": "2026-12-25T04:00:00-07:00",
-          "end": "2026-12-25T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
-          "description": "(AOL) is a pro-diversity, anti-gang sports league for middle and high school students. AOL emphasizes sportsmanship, selflessness and new friendships. Sports include basketball, soccer, flag football, volleyball, ultimate Frisbee and many more. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-out-league-2/2026-12-25/",
-              "fetchedAt": "2026-12-19T07:10:34Z"
-            }
-          ]
-        },
-        {
-          "id": "82b2ba309115",
-          "title": "Art",
-          "start": "2026-12-25T15:00:00-07:00",
-          "end": "2026-12-25T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
-          "description": "Come try a new art project on Monday afternoons with Lydia, a local art teacher and student therapist. Join us at the art table to relax, hang out, and get creative! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/art-2/2026-12-25/",
-              "fetchedAt": "2026-12-20T07:12:13Z"
             }
           ]
         },
@@ -3455,11 +3411,57 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "e5aa65f76271",
+          "title": "First Monday Craft Kits",
+          "start": "2027-01-04T10:30:00-07:00",
+          "end": "2027-01-04T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/first-monday-craft-kits-2/2027-01-04/",
+          "description": "Come to the Children’s Area of the library after 10:30 on the first Monday of the month to pick up a take-home craft kit and instructions. Kits are designed for children in pre-school through 2nd grade. Kits available while supplies last. This program is generously supported by the Friends of the...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/first-monday-craft-kits-2/2027-01-04/",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "d291d1b52d68",
+          "title": "Council at the Parks with Councilmember Alex Kalkhofer",
+          "start": "2027-01-04T13:00:00-07:00",
+          "end": "2027-01-04T14:30:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-3/",
+          "description": "Stop by for an informal conversation with Councilmember Kalkhofer. Drop in anytime from 1 to 2:30 p.m. to share what’s on your mind. Open to all Longmont residents. Tuesday, Dec. 8: Garden Acres Park Friday, Dec. 18: Flanders Park Monday, Jan. 4: Hover Acres Park Thursday, Jan. 14: Pratt Park Tue...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/council-at-the-parks-with-councilmember-alex-kalkhofer-3/",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3969,11 +3971,11 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "afaf45653655",
@@ -10055,7 +10057,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14397,68 +14399,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
-        {
-          "id": "e1662995e13e",
-          "title": "Hundreds of Beavers",
-          "start": "2026-12-25T17:00:00-07:00",
-          "end": "2026-12-25T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
-          "description": "TICKETS This was a Boe holiday favorite a couple of years ago, so it is back by popular demand. A 19th century, winter action-comedy, a drunken applejack salesman must go from zero to hero and become North America’s greatest fur trapper by defeating hundreds of beavers.” (Mike Cheslik, 2022, USA,...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/1/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "e1662995e13e",
-          "title": "Hundreds of Beavers",
-          "start": "2026-12-25T19:30:00-07:00",
-          "end": "2026-12-25T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/2/",
-          "description": "TICKETS This was a Boe holiday favorite a couple of years ago, so it is back by popular demand. A 19th century, winter action-comedy, a drunken applejack salesman must go from zero to hero and become North America’s greatest fur trapper by defeating hundreds of beavers.” (Mike Cheslik, 2022, USA,...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/hundreds-of-beavers/2026-12-25/2/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "8fd8d4e55dd3",
           "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
@@ -19776,55 +19718,8 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
-        {
-          "id": "31bdfddb1935",
-          "title": "Erie Twinkle Babies",
-          "start": "2026-11-25T09:30:00-07:00",
-          "end": "2026-11-25T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17605932",
-          "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17605932",
-              "fetchedAt": "2026-12-05T07:12:04Z"
-            }
-          ]
-        },
-        {
-          "id": "2134ae5f3604",
-          "title": "Erie Tales for Tots Storytime",
-          "start": "2026-11-25T10:30:00-07:00",
-          "end": "2026-11-25T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17605967",
-          "description": "Tales for Tots is a storytime for children ages 18 months to 3 years and their caregivers. It features books, songs, and actions designed to develop early literacy skills and a love for reading. Children will develop listening skills allowing them to participate with the storytellers and the othe...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17605967",
-              "fetchedAt": "2026-12-05T07:12:04Z"
-            }
-          ]
-        },
         {
           "id": "05ae2e0d74fb",
           "title": "Pokemon Hang Out!",
@@ -20810,15 +20705,58 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "0e73f199c41a",
+          "title": "Eerie Reads Horror Book Club",
+          "start": "2026-12-16T18:00:00-07:00",
+          "end": "2026-12-16T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17077352",
+          "description": "Calling all horror enthusiasts! Want to discover your next favorite read, meet fellow horror fans, and share your opinions about what you’ve read? Join the Eerie Reads book club to discuss horror fiction books. This book club is for adults and meets in-person. Registration required. Pick up your...",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17077352",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "a4c7568a12c1",
+          "title": "Star Crossed Covers Erie Romance Book Club",
+          "start": "2026-12-17T16:00:00-07:00",
+          "end": "2026-12-17T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17970914",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17970914",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20892,7 +20830,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -20913,54 +20851,6 @@
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "2955a0008fb2",
-          "title": "Library and book drops close at 5pm",
-          "start": "2026-11-25T10:00:00-07:00",
-          "end": "2026-11-25T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/15032467",
-          "description": "The Library is closing early in recognition of Thanksgiving. The book drops will be locked from 5pm on Wednesday until 9am on Saturday.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/15032467",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "1b5dd6f17d76",
-          "title": "Makerspace - Drop In",
-          "start": "2026-11-25T13:00:00-07:00",
-          "end": "2026-11-25T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedNov252026",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedNov252026",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -31951,232 +31841,75 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "10d1795682b1",
+          "title": "Makerspace - Drop In",
+          "start": "2027-06-29T14:30:00-06:00",
+          "end": "2027-06-29T18:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "5348be757c19",
+          "title": "Makerspace - Drop In",
+          "start": "2027-06-30T14:30:00-06:00",
+          "end": "2027-06-30T18:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
+              "fetchedAt": "2026-12-26T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
-      "events": [
-        {
-          "id": "a851b3262196",
-          "title": "Tour Longmont Public Media",
-          "start": "2027-01-04T12:00:00-07:00",
-          "end": "2027-01-04T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-          "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "1860a4c7b651",
-          "title": "Canva 101",
-          "start": "2027-01-04T14:30:00-07:00",
-          "end": "2027-01-04T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/canva-101/",
-          "description": "About the Class: Want to create eye-catching graphics but don’t know where to start? In Canva for Beginners, you’ll learn the basics of this powerful, free design tool to create professional-looking visuals—no graphic design experience required! In this hands-on class, we’ll cover: ✅ Navigating C...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/canva-101/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "08a184e0afc5",
-          "title": "Audio Studio Orientation",
-          "start": "2027-01-04T18:00:00-07:00",
-          "end": "2027-01-04T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-          "description": "New to Longmont Public Media’s Audio Studio? This required orientation is a high-level introduction to the space so you can book and use it confidently. Greg Stone, LPM's audio studio co-captain, will cover what the studio is for, what’s available to members, basic workflow expectations, and the...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "591c180e456e",
-          "title": "Intro to Davinci Resolve Editing Class",
-          "start": "2027-01-05T12:00:00-07:00",
-          "end": "2027-01-05T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-          "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "6ce3e10a25c5",
-          "title": "Tour Longmont Public Media",
-          "start": "2027-01-11T12:00:00-07:00",
-          "end": "2027-01-11T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-          "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "6440632b8f19",
-          "title": "Orientation: Intro to Podcasting at Longmont Public Media",
-          "start": "2027-01-14T12:30:00-07:00",
-          "end": "2027-01-14T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-          "description": "New to podcasting? This hands-on orientation is your starting point for making great audio and video content at Longmont Public Media. In just 90 minutes, you'll get comfortable in the studio and walk away ready to book your first session. What we'll cover: Studio Setup — Learn how the studio is...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "1896899f6951",
-          "title": "Speed Editing in DaVinci Resolve",
-          "start": "2027-01-18T12:00:00-07:00",
-          "end": "2027-01-18T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-          "description": "Want to take your editing skills on DaVinci Resolve to the next level? Join us for this hands-on class and discover how the Blackmagic Speed Editor Keyboard can revolutionize your workflow. Designed specifically for DaVinci Resolve, this powerful tool helps you edit your content faster and more e...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "7584a06ea9f7",
-          "title": "Tour Longmont Public Media",
-          "start": "2027-01-18T12:00:00-07:00",
-          "end": "2027-01-18T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-          "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "5f19f0484bca",
-          "title": "Intro to Davinci Resolve Editing Class",
-          "start": "2027-01-19T12:00:00-07:00",
-          "end": "2027-01-19T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Media",
-          "venueKey": "longmont-public-media",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$$",
-          "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-          "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-          "sources": [
-            {
-              "name": "longmont-public-media",
-              "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        }
-      ]
+      "fetchedAt": "2026-12-26T07:00:22Z",
+      "events": []
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -32333,7 +32066,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -32341,23 +32074,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32472,11 +32205,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32727,35 +32460,35 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32785,7 +32518,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "4169f55303ff",
@@ -33017,7 +32750,7 @@
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "99023bbc02d9",
@@ -33206,7 +32939,7 @@
           "category": "arts-culture",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317956929/",
           "description": "Though writing tends to be a solitary activity, sometimes having a partner or three nearby with their heads down, crafting away, can help our own concentration and process. It's also nice to know that we're not alone in this love of storytelling or trying to turn our thoughts into coherent senten...",
           "location": {
             "address": "633 S Broadway, Boulder, CO, Boulder, CO"
@@ -33214,7 +32947,7 @@
           "sources": [
             {
               "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/rznpltykccbsb/",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317956929/",
               "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
@@ -33231,7 +32964,7 @@
           "category": "arts-culture",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317957474/",
           "description": "If you're writing anything from board books to middle grade books (ages 0-12), join us every other Thursday, 9 AM to 12 noon at Lafayette's The District at 400 W. South Boulder Rd. Together we'll work on our writing projects, share resources, and provide feedback and support, etc.. Around the mid...",
           "location": {
             "address": "400 W South Boulder Rd, Lafayette, CO 80026, USA, Lafayette, CO, Lafayette, CO"
@@ -33239,7 +32972,7 @@
           "sources": [
             {
               "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/fgxzbvykccbsb/",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317957474/",
               "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
@@ -33272,15 +33005,15 @@
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "89ac38c289fd",
@@ -33356,7 +33089,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33481,15 +33214,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "89ac38c289fd",
@@ -33565,19 +33298,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -33717,11 +33450,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "15bf5393693e",
@@ -33994,11 +33727,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "0bbd06fae0ab",
@@ -34078,7 +33811,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "cec9ba900fa9",
@@ -34139,11 +33872,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -34173,7 +33906,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -34205,7 +33938,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "30f33f8343c1",
@@ -34326,12 +34059,15 @@
             "public-meeting"
           ],
           "size": "S",
-          "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbsb/",
+          "url": "https://www.meetup.com/solidstatedepot/events/317961080/",
           "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
+          "location": {
+            "address": "5765 Arapahoe Ave unit b, Boulder, CO, Boulder, CO"
+          },
           "sources": [
             {
               "name": "meetup-solidstatedepot",
-              "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbsb/",
+              "url": "https://www.meetup.com/solidstatedepot/events/317961080/",
               "fetchedAt": "2026-11-24T07:14:12Z"
             }
           ]
@@ -34473,15 +34209,15 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34512,7 +34248,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34565,7 +34301,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34595,7 +34331,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": [
         {
           "id": "0f54247e02e2",
@@ -39170,15 +38906,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-25T07:00:23Z",
+      "fetchedAt": "2026-12-26T07:00:22Z",
       "events": []
     }
   }
