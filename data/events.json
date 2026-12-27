@@ -47,132 +47,6 @@
     ]
   },
   {
-    "id": "e905aa7fb85a",
-    "title": "All Ages Storytime: Saturday",
-    "start": "2026-12-26T11:00:00-07:00",
-    "end": "2026-12-26T11:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [
-      "kids",
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-12-26/",
-    "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Saturday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adu...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/all-ages-storytime-saturday/2026-12-26/",
-        "fetchedAt": "2026-12-21T07:13:46Z"
-      }
-    ]
-  },
-  {
-    "id": "8fd8d4e55dd3",
-    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
-    "start": "2026-12-26T14:00:00-07:00",
-    "end": "2026-12-26T16:00:00-07:00",
-    "allDay": false,
-    "venue": "Grace Gamm Theatre",
-    "venueKey": "grace-gamm-theatre",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-2/",
-    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-2/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "686c70943f89",
-    "title": "The Last Dive | Dec 23 – 28",
-    "start": "2026-12-26T14:30:00-07:00",
-    "end": "2026-12-26T16:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/the-last-dive-dec-23-28-2/2026-12-26/",
-    "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/the-last-dive-dec-23-28-2/2026-12-26/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "3f81ce7ceb5a",
-    "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
-    "start": "2026-12-26T16:30:00-07:00",
-    "end": "2026-12-26T17:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "festivals",
-    "tags": [
-      "festival",
-      "film",
-      "kids"
-    ],
-    "size": "L",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-26/",
-    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-26/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "cb55a976f76d",
-    "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
-    "start": "2026-12-26T18:00:00-07:00",
-    "end": "2026-12-26T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "festivals",
-    "tags": [
-      "festival",
-      "film"
-    ],
-    "size": "L",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-26/",
-    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-26/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
     "id": "89ac38c289fd",
     "title": "Winot Niwot Loop",
     "start": "2026-12-27T09:00:00-07:00",
@@ -2103,6 +1977,28 @@
     ]
   },
   {
+    "id": "a851b3262196",
+    "title": "Tour Longmont Public Media",
+    "start": "2027-01-04T12:00:00-07:00",
+    "end": "2027-01-04T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "6950b80b4200",
     "title": "Monday Nederland Writers",
     "start": "2027-01-04T13:00:00-07:00",
@@ -2146,6 +2042,29 @@
     ]
   },
   {
+    "id": "1860a4c7b651",
+    "title": "Canva 101",
+    "start": "2027-01-04T14:30:00-07:00",
+    "end": "2027-01-04T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/canva-101/",
+    "description": "About the Class: Want to create eye-catching graphics but don’t know where to start? In Canva for Beginners, you’ll learn the basics of this powerful, free design tool to create professional-looking visuals—no graphic design experience required! In this hands-on class, we’ll cover: ✅ Navigating C...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/canva-101/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "1e09c82a02d9",
     "title": "Teen Maker Hangout - Drop In",
     "start": "2027-01-04T16:30:00-07:00",
@@ -2168,6 +2087,51 @@
     ]
   },
   {
+    "id": "08a184e0afc5",
+    "title": "Audio Studio Orientation",
+    "start": "2027-01-04T18:00:00-07:00",
+    "end": "2027-01-04T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
+    "description": "New to Longmont Public Media’s Audio Studio? This required orientation is a high-level introduction to the space so you can book and use it confidently. Greg Stone, LPM's audio studio co-captain, will cover what the studio is for, what’s available to members, basic workflow expectations, and the...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "2ddad365fd78",
+    "title": "Teen Try it Out",
+    "start": "2027-01-04T18:00:00-07:00",
+    "end": "2027-01-04T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/teen-try-it-out-7/2027-01-04/",
+    "description": "For 6th-12th grades only Teen Room No registration necessary This program is in English Try something new each month at this self-led program for teens! Explore a variety of activities, such as watercolor painting, learning about astrology, reading tarot cards, and more. Supplies and instructions...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/teen-try-it-out-7/2027-01-04/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "8da4399b31bd",
     "title": "Writers Group - Drop In",
     "start": "2027-01-04T18:00:00-07:00",
@@ -2186,6 +2150,28 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroup2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "b4a4cc770301",
+    "title": "Drop-in Writers Group (for Adults)",
+    "start": "2027-01-04T18:00:00-07:00",
+    "end": "2027-01-04T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2027-01-04/",
+    "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2027-01-04/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -2258,6 +2244,29 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "591c180e456e",
+    "title": "Intro to Davinci Resolve Editing Class",
+    "start": "2027-01-05T12:00:00-07:00",
+    "end": "2027-01-05T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -3752,6 +3761,28 @@
     ]
   },
   {
+    "id": "6ce3e10a25c5",
+    "title": "Tour Longmont Public Media",
+    "start": "2027-01-11T12:00:00-07:00",
+    "end": "2027-01-11T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "5756a641dce6",
     "title": "Monday Nederland Writers",
     "start": "2027-01-11T13:00:00-07:00",
@@ -4550,6 +4581,29 @@
     ]
   },
   {
+    "id": "6440632b8f19",
+    "title": "Orientation: Intro to Podcasting at Longmont Public Media",
+    "start": "2027-01-14T12:30:00-07:00",
+    "end": "2027-01-14T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
+    "description": "New to podcasting? This hands-on orientation is your starting point for making great audio and video content at Longmont Public Media. In just 90 minutes, you'll get comfortable in the studio and walk away ready to book your first session. What we'll cover: Studio Setup — Learn how the studio is...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "59f085d1dc49",
     "title": "Updating and Tailoring Your Resume",
     "start": "2027-01-14T13:00:00-07:00",
@@ -5295,6 +5349,51 @@
     ]
   },
   {
+    "id": "1896899f6951",
+    "title": "Speed Editing in DaVinci Resolve",
+    "start": "2027-01-18T12:00:00-07:00",
+    "end": "2027-01-18T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
+    "description": "Want to take your editing skills on DaVinci Resolve to the next level? Join us for this hands-on class and discover how the Blackmagic Speed Editor Keyboard can revolutionize your workflow. Designed specifically for DaVinci Resolve, this powerful tool helps you edit your content faster and more e...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "7584a06ea9f7",
+    "title": "Tour Longmont Public Media",
+    "start": "2027-01-18T12:00:00-07:00",
+    "end": "2027-01-18T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
+      }
+    ]
+  },
+  {
     "id": "7a1bfeb5a7c7",
     "title": "Monday Nederland Writers",
     "start": "2027-01-18T13:00:00-07:00",
@@ -5360,6 +5459,29 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "5f19f0484bca",
+    "title": "Intro to Davinci Resolve Editing Class",
+    "start": "2027-01-19T12:00:00-07:00",
+    "end": "2027-01-19T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Media",
+    "venueKey": "longmont-public-media",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
+    "sources": [
+      {
+        "name": "longmont-public-media",
+        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
+        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -25117,6 +25239,28 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
         "fetchedAt": "2026-12-26T07:00:22Z"
+      }
+    ]
+  },
+  {
+    "id": "b3be3632b27b",
+    "title": "Conversations in Spanish - Drop In",
+    "start": "2027-06-30T18:00:00-06:00",
+    "end": "2027-06-30T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
+    "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
+        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
