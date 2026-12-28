@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-27T07:00:00Z",
+  "asOf": "2026-12-28T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -2686,7 +2686,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2815,11 +2815,11 @@
       ]
     },
     "carousel-of-happiness": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "731f9bf4c73b",
@@ -2865,30 +2865,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/christmas-tree-recycling/",
               "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "8445ad12a162",
-          "title": "Kids' Creative Movement Class",
-          "start": "2026-12-27T14:00:00-07:00",
-          "end": "2026-12-27T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
-          "description": "Best for 3-5 year-olds with caregivers Library Meeting Rooms No registration required This program will be presented in English Join Mimi Ferrie, a movement educator and community leader at Anima Arts, for creative movement classes celebrating the way children experience the world: through curios...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
-              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -3476,11 +3452,36 @@
               "fetchedAt": "2026-12-27T07:00:19Z"
             }
           ]
+        },
+        {
+          "id": "cbcf5f4c1979",
+          "title": "Toddler Storytime",
+          "start": "2027-01-05T10:00:00-07:00",
+          "end": "2027-01-05T10:20:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/toddler-storytime/2027-01-05/",
+          "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/toddler-storytime/2027-01-05/",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3990,36 +3991,12 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
-        {
-          "id": "afaf45653655",
-          "title": "The Nutcracker",
-          "start": "2026-11-27T16:00:00-07:00",
-          "end": "2026-11-27T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Macky Auditorium",
-          "venueKey": "macky-auditorium",
-          "city": "Boulder",
-          "category": "holiday-seasonal",
-          "tags": [
-            "nutcracker"
-          ],
-          "size": "L",
-          "url": "https://calendar.colorado.edu/event/the-nutcracker-8985",
-          "description": "Boulder Ballet and the Boulder Philharmonic Orchestra invite you to The Nutcracker —the beloved holiday ballet performed in its entirety with a full live orchestra. Follow Clara through a dreamworld of magic and wonder as Tchaikovsky's sweeping score fills the hall. From the shimmer of falling sn...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/the-nutcracker-8985",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
         {
           "id": "faaa83876f72",
           "title": "Hazel Miller and the Collective Holiday Spectacular",
@@ -10076,7 +10053,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14418,187 +14395,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
-        {
-          "id": "5e6014ba4ff5",
-          "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
-          "start": "2026-12-27T14:00:00-07:00",
-          "end": "2026-12-27T16:00:00-07:00",
-          "allDay": false,
-          "venue": "Grace Gamm Theatre",
-          "venueKey": "grace-gamm-theatre",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-27/",
-          "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-27/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "fe959dcbf951",
-          "title": "The Last Dive | Dec 23 – 28",
-          "start": "2026-12-27T14:00:00-07:00",
-          "end": "2026-12-27T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-27/",
-          "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-27/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "63b39676b810",
-          "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
-          "start": "2026-12-27T16:00:00-07:00",
-          "end": "2026-12-27T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "festivals",
-          "tags": [
-            "festival",
-            "film",
-            "kids"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-27/",
-          "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-27/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "ecfb71b779c8",
-          "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
-          "start": "2026-12-27T17:30:00-07:00",
-          "end": "2026-12-27T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "festivals",
-          "tags": [
-            "festival",
-            "film"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-27/",
-          "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-27/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "fe959dcbf951",
-          "title": "The Last Dive | Dec 23 – 28",
-          "start": "2026-12-27T19:00:00-07:00",
-          "end": "2026-12-27T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/the-last-dive-dec-23-28-2/2026-12-27/",
-          "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-last-dive-dec-23-28-2/2026-12-27/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "c266fceb097b",
-          "title": "Almost Maine: A Staged Reading",
-          "start": "2026-12-27T19:30:00-07:00",
-          "end": "2026-12-27T21:30:00-07:00",
-          "allDay": false,
-          "venue": "Carsen Theater",
-          "venueKey": "carsen-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/almost-maine-a-staged-reading/",
-          "description": "TICKETS Join Living Room Theatre Company for a cozy staged reading of John Cariani’s “Almost, Maine.” Escape the cold outside and into a wintery story of love and loss under the northern lights.",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/almost-maine-a-staged-reading/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "63b966701f7d",
           "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
@@ -19558,7 +19356,7 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "05ae2e0d74fb",
@@ -20592,11 +20390,11 @@
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20670,7 +20468,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -20691,29 +20489,6 @@
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "4f72495001e5",
-          "title": "Library and book drops closed",
-          "start": "2026-11-27",
-          "allDay": true,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/15032486",
-          "description": "The Library is closed in recognition of Thanksgiving. The book drops will be locked from 5pm on Wednesday until 9am on Saturday.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/15032486",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -21101,28 +20876,6 @@
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsNov13Dec182026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "58dc02883a43",
-          "title": "Test Event with Group Registration",
-          "start": "2026-12-05T10:00:00-07:00",
-          "end": "2026-12-05T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/15601088",
-          "description": "Test - do not register. Availability: register your child, then indicate how many additional guests will attend.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/15601088",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -22674,6 +22427,28 @@
           ]
         },
         {
+          "id": "2a23d51dd19d",
+          "title": "Coffee and Conversation",
+          "start": "2027-01-09T10:00:00-07:00",
+          "end": "2027-01-09T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "83c6e7eb3b6b",
           "title": "Saturday Storytime",
           "start": "2027-01-09T10:30:00-07:00",
@@ -23072,6 +22847,28 @@
           ]
         },
         {
+          "id": "abb464086243",
+          "title": "Coffee and Conversation",
+          "start": "2027-01-16T10:00:00-07:00",
+          "end": "2027-01-16T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "4041f8ea6362",
           "title": "Saturday Storytime",
           "start": "2027-01-16T10:30:00-07:00",
@@ -23115,6 +22912,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "6ecae9dd6db7",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-01-16T11:30:00-07:00",
+          "end": "2027-01-16T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -23397,6 +23218,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "2e9935065986",
+          "title": "Coffee and Conversation",
+          "start": "2027-01-23T10:00:00-07:00",
+          "end": "2027-01-23T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -23771,6 +23614,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "087e8f9bbc63",
+          "title": "Coffee and Conversation",
+          "start": "2027-01-30T10:00:00-07:00",
+          "end": "2027-01-30T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -24780,6 +24645,28 @@
           ]
         },
         {
+          "id": "c0081cff4b35",
+          "title": "Coffee and Conversation",
+          "start": "2027-02-13T10:00:00-07:00",
+          "end": "2027-02-13T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "a37977d73cc0",
           "title": "Saturday Storytime",
           "start": "2027-02-13T10:30:00-07:00",
@@ -24823,6 +24710,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "4fa4f172cb68",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-02-13T11:30:00-07:00",
+          "end": "2027-02-13T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -25201,6 +25112,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "d9006a540a8c",
+          "title": "Coffee and Conversation - Health by Chocolate Discussion",
+          "start": "2027-02-20T10:00:00-07:00",
+          "end": "2027-02-20T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -25647,6 +25580,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "cc26540aa898",
+          "title": "Coffee and Conversation",
+          "start": "2027-02-27T10:00:00-07:00",
+          "end": "2027-02-27T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -26188,6 +26143,28 @@
           ]
         },
         {
+          "id": "c13a7a6b1a10",
+          "title": "Coffee and Conversation",
+          "start": "2027-03-06T10:00:00-07:00",
+          "end": "2027-03-06T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "d1d9ba0a70e0",
           "title": "Sensory Storytime",
           "start": "2027-03-06T10:30:00-07:00",
@@ -26540,6 +26517,28 @@
           ]
         },
         {
+          "id": "43a15732400e",
+          "title": "Coffee and Conversation",
+          "start": "2027-03-13T10:00:00-07:00",
+          "end": "2027-03-13T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "f21c458313fc",
           "title": "Saturday Storytime",
           "start": "2027-03-13T10:30:00-07:00",
@@ -26583,6 +26582,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "fc25433605af",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-03-13T11:30:00-07:00",
+          "end": "2027-03-13T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -26908,6 +26931,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/event/18043291",
               "fetchedAt": "2026-11-18T07:13:48Z"
+            }
+          ]
+        },
+        {
+          "id": "32697f5f73b8",
+          "title": "Coffee and Conversation",
+          "start": "2027-03-20T10:00:00-06:00",
+          "end": "2027-03-20T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -27258,6 +27303,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "9c638caca117",
+          "title": "Coffee and Conversation",
+          "start": "2027-03-27T10:00:00-06:00",
+          "end": "2027-03-27T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -27681,6 +27748,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "45c7fd028c77",
+          "title": "Coffee and Conversation",
+          "start": "2027-04-03T10:00:00-06:00",
+          "end": "2027-04-03T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -28278,6 +28367,28 @@
           ]
         },
         {
+          "id": "36681d748f1a",
+          "title": "Coffee and Conversation",
+          "start": "2027-04-10T10:00:00-06:00",
+          "end": "2027-04-10T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "9c88266a3469",
           "title": "Friends Book Sale",
           "start": "2027-04-10T10:00:00-06:00",
@@ -28704,6 +28815,28 @@
           ]
         },
         {
+          "id": "bbcc338bd2b7",
+          "title": "Coffee and Conversation",
+          "start": "2027-04-17T10:00:00-06:00",
+          "end": "2027-04-17T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "8e05a730bf59",
           "title": "Saturday Storytime",
           "start": "2027-04-17T10:30:00-06:00",
@@ -28747,6 +28880,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "e4b167e796e9",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-04-17T11:30:00-06:00",
+          "end": "2027-04-17T12:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -29074,6 +29231,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "0e944c4b8020",
+          "title": "Coffee and Conversation",
+          "start": "2027-04-24T10:00:00-06:00",
+          "end": "2027-04-24T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -29475,6 +29654,28 @@
           ]
         },
         {
+          "id": "e92fdf6c5eff",
+          "title": "Coffee and Conversation",
+          "start": "2027-05-01T10:00:00-06:00",
+          "end": "2027-05-01T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "1cf6587959b9",
           "title": "Sensory Storytime",
           "start": "2027-05-01T10:30:00-06:00",
@@ -29770,6 +29971,28 @@
           ]
         },
         {
+          "id": "fffc2117395f",
+          "title": "Coffee and Conversation",
+          "start": "2027-05-08T10:00:00-06:00",
+          "end": "2027-05-08T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "91fffc5c8440",
           "title": "Saturday Storytime",
           "start": "2027-05-08T10:30:00-06:00",
@@ -30023,6 +30246,28 @@
           ]
         },
         {
+          "id": "87aa1bdbd9e9",
+          "title": "Coffee and Conversation",
+          "start": "2027-05-15T10:00:00-06:00",
+          "end": "2027-05-15T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "281cc2b3cc31",
           "title": "Saturday Storytime",
           "start": "2027-05-15T10:30:00-06:00",
@@ -30066,6 +30311,30 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJan-May2027",
               "fetchedAt": "2026-11-22T07:12:14Z"
+            }
+          ]
+        },
+        {
+          "id": "3e73c595b5aa",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-05-15T11:30:00-06:00",
+          "end": "2027-05-15T12:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -30226,6 +30495,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJan-May2027",
               "fetchedAt": "2026-11-25T07:14:39Z"
+            }
+          ]
+        },
+        {
+          "id": "70a193ccfcf3",
+          "title": "Coffee and Conversation",
+          "start": "2027-05-22T10:00:00-06:00",
+          "end": "2027-05-22T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -30479,6 +30770,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FIbookgroup2027",
               "fetchedAt": "2026-11-27T07:14:11Z"
+            }
+          ]
+        },
+        {
+          "id": "12b08b76c426",
+          "title": "Coffee and Conversation",
+          "start": "2027-05-29T10:00:00-06:00",
+          "end": "2027-05-29T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+          "description": "Adults - Looking for a place to connect? Stop by every Saturday for coffee, tea, and conversation with other adults in the community. All are welcome to enjoy friendly discussion, meet new people, and explore a variety of topics in a casual setting. Occasional guest speakers from the community wi...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -31106,6 +31419,30 @@
           ]
         },
         {
+          "id": "334bb6c631c4",
+          "title": "Lotería Mexicana - Family Bingo",
+          "start": "2027-06-12T11:30:00-06:00",
+          "end": "2027-06-12T12:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "food-drink",
+          "tags": [
+            "bingo"
+          ],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
           "id": "d859e833b397",
           "title": "Teen Maker Hangout - Drop In",
           "start": "2027-06-14T16:30:00-06:00",
@@ -31220,519 +31557,11 @@
               "fetchedAt": "2026-12-18T07:12:55Z"
             }
           ]
-        },
-        {
-          "id": "743e3523416d",
-          "title": "Conversations in Spanish - Drop In",
-          "start": "2027-06-16T18:00:00-06:00",
-          "end": "2027-06-16T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-          "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "24809d3f4d33",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-17T14:30:00-06:00",
-          "end": "2027-06-17T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-              "fetchedAt": "2026-12-19T07:10:34Z"
-            }
-          ]
-        },
-        {
-          "id": "f84fd01d339d",
-          "title": "Family Storytime",
-          "start": "2027-06-18T10:30:00-06:00",
-          "end": "2027-06-18T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-          "description": "Stories, songs, rhymes, and fun designed for toddlers and active walkers through preschool age. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-              "fetchedAt": "2026-12-19T07:10:34Z"
-            }
-          ]
-        },
-        {
-          "id": "d3422044dd91",
-          "title": "Conversations in English - Drop In",
-          "start": "2027-06-19T11:00:00-06:00",
-          "end": "2027-06-19T12:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-              "fetchedAt": "2026-12-19T07:10:34Z"
-            }
-          ]
-        },
-        {
-          "id": "3a94f214de4a",
-          "title": "Teen Maker Hangout - Drop In",
-          "start": "2027-06-21T16:30:00-06:00",
-          "end": "2027-06-21T19:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-          "description": "Teens in grades 6-12 - Drop in to use and explore the Library's Makerspace! Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or special programs. We encourage you to check the calendar or call 303-661-1...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-              "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "ec40ea171745",
-          "title": "Writers Group - Drop In",
-          "start": "2027-06-21T18:00:00-06:00",
-          "end": "2027-06-21T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-          "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-              "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "91001033023e",
-          "title": "Baby Storytime",
-          "start": "2027-06-22T10:30:00-06:00",
-          "end": "2027-06-22T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-          "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-              "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "8791d0f5945e",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-22T14:30:00-06:00",
-          "end": "2027-06-22T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-              "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "e7fe4eaea83e",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-23T14:30:00-06:00",
-          "end": "2027-06-23T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-              "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "0cf348e689d7",
-          "title": "Arabic Book Club",
-          "start": "2027-06-23T18:00:00-06:00",
-          "end": "2027-06-23T19:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Arabicbookclub2027",
-          "description": "The Arabic Book Club is an independent book group, open to the public, that typically meets on the fourth Wednesday of each month (subject to change when there are holiday conflicts) from 6-8pm. We choose Arabic books with English translations, making it easy for everyone to participate in enrich...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Arabicbookclub2027",
-              "fetchedAt": "2026-12-21T07:13:46Z"
-            }
-          ]
-        },
-        {
-          "id": "263a2eecc0a1",
-          "title": "Conversations in Spanish - Drop In",
-          "start": "2027-06-23T18:00:00-06:00",
-          "end": "2027-06-23T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-          "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-              "fetchedAt": "2026-12-21T07:13:46Z"
-            }
-          ]
-        },
-        {
-          "id": "3924d2757cf8",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-24T14:30:00-06:00",
-          "end": "2027-06-24T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "f82ba27afc40",
-          "title": "FI Book Club",
-          "start": "2027-06-24T18:00:00-06:00",
-          "end": "2027-06-24T20:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FIbookgroup2027",
-          "description": "The FI Book Club is an independent book group, open to the public, that meets to discuss books about finance and business on the fourth Thursday of each month (except for holidays or other closures). Interested in joining or have questions about the book selection? Contact Evan or visit lafayette...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FIbookgroup2027",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "c6a94c78b49f",
-          "title": "Family Storytime",
-          "start": "2027-06-25T10:30:00-06:00",
-          "end": "2027-06-25T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-          "description": "Stories, songs, rhymes, and fun designed for toddlers and active walkers through preschool age. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "6e7bfa78ef29",
-          "title": "Conversations in English - Drop In",
-          "start": "2027-06-26T11:00:00-06:00",
-          "end": "2027-06-26T12:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "0f4d4330f620",
-          "title": "Paws to Read - Drop In",
-          "start": "2027-06-27T13:30:00-06:00",
-          "end": "2027-06-27T14:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/PawsJan-Dec2027",
-          "description": "Kids ages 5-10 - Spend 15 minutes reading to a special therapy dog! They are cuddly, good listeners who would love to hear your stories. Learn more about The Alliance of Therapy Dogs at www.therapydogs.com.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/PawsJan-Dec2027",
-              "fetchedAt": "2026-12-24T07:00:19Z"
-            }
-          ]
-        },
-        {
-          "id": "2f8fb79b2210",
-          "title": "Teen Maker Hangout - Drop In",
-          "start": "2027-06-28T16:30:00-06:00",
-          "end": "2027-06-28T19:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-          "description": "Teens in grades 6-12 - Drop in to use and explore the Library's Makerspace! Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or special programs. We encourage you to check the calendar or call 303-661-1...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-              "fetchedAt": "2026-12-24T07:00:19Z"
-            }
-          ]
-        },
-        {
-          "id": "de5bebbc6754",
-          "title": "Writers Group - Drop In",
-          "start": "2027-06-28T18:00:00-06:00",
-          "end": "2027-06-28T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-          "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-              "fetchedAt": "2026-12-25T07:00:23Z"
-            }
-          ]
-        },
-        {
-          "id": "79a973474df7",
-          "title": "Baby Storytime",
-          "start": "2027-06-29T10:30:00-06:00",
-          "end": "2027-06-29T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-          "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-              "fetchedAt": "2026-12-25T07:00:23Z"
-            }
-          ]
-        },
-        {
-          "id": "10d1795682b1",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-29T14:30:00-06:00",
-          "end": "2027-06-29T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-              "fetchedAt": "2026-12-26T07:00:22Z"
-            }
-          ]
-        },
-        {
-          "id": "5348be757c19",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-30T14:30:00-06:00",
-          "end": "2027-06-30T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-              "fetchedAt": "2026-12-26T07:00:22Z"
-            }
-          ]
-        },
-        {
-          "id": "b3be3632b27b",
-          "title": "Conversations in Spanish - Drop In",
-          "start": "2027-06-30T18:00:00-06:00",
-          "end": "2027-06-30T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-          "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-              "fetchedAt": "2026-12-27T07:00:19Z"
-            }
-          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "a851b3262196",
@@ -31941,19 +31770,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -32110,7 +31939,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -32118,23 +31947,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32249,11 +32078,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32504,35 +32333,35 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32562,7 +32391,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "4169f55303ff",
@@ -32633,6 +32462,28 @@
               "name": "meetup-boulder-wilderness-hiking",
               "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317836482/",
               "fetchedAt": "2026-12-16T07:12:42Z"
+            }
+          ]
+        },
+        {
+          "id": "1d652a018ae1",
+          "title": "Amazing Hikers Retreat",
+          "start": "2027-01-08T11:00:00-07:00",
+          "end": "2027-01-08T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Wilderness Hiking",
+          "venueKey": "boulder-wilderness-hiking",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977665/",
+          "description": "Start the weekend off with a bang... sweat, saltwater cold plunge, relax! We have been offered a complimentary group visit to try out this new facility in Boulder! Wellness focused, athlete-centric, and bonus red light room. This is for dues paying members. Such a treat.",
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977665/",
+              "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
         },
@@ -32764,37 +32615,11 @@
               "fetchedAt": "2026-12-04T07:13:55Z"
             }
           ]
-        },
-        {
-          "id": "7a5ada1ab782",
-          "title": "Caribou Ranch + option for Mud Lake Loop - 4.5 / 7.4 miles",
-          "start": "2027-01-25T10:00:00-07:00",
-          "end": "2027-01-25T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Caribou Ranch Trailhead",
-          "venueKey": "caribou-ranch-trailhead",
-          "city": "Nederland",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
-          "description": "By signing up for this hike you acknowledge that you participate at your own risk and are solely responsible for your safety. You release the hosts from all liabilities, claims and demands arising from your participation in this event. We are not professional guides but volunteers and have no med...",
-          "location": {
-            "address": "CR 126 at Peak to Peak Highway, Nederland, CO, Nederland, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-wilderness-hiking",
-              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
-              "fetchedAt": "2026-12-21T07:13:46Z"
-            }
-          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "99023bbc02d9",
@@ -33049,38 +32874,16 @@
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
-        {
-          "id": "89ac38c289fd",
-          "title": "Winot Niwot Loop",
-          "start": "2026-12-27T09:00:00-07:00",
-          "end": "2026-12-27T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Winot Coffee Co",
-          "venueKey": "winot-coffee-co",
-          "city": "Niwot",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulderramblers/events/317547165/",
-          "description": "TYPE: Urban hike | PACE: Conversational | TERRAIN: dirt trails, sidewalks, streets | DISTANCE: Approx. 7 miles Walk Description: Come out to burn off some holiday calories and enjoy a 7-mile walk with friends old and new! This route starts at Winot Coffee in Niwot's central Cottonwood Square shop...",
-          "sources": [
-            {
-              "name": "meetup-boulderramblers",
-              "url": "https://www.meetup.com/boulderramblers/events/317547165/",
-              "fetchedAt": "2026-11-23T07:15:21Z"
-            }
-          ]
-        },
         {
           "id": "c92f39c7f41b",
           "title": "Flatirons-Community Ditch Loop Hike",
@@ -33133,7 +32936,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33258,38 +33061,16 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
-        {
-          "id": "89ac38c289fd",
-          "title": "Winot Niwot Loop",
-          "start": "2026-12-27T09:00:00-07:00",
-          "end": "2026-12-27T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Winot Coffee Co",
-          "venueKey": "winot-coffee-co",
-          "city": "Niwot",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulderramblers/events/317547165/",
-          "description": "TYPE: Urban hike | PACE: Conversational | TERRAIN: dirt trails, sidewalks, streets | DISTANCE: Approx. 7 miles Walk Description: Come out to burn off some holiday calories and enjoy a 7-mile walk with friends old and new! This route starts at Winot Coffee in Niwot's central Cottonwood Square shop...",
-          "sources": [
-            {
-              "name": "meetup-boulderwalks",
-              "url": "https://www.meetup.com/boulderramblers/events/317547165/",
-              "fetchedAt": "2026-11-23T07:15:21Z"
-            }
-          ]
-        },
         {
           "id": "c92f39c7f41b",
           "title": "Flatirons-Community Ditch Loop Hike",
@@ -33342,19 +33123,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -33494,11 +33275,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "15bf5393693e",
@@ -33771,11 +33552,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "0bbd06fae0ab",
@@ -33855,8 +33636,36 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
+        {
+          "id": "888895badec6",
+          "title": "MDN at Nissi’s with Rex Peoples & X Factr",
+          "start": "2026-12-30T18:30:00-07:00",
+          "end": "2026-12-30T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Nissi's Entertainment Venue & Event Center",
+          "venueKey": "nissis-entertainment-venue-and-event-center",
+          "city": "Lafayette",
+          "category": "nightlife-social",
+          "tags": [
+            "free-admission"
+          ],
+          "size": "S",
+          "costTier": "free",
+          "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
+          "description": "Sneaking in a Music & Dance Night before the end of the year. Feeling bad about not having anything on the last two Thursday’s in December so if you’ve got nothing else going on - join us! FREE ADMISSION [Rex Peoples & Xfactr](https://youtu.be/CM-M4uOuomA)",
+          "location": {
+            "address": "1455 Coal Creek Dr Unit T, Lafayette, CO 80026, USA, Lafayette, CO, Lafayette, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-northern-burbs-active-adults",
+              "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
         {
           "id": "cec9ba900fa9",
           "title": "MDN (Music & Dance Night) at Nissi’s with The Saints",
@@ -33916,11 +33725,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -33950,7 +33759,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33982,7 +33791,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "30f33f8343c1",
@@ -34253,15 +34062,15 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34292,7 +34101,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34345,7 +34154,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34375,7 +34184,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": [
         {
           "id": "0f54247e02e2",
@@ -38667,6 +38476,28 @@
               "fetchedAt": "2026-12-27T07:00:19Z"
             }
           ]
+        },
+        {
+          "id": "36392ec27e7a",
+          "title": "Indian Peaks Radio Club",
+          "start": "2027-12-28T18:30:00-07:00",
+          "end": "2027-12-28T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/17983289",
+          "description": "This meeting is for the Nederland ham radio club to discuss events around Colorado, present topics in the ham radio field, and as a social gathering for people interested in ham radio.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/17983289",
+              "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
         }
       ]
     },
@@ -38971,15 +38802,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-27T07:00:19Z",
+      "fetchedAt": "2026-12-28T07:00:24Z",
       "events": []
     }
   }
