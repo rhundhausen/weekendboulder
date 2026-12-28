@@ -12708,5 +12708,180 @@
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
+  },
+  {
+    "id": "89ac38c289fd",
+    "title": "Winot Niwot Loop",
+    "start": "2026-12-27T09:00:00-07:00",
+    "end": "2026-12-27T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Winot Coffee Co",
+    "venueKey": "winot-coffee-co",
+    "city": "Niwot",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulderramblers/events/317547165/",
+    "description": "TYPE: Urban hike | PACE: Conversational | TERRAIN: dirt trails, sidewalks, streets | DISTANCE: Approx. 7 miles Walk Description: Come out to burn off some holiday calories and enjoy a 7-mile walk with friends old and new! This route starts at Winot Coffee in Niwot's central Cottonwood Square shop...",
+    "sources": [
+      {
+        "name": "meetup-boulderramblers",
+        "url": "https://www.meetup.com/boulderramblers/events/317547165/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      },
+      {
+        "name": "meetup-boulderwalks",
+        "url": "https://www.meetup.com/boulderramblers/events/317547165/",
+        "fetchedAt": "2026-11-23T07:15:21Z"
+      }
+    ]
+  },
+  {
+    "id": "5e6014ba4ff5",
+    "title": "Boulder Ensemble Theatre Company (BETC): The Fair Maid of the West | Dec. 3-27",
+    "start": "2026-12-27T14:00:00-07:00",
+    "end": "2026-12-27T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Grace Gamm Theatre",
+    "venueKey": "grace-gamm-theatre",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-27/",
+    "description": "TICKETS A Susan Blackburn Prize Finalist (in the U.S. for the first time with BETC!) A ribald musical romp featuring a barmaid turned swashbuckling pirate, the Royal Shakespeare Company’s The Fair Maid of the West is the perfect holiday treat crammed full of laughs, dances and physical hijinks. A...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27/2026-12-27/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "8445ad12a162",
+    "title": "Kids' Creative Movement Class",
+    "start": "2026-12-27T14:00:00-07:00",
+    "end": "2026-12-27T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
+    "description": "Best for 3-5 year-olds with caregivers Library Meeting Rooms No registration required This program will be presented in English Join Mimi Ferrie, a movement educator and community leader at Anima Arts, for creative movement classes celebrating the way children experience the world: through curios...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/kids-creative-movement-class-9/2026-12-27/",
+        "fetchedAt": "2026-12-22T01:38:36Z"
+      }
+    ]
+  },
+  {
+    "id": "fe959dcbf951",
+    "title": "The Last Dive | Dec 23 – 28",
+    "start": "2026-12-27T14:00:00-07:00",
+    "end": "2026-12-27T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-27/",
+    "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-27/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "63b39676b810",
+    "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-27T16:00:00-07:00",
+    "end": "2026-12-27T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film",
+      "kids"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-27/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-27/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "ecfb71b779c8",
+    "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-27T17:30:00-07:00",
+    "end": "2026-12-27T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-27/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-27/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "c266fceb097b",
+    "title": "Almost Maine: A Staged Reading",
+    "start": "2026-12-27T19:30:00-07:00",
+    "end": "2026-12-27T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Carsen Theater",
+    "venueKey": "carsen-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://thedairy.org/event/almost-maine-a-staged-reading/",
+    "description": "TICKETS Join Living Room Theatre Company for a cozy staged reading of John Cariani’s “Almost, Maine.” Escape the cold outside and into a wintery story of love and loss under the northern lights.",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/almost-maine-a-staged-reading/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
   }
 ]

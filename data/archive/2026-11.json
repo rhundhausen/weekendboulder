@@ -7520,6 +7520,29 @@
     ]
   },
   {
+    "id": "731f9bf4c73b",
+    "title": "Holiday Guest Pass on Sale Now!",
+    "start": "2026-11-20T00:00:00-07:00",
+    "end": "2026-12-27T23:59:59-07:00",
+    "allDay": false,
+    "venue": "Recreation Center",
+    "venueKey": "recreation-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
+    "description": "Keep busy during the holidays! The Holiday Guest Pass gets you and up to 7 others unlimited entry to the Longmont Recreation Center, Ice Rink (skate rental not included), Longmont Museum, Centennial Pool, and the St. Vrain Memorial Building from Dec. 18, 2026 – Jan. 4, 2027 during open hours. Thi...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
+        "fetchedAt": "2026-11-19T07:13:26Z"
+      }
+    ]
+  },
+  {
     "id": "2170813713be",
     "title": "All Out League",
     "start": "2026-11-20T04:00:00-07:00",
