@@ -11138,6 +11138,28 @@
     ]
   },
   {
+    "id": "f6fcb22f427e",
+    "title": "Winter Wonderland",
+    "start": "2026-12-20T13:00:00-07:00",
+    "end": "2026-12-20T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/16141944",
+    "description": "Please join us to create your very own family Winter Wonderland! Each family will work together to engineer a shared Winter Wonderland scene. Choose from two sessions starting at 1:00 and 2:45. All supplies provided. Bring your creativity! ONE registration registers the whole family.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/16141944",
+        "fetchedAt": "2026-12-29T07:00:25Z"
+      }
+    ]
+  },
+  {
     "id": "08cca0e90011",
     "title": "Family American Sign Language (ASL) with Instructor",
     "start": "2026-12-20T14:00:00-07:00",
@@ -12880,6 +12902,243 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/almost-maine-a-staged-reading/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "99023bbc02d9",
+    "title": "Write Together - BWA @ Broomfield",
+    "start": "2026-12-28T08:00:00-07:00",
+    "end": "2026-12-28T11:00:00-07:00",
+    "allDay": false,
+    "venue": "La Belle French Bakery",
+    "venueKey": "la-belle-french-bakery",
+    "city": "Broomfield",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317749079/",
+    "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
+    "sources": [
+      {
+        "name": "meetup-boulder-writers-alliance-meetup",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317749079/",
+        "fetchedAt": "2026-12-11T07:15:58Z"
+      }
+    ]
+  },
+  {
+    "id": "7201f7e5a38c",
+    "title": "Bilingual Storytime",
+    "start": "2026-12-28T10:00:00-07:00",
+    "end": "2026-12-28T10:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
+    "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
+        "fetchedAt": "2026-12-22T01:38:36Z"
+      }
+    ]
+  },
+  {
+    "id": "bcb2b8f0bf6c",
+    "title": "All Ages Stay & Play Monday",
+    "start": "2026-12-28T10:30:00-07:00",
+    "end": "2026-12-28T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
+    "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
+        "fetchedAt": "2026-12-22T01:38:36Z"
+      }
+    ]
+  },
+  {
+    "id": "0f3649011960",
+    "title": "High School Group",
+    "start": "2026-12-28T16:00:00-07:00",
+    "end": "2026-12-28T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-28/",
+    "description": "In High School Group, you will build community by getting to know yourself and others. Whether you’re into creating, discovering new places, or just looking to try something different, this group is all about making meaningful connections and experiences and connections. The Zone opens: 3 pm Snac...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-28/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "63b966701f7d",
+    "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-28T16:00:00-07:00",
+    "end": "2026-12-28T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film",
+      "kids"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "d60f56911a14",
+    "title": "Navigators",
+    "start": "2026-12-28T16:00:00-07:00",
+    "end": "2026-12-28T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
+    "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
+        "fetchedAt": "2026-12-22T01:38:36Z"
+      }
+    ]
+  },
+  {
+    "id": "94e0a51ee8fd",
+    "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
+    "start": "2026-12-28T17:30:00-07:00",
+    "end": "2026-12-28T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "festivals",
+    "tags": [
+      "festival",
+      "film"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/",
+    "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "13feafd89786",
+    "title": "Writers Group - Drop In",
+    "start": "2026-12-28T18:00:00-07:00",
+    "end": "2026-12-28T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
+    "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "2bb9fd9b79d2",
+    "title": "Drop-in Writers Group (for Adults)",
+    "start": "2026-12-28T18:00:00-07:00",
+    "end": "2026-12-28T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-28/",
+    "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-28/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "c8f4f8d3cab1",
+    "title": "The Last Dive | Dec 23 – 28",
+    "start": "2026-12-28T19:00:00-07:00",
+    "end": "2026-12-28T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/",
+    "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]
