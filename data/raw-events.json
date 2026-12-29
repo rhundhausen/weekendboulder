@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-28T07:00:00Z",
+  "asOf": "2026-12-29T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -2686,7 +2686,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2819,31 +2819,8 @@
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
-        {
-          "id": "731f9bf4c73b",
-          "title": "Holiday Guest Pass on Sale Now!",
-          "start": "2026-11-20T00:00:00-07:00",
-          "end": "2026-12-27T23:59:59-07:00",
-          "allDay": false,
-          "venue": "Recreation Center",
-          "venueKey": "recreation-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
-          "description": "Keep busy during the holidays! The Holiday Guest Pass gets you and up to 7 others unlimited entry to the Longmont Recreation Center, Ice Rink (skate rental not included), Longmont Museum, Centennial Pool, and the St. Vrain Memorial Building from Dec. 18, 2026 – Jan. 4, 2027 during open hours. Thi...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/holiday-guest-pass-on-sale-now/",
-              "fetchedAt": "2026-11-19T07:13:26Z"
-            }
-          ]
-        },
         {
           "id": "d0e6981520bf",
           "title": "Christmas Tree Recycling",
@@ -2865,55 +2842,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/christmas-tree-recycling/",
               "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "7201f7e5a38c",
-          "title": "Bilingual Storytime",
-          "start": "2026-12-28T10:00:00-07:00",
-          "end": "2026-12-28T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
-          "description": "Library Meeting Rooms No registration required This program is in English and Spanish Enjoy culturally diverse stories, songs, and movement in English and Spanish while building language, early literacy, and biliteracy skills. Ideal for birth to 5 year-old children. All storytimes require a dedic...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/bilingual-storytime/2026-12-28/",
-              "fetchedAt": "2026-12-22T01:38:36Z"
-            }
-          ]
-        },
-        {
-          "id": "bcb2b8f0bf6c",
-          "title": "All Ages Stay & Play Monday",
-          "start": "2026-12-28T10:30:00-07:00",
-          "end": "2026-12-28T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English and Spanish This event happens weekly on Mondays unless the Library is closed Join us for open play time for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all th...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-28/",
-              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -3477,11 +3405,81 @@
               "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
+        },
+        {
+          "id": "10e54dbc55e4",
+          "title": "Toddler Stay & Play",
+          "start": "2027-01-05T10:30:00-07:00",
+          "end": "2027-01-05T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2027-01-05/",
+          "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2027-01-05/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
+          "id": "5fe82035ac04",
+          "title": "Open Chess Night @ the Library",
+          "start": "2027-01-05T17:30:00-07:00",
+          "end": "2027-01-05T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/open-chess-night/2027-01-05/",
+          "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/open-chess-night/2027-01-05/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
+          "id": "591ac4dd8fa2",
+          "title": "[Online] English Conversation Group",
+          "start": "2027-01-05T18:00:00-07:00",
+          "end": "2027-01-05T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Virtual Meeting",
+          "venueKey": "virtual-meeting",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2027-01-05/",
+          "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2027-01-05/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3991,34 +3989,12 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
-        {
-          "id": "faaa83876f72",
-          "title": "Hazel Miller and the Collective Holiday Spectacular",
-          "start": "2026-11-28T16:00:00-07:00",
-          "end": "2026-11-28T17:30:00-07:00",
-          "allDay": false,
-          "venue": "CU Boulder",
-          "venueKey": "cu-boulder",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/hazel-miller-and-the-collective-holiday-spectacular",
-          "description": "This show has become more than a tradition; it is an annual invocation of the spirit of Joy, Gratitude, and Giving. Join Hazel and the band as they breathe soul into holiday classics as only they can, with a surprise or two along the way. One of the tightest and most versatile bands on the scene....",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/hazel-miller-and-the-collective-holiday-spectacular",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
         {
           "id": "64a214b63415",
           "title": "Double Feature: The Incredible Sun & One Sky",
@@ -10053,7 +10029,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14395,101 +14371,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
-        {
-          "id": "63b966701f7d",
-          "title": "New York International Children’s Film Festival Shorts: Little Kid Flicks | Dec 23 – 28",
-          "start": "2026-12-28T16:00:00-07:00",
-          "end": "2026-12-28T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "festivals",
-          "tags": [
-            "festival",
-            "film",
-            "kids"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/",
-          "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-28/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "94e0a51ee8fd",
-          "title": "New York International Children’s Film Festival Shorts: Big Kid Flicks | Dec 23 – 28",
-          "start": "2026-12-28T17:30:00-07:00",
-          "end": "2026-12-28T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "festivals",
-          "tags": [
-            "festival",
-            "film"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/",
-          "description": "TICKETS Take in the audience favorite and award-winning films from the latest edition of New York International Children’s Film Festival! These amazing short films from around the world are sure to inspire curiosity and conversation for viewers big and small. With animation, live action, and docu...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-big-kid-flicks-dec-23-28/2026-12-28/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "c8f4f8d3cab1",
-          "title": "The Last Dive | Dec 23 – 28",
-          "start": "2026-12-28T19:00:00-07:00",
-          "end": "2026-12-28T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/",
-          "description": "TICKETS Terry is a legendary figure in Baja Mexico, an American veteran who has spent decades living on–and in–the water. Once a man burdened by a troubled past, Terry’s life was transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would sla...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "3ae2a5f4bda1",
           "title": "Nova ’78 | Dec 29 – Jan 3",
@@ -17507,6 +17390,34 @@
           ]
         },
         {
+          "id": "3a4777354039",
+          "title": "From One to Another: Artist Talk",
+          "start": "2027-03-06T13:00:00-07:00",
+          "end": "2027-03-06T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Dairy Arts Center",
+          "venueKey": "dairy-arts-center",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "M",
+          "costTier": "free",
+          "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
+          "description": "What we carry we pass on. From One to Another brings together artists whose work explores inheritance, memory, culture, and transformation, curated by Tya Alisa Anthony, the exhibition considers the stories, traditions, materials, and ways of seeing that move between generations, communities, and...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "426c397462d3",
           "title": "Boulder Ballet presents Rebels and Innovators | Mar. 5 – 7",
           "start": "2027-03-06T14:00:00-07:00",
@@ -17649,34 +17560,6 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/boulder-ballet-presents-rebels-and-innovators-mar-5-7/2027-03-07/",
               "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "3eaeb2eaf75f",
-          "title": "From One to Another: Artist Talk",
-          "start": "2027-03-08T13:00:00-07:00",
-          "end": "2027-03-08T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Dairy Arts Center",
-          "venueKey": "dairy-arts-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "M",
-          "costTier": "free",
-          "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
-          "description": "TICKETS What we carry we pass on. From One to Another brings together artists whose work explores inheritance, memory, culture, and transformation, curated by Tya Alisa Anthony, the exhibition considers the stories, traditions, materials, and ways of seeing that move between generations, communit...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/from-one-to-another-artist-talk/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
         },
@@ -17850,6 +17733,96 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/benise-spanish-nights-by-candlelight/",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "a8b31c279b09",
+          "title": "Vitality (The Company): ÉLAN | March 20 – 21, 2027",
+          "start": "2027-03-20T14:00:00-06:00",
+          "end": "2027-03-20T15:30:00-06:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-20/1/",
+          "description": "TICKETS ÈLAN | Presented by Vitality [the company] In a world consumed by ambition, productivity, and the relentless pursuit of more, ÈLAN asks a seemingly simple question: When is enough, enough? Through dynamic contemporary movement, striking theatrical imagery, and powerful physical storytelli...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-20/1/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
+          "id": "a8b31c279b09",
+          "title": "Vitality (The Company): ÉLAN | March 20 – 21, 2027",
+          "start": "2027-03-20T19:00:00-06:00",
+          "end": "2027-03-20T20:30:00-06:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-20/2/",
+          "description": "TICKETS ÈLAN | Presented by Vitality [the company] In a world consumed by ambition, productivity, and the relentless pursuit of more, ÈLAN asks a seemingly simple question: When is enough, enough? Through dynamic contemporary movement, striking theatrical imagery, and powerful physical storytelli...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-20/2/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
+          "id": "284c2f5bc9af",
+          "title": "Vitality (The Company): ÉLAN | March 20 – 21, 2027",
+          "start": "2027-03-21T14:00:00-06:00",
+          "end": "2027-03-21T15:30:00-06:00",
+          "allDay": false,
+          "venue": "Gordon Gamm Theater",
+          "venueKey": "gordon-gamm-theater",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-21/",
+          "description": "TICKETS ÈLAN | Presented by Vitality [the company] In a world consumed by ambition, productivity, and the relentless pursuit of more, ÈLAN asks a seemingly simple question: When is enough, enough? Through dynamic contemporary movement, striking theatrical imagery, and powerful physical storytelli...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/vitality-the-company-elan-march-20-21-2027/2027-03-21/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -19356,32 +19329,8 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
-        {
-          "id": "05ae2e0d74fb",
-          "title": "Pokemon Hang Out!",
-          "start": "2026-11-28T14:00:00-07:00",
-          "end": "2026-11-28T14:45:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
-          "description": "Kids in elementary school are invited to Pokemon Hang Out. Talk about Pokemon! Trade Cards! Play the game! Meet kids who love Pokemon as much as you do! Note-this is an unstructured event. No guidance will be provided on playing the card game or trading practices. The library will not be responsi...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
-              "fetchedAt": "2026-12-06T07:12:01Z"
-            }
-          ]
-        },
         {
           "id": "84f8b848fa4a",
           "title": "Erie Twinkle Babies",
@@ -20386,15 +20335,37 @@
               "fetchedAt": "2026-12-26T07:00:22Z"
             }
           ]
+        },
+        {
+          "id": "f6fcb22f427e",
+          "title": "Winter Wonderland",
+          "start": "2026-12-20T13:00:00-07:00",
+          "end": "2026-12-20T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/16141944",
+          "description": "Please join us to create your very own family Winter Wonderland! Each family will work together to engineer a shared Winter Wonderland scene. Choose from two sessions starting at 1:00 and 2:45. All supplies provided. Bring your creativity! ONE registration registers the whole family.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/16141944",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20468,7 +20439,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -20490,53 +20461,6 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
               "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "8734c79eaef8",
-          "title": "Sensory Storytime",
-          "start": "2026-11-28T10:30:00-07:00",
-          "end": "2026-11-28T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
-          "description": "Kids and caregivers: join us for Storytime designed for kids ages 2-8 who are neurodiverse and/or have sensory needs. This structured Storytime, with softer lighting, singing, books, and sensory toys, is led by a Board-Certified Behavior Analyst. Location: Meeting Room (lower level)",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/SensoryStorytimeAugNov2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "78d107b9a555",
-          "title": "CANCELED - Conversations in English - Drop In",
-          "start": "2026-11-28T11:00:00-07:00",
-          "end": "2026-11-28T12:15:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/EnglishChatsSepDec2026",
-              "fetchedAt": "2026-11-24T07:14:12Z"
             }
           ]
         },
@@ -23315,6 +23239,28 @@
           ]
         },
         {
+          "id": "e1b7f3ec59a1",
+          "title": "Lafayette Learns: Sound Bath for Relaxation",
+          "start": "2027-01-24T15:00:00-07:00",
+          "end": "2027-01-24T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+          "description": "Adults and older teens - join us for Lafayette Learns. Take a break from the chaos of life and enjoy an hour to relax, recharge and reset. Join Kim McNaughton from Alchemy of Sound for a peaceful sound bath experience designed to help you release stress, quiet your mind and feel more relaxed. As...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "d42abacfb27d",
           "title": "Teen Maker Hangout - Drop In",
           "start": "2027-01-25T16:30:00-07:00",
@@ -25537,6 +25483,28 @@
           ]
         },
         {
+          "id": "af7ee42a72f6",
+          "title": "Lafayette Learns: Your Job Search Life Jacket - How to Survive, Thrive and Land your Next Role",
+          "start": "2027-02-25T17:00:00-07:00",
+          "end": "2027-02-25T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+          "description": "Adults and older teens - join us for Lafayette Learns. Today’s job market is brutal. From overcrowded applicant pools, AI’s utilization and learning curve, to automated tracking systems rejecting you before you even reach a human, the challenge is real. Join Grateful Career Coaching’s tactical pr...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "49af9541cdd4",
           "title": "FI Book Club",
           "start": "2027-02-25T18:00:00-07:00",
@@ -26908,6 +26876,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJan-May2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "92db74896189",
+          "title": "Lafayette Learns: Where Your Water Comes From - Lafayette's Water Story",
+          "start": "2027-03-18T18:00:00-06:00",
+          "end": "2027-03-18T19:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+          "description": "Adults and older teens - join us for Lafayette Learns. Have you ever wondered where the water in your home begins its journey? Join the City of Lafayette for a fun and informative look at how our community’s water travels from mountain snowpack to your kitchen tap. Lafayette Water Analyst, Sustai...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -28295,6 +28285,28 @@
           ]
         },
         {
+          "id": "5fdc40e921f8",
+          "title": "Lafayette Learns: A Beginner's Guide to Growing Fruit Trees",
+          "start": "2027-04-08T18:00:00-06:00",
+          "end": "2027-04-08T19:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+          "description": "Adults and Older Teens - Join us for Lafayette Learns and learn how to plant and grow your own backyard fruit trees! Community Fruit Rescue and their partners at We Love Trees will provide an introductory presentation covering the basics of choosing, planting, and caring for fruit trees in Boulde...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "005a8397bcfd",
           "title": "Second Friday Book Club",
           "start": "2027-04-09T10:00:00-06:00",
@@ -28904,6 +28916,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
               "fetchedAt": "2026-12-28T07:00:24Z"
+            }
+          ]
+        },
+        {
+          "id": "69170cb1b053",
+          "title": "Lafayette Learns: Sound Bath for Relaxation",
+          "start": "2027-04-18T15:00:00-06:00",
+          "end": "2027-04-18T16:00:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+          "description": "Adults and older teens - join us for Lafayette Learns. Take a break from the chaos of life and enjoy an hour to relax, recharge and reset. Join Kim McNaughton from Alchemy of Sound for a peaceful sound bath experience designed to help you release stress, quiet your mind and feel more relaxed. As...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/LafLearnsSpring2027",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -31485,83 +31519,11 @@
               "fetchedAt": "2026-12-17T07:12:11Z"
             }
           ]
-        },
-        {
-          "id": "b588d20eb9ce",
-          "title": "Baby Storytime",
-          "start": "2027-06-15T10:30:00-06:00",
-          "end": "2027-06-15T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-          "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "80d944000d63",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-15T14:30:00-06:00",
-          "end": "2027-06-15T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
-        },
-        {
-          "id": "9bde3d6a68f5",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-16T14:30:00-06:00",
-          "end": "2027-06-16T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-              "fetchedAt": "2026-12-18T07:12:55Z"
-            }
-          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "a851b3262196",
@@ -31770,19 +31732,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -31939,7 +31901,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -31947,23 +31909,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32078,11 +32040,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32333,35 +32295,35 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32391,7 +32353,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "4169f55303ff",
@@ -32619,33 +32581,8 @@
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
-        {
-          "id": "99023bbc02d9",
-          "title": "Write Together - BWA @ Broomfield",
-          "start": "2026-12-28T08:00:00-07:00",
-          "end": "2026-12-28T11:00:00-07:00",
-          "allDay": false,
-          "venue": "La Belle French Bakery",
-          "venueKey": "la-belle-french-bakery",
-          "city": "Broomfield",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317749079/",
-          "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
-          "location": {
-            "address": "1170 Hwy 287 N, Broomfield, CO, Broomfield, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317749079/",
-              "fetchedAt": "2026-12-11T07:15:58Z"
-            }
-          ]
-        },
         {
           "id": "addb563c93e4",
           "title": "Children's Fiction Group",
@@ -32870,19 +32807,44 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "65d3669d5e09",
+          "title": "Creative Writer's Critique Group",
+          "start": "2027-01-20T10:00:00-07:00",
+          "end": "2027-01-20T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Public Library",
+          "venueKey": "boulder-public-library",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
+          "description": "Calling all creative writers! The BWA Writing Critique Group is here to for you! Everyone has a story inside them; we’ll help you find your voice and help you keep going. Our participants range from novices to published authors. Participation is open to anyone working on a creative piece -- wheth...",
+          "location": {
+            "address": "1001 Arapahoe Ave, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -32936,7 +32898,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33061,15 +33023,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -33123,19 +33085,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -33275,11 +33237,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "15bf5393693e",
@@ -33552,11 +33514,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "0bbd06fae0ab",
@@ -33636,7 +33598,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "888895badec6",
@@ -33725,11 +33687,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -33759,7 +33721,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33791,7 +33753,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "30f33f8343c1",
@@ -34062,15 +34024,41 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
-      "events": []
+      "fetchedAt": "2026-12-29T07:00:25Z",
+      "events": [
+        {
+          "id": "ea9c8bc6cc99",
+          "title": "2:30 Start SVCG Tuesday Ride (46°)",
+          "start": "2026-12-29T14:30:00-07:00",
+          "end": "2026-12-29T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Bearded Brewer Artisan Ales",
+          "venueKey": "bearded-brewer-artisan-ales",
+          "city": "Longmont",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
+          "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) SVCG Tuesday Night Rides - Spin Until Next Summer (SUNS) SVCG has added scheduled rides on Tuesday extending beyond the normal season! We plan to S******pin U**ntil N**ext S**ummer (SUNS), riding on every Thursd...",
+          "location": {
+            "address": "1425 S Airport Rd #100, Longmont, CO 80503, USA, Longmont, CO, Longmont, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-st-vrain-chain-gang",
+              "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        }
+      ]
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34101,7 +34089,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34154,7 +34142,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34184,7 +34172,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": [
         {
           "id": "0f54247e02e2",
@@ -34652,6 +34640,28 @@
           ]
         },
         {
+          "id": "194ad8b79a6e",
+          "title": "Boulder County Public Lands Collaborative",
+          "start": "2027-01-03T15:00:00-07:00",
+          "end": "2027-01-03T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346824",
+          "description": "Informational event and group discussion.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346824",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "cc4fe7b4918b",
           "title": "Art Exhibit Removal",
           "start": "2027-01-04T11:00:00-07:00",
@@ -34744,6 +34754,28 @@
           ]
         },
         {
+          "id": "440b61e255cf",
+          "title": "Boulder County Public Lands Collaborative",
+          "start": "2027-01-10T15:00:00-07:00",
+          "end": "2027-01-10T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346825",
+          "description": "Informational event and group discussion.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346825",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "5756a641dce6",
           "title": "Monday Nederland Writers",
           "start": "2027-01-11T13:00:00-07:00",
@@ -34830,28 +34862,6 @@
           ]
         },
         {
-          "id": "eafe88fb821c",
-          "title": "Peak to Peak Health and Human Services Alliance",
-          "start": "2027-01-14T09:00:00-07:00",
-          "end": "2027-01-14T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18317431",
-          "description": "Bi-monthly Human Services Alliance meeting",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18317431",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
           "id": "72d0bd027dc5",
           "title": "Beginning Harmonica Workshop Part I",
           "start": "2027-01-14T17:30:00-07:00",
@@ -34925,6 +34935,28 @@
           ]
         },
         {
+          "id": "7dcca1598e09",
+          "title": "Boulder County Public Lands Collaborative",
+          "start": "2027-01-17T15:00:00-07:00",
+          "end": "2027-01-17T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346826",
+          "description": "Informational event and group discussion.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346826",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
+        },
+        {
           "id": "7a1bfeb5a7c7",
           "title": "Monday Nederland Writers",
           "start": "2027-01-18T13:00:00-07:00",
@@ -34942,6 +34974,27 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983318",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "f1a71ea76f2d",
+          "title": "NCL Staff Meeting",
+          "start": "2027-01-18T18:00:00-07:00",
+          "end": "2027-01-18T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346677",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346677",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -34964,6 +35017,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983374",
               "fetchedAt": "2026-12-23T07:12:33Z"
+            }
+          ]
+        },
+        {
+          "id": "0929d682fc20",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-01-21T08:45:00-07:00",
+          "end": "2027-01-21T10:45:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18317431",
+          "description": "Bi-monthly Human Services Alliance meeting",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18317431",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -35013,6 +35088,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/18000800",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "dd60cc5ddc6f",
+          "title": "Boulder County Public Lands Collaborative",
+          "start": "2027-01-24T15:00:00-07:00",
+          "end": "2027-01-24T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346827",
+          "description": "Informational event and group discussion.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346827",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -35128,6 +35225,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/18000801",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "900e30e354d8",
+          "title": "Boulder County Public Lands Collaborative",
+          "start": "2027-01-31T15:00:00-07:00",
+          "end": "2027-01-31T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346828",
+          "description": "Informational event and group discussion.",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346828",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -35679,28 +35798,6 @@
           ]
         },
         {
-          "id": "e9b397ec63cd",
-          "title": "Peak to Peak Health and Human Services Alliance",
-          "start": "2027-03-11T09:00:00-07:00",
-          "end": "2027-03-11T10:30:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18317432",
-          "description": "Bi-monthly Human Services Alliance meeting",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18317432",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
           "id": "60f3a59847d5",
           "title": "STORYTIME!",
           "start": "2027-03-12T10:15:00-07:00",
@@ -35765,6 +35862,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983376",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "ca24026e3147",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-03-18T08:45:00-06:00",
+          "end": "2027-03-18T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18317432",
+          "description": "Bi-monthly Human Services Alliance meeting",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18317432",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -36311,28 +36430,6 @@
           ]
         },
         {
-          "id": "7ea8263f0e07",
-          "title": "Peak to Peak Health and Human Services Alliance",
-          "start": "2027-05-13T09:00:00-06:00",
-          "end": "2027-05-13T10:30:00-06:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18317433",
-          "description": "Bi-monthly Human Services Alliance meeting",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18317433",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
           "id": "d742940d2c8b",
           "title": "STORYTIME!",
           "start": "2027-05-14T10:15:00-06:00",
@@ -36397,6 +36494,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983378",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "0b469bf17a8e",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-05-20T08:45:00-06:00",
+          "end": "2027-05-20T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18317433",
+          "description": "Bi-monthly Human Services Alliance meeting",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18317433",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -36832,28 +36951,6 @@
           ]
         },
         {
-          "id": "adbcffc1093a",
-          "title": "Peak to Peak Health and Human Services Alliance",
-          "start": "2027-07-08T09:00:00-06:00",
-          "end": "2027-07-08T10:30:00-06:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18317434",
-          "description": "Bi-monthly Human Services Alliance meeting",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18317434",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
           "id": "de8993947edb",
           "title": "STORYTIME!",
           "start": "2027-07-09T10:15:00-06:00",
@@ -36940,6 +37037,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17959196",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "0569ffec617c",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-07-15T08:45:00-06:00",
+          "end": "2027-07-15T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18317434",
+          "description": "Bi-monthly Human Services Alliance meeting",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18317434",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -37465,28 +37584,6 @@
           ]
         },
         {
-          "id": "98a4d2d20357",
-          "title": "Peak to Peak Health and Human Services Alliance",
-          "start": "2027-09-09T09:00:00-06:00",
-          "end": "2027-09-09T10:30:00-06:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/18317435",
-          "description": "Bi-monthly Human Services Alliance meeting",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/18317435",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
           "id": "38647ae448dc",
           "title": "STORYTIME!",
           "start": "2027-09-10T10:15:00-06:00",
@@ -37551,6 +37648,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983398",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "715012ac0f47",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-09-16T08:45:00-06:00",
+          "end": "2027-09-16T22:45:00-06:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18317435",
+          "description": "Bi-monthly Human Services Alliance meeting",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18317435",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -38161,6 +38280,28 @@
               "name": "nederland-community-library",
               "url": "https://nederland.libcal.com/event/17983384",
               "fetchedAt": "2026-11-16T07:20:28Z"
+            }
+          ]
+        },
+        {
+          "id": "5b584949b3de",
+          "title": "Peak to Peak Health and Human Services Alliance",
+          "start": "2027-11-18T08:45:00-07:00",
+          "end": "2027-11-18T10:45:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18346928",
+          "description": "Bimonthly alliance meeting (local and regional safety-net nonprofits and agencies)",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18346928",
+              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         },
@@ -38802,15 +38943,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-28T07:00:24Z",
+      "fetchedAt": "2026-12-29T07:00:25Z",
       "events": []
     }
   }
