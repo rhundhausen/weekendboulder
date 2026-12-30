@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-29T07:00:00Z",
+  "asOf": "2026-12-30T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -2686,7 +2686,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2819,7 +2819,7 @@
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "d0e6981520bf",
@@ -2842,121 +2842,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/christmas-tree-recycling/",
               "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "0f3649011960",
-          "title": "High School Group",
-          "start": "2026-12-28T16:00:00-07:00",
-          "end": "2026-12-28T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-28/",
-          "description": "In High School Group, you will build community by getting to know yourself and others. Whether you’re into creating, discovering new places, or just looking to try something different, this group is all about making meaningful connections and experiences and connections. The Zone opens: 3 pm Snac...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/high-school-group-3/2026-12-28/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "d60f56911a14",
-          "title": "Navigators",
-          "start": "2026-12-28T16:00:00-07:00",
-          "end": "2026-12-28T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
-          "description": "combines young adults’ life-skills education with an outdoor adventure component. Young people get to know themselves and the kinds of futures they want while exploring the City if Longmont on bikes, kayaks, and their own two feet. The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in tim...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/navigators-4/2026-12-28/",
-              "fetchedAt": "2026-12-22T01:38:36Z"
-            }
-          ]
-        },
-        {
-          "id": "2bb9fd9b79d2",
-          "title": "Drop-in Writers Group (for Adults)",
-          "start": "2026-12-28T18:00:00-07:00",
-          "end": "2026-12-28T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-28/",
-          "description": "Unquiet Study Area, upstairs No registration required This program is in English Come join us in a thoughtful, intentional and inclusive space to gather around the art and craft of writing. We will celebrate creativity and work toward achievable goals, together! View more details about the group...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-28/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "a37f62cbfaef",
-          "title": "Toddler Storytime",
-          "start": "2026-12-29T10:00:00-07:00",
-          "end": "2026-12-29T10:20:00-07:00",
-          "allDay": false,
-          "venue": "City of Longmont",
-          "venueKey": "city-of-longmont",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
-          "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "2557c1d2d9a4",
-          "title": "Toddler Stay & Play",
-          "start": "2026-12-29T10:30:00-07:00",
-          "end": "2026-12-29T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
-          "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
             }
           ]
         },
@@ -3475,11 +3360,129 @@
               "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
+        },
+        {
+          "id": "5bb0e90be6d8",
+          "title": "Teen Dungeons & Dragons",
+          "start": "2027-01-05T18:00:00-07:00",
+          "end": "2027-01-05T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/dungeons-dragons/2027-01-05/",
+          "description": "For 6th-12th graders Teen Room Registration is not required This program is in English Calling all D&D lovers! 6th-12th graders who have some experience playing Dungeons & Dragons are invited to come and play friendly campaigns. The most experienced players will Dungeon Master and more experience...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/dungeons-dragons/2027-01-05/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "af377222c243",
+          "title": "Baby Storytime",
+          "start": "2027-01-06T10:00:00-07:00",
+          "end": "2027-01-06T10:20:00-07:00",
+          "allDay": false,
+          "venue": "City of Longmont",
+          "venueKey": "city-of-longmont",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/baby-storytime/2027-01-06/",
+          "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/baby-storytime/2027-01-06/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "352054516d82",
+          "title": "Baby Stay & Play",
+          "start": "2027-01-06T10:30:00-07:00",
+          "end": "2027-01-06T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2027-01-06/",
+          "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2027-01-06/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "105928701c88",
+          "title": "Kids Club",
+          "start": "2027-01-06T16:00:00-07:00",
+          "end": "2027-01-06T16:45:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/kids-club-9/2027-01-06/",
+          "description": "For 1st-2nd graders No registration required This program is presented in English Join us in Kids Club on 1st and 3rd Wednesdays of each month to make crafts, play games, and enjoy other fun activities. Participants will practice working with peers, explore their creativity, and exercise critical...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/kids-club-9/2027-01-06/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "53dba7a89a17",
+          "title": "Teen Anime Club",
+          "start": "2027-01-06T17:00:00-07:00",
+          "end": "2027-01-06T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/teen-anime-club-11/",
+          "description": "Teen Room 6th-12th graders No registration necessary This program is in English We’re watching: The Seven Deadly Sins (TV-14) Hang out and connect with friends while eating Japanese snacks and watching anime! We will sample the first couple episodes of different anime each time. All shows are rat...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/teen-anime-club-11/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3759,7 +3762,7 @@
           "size": "L",
           "costTier": "$$",
           "url": "https://www.chautauqua.com/event/aron-ralston/",
-          "description": "Door time: 6:00 PM Show time: 7:00 PM Aron Ralston Aron Ralston’s extraordinary story of survival after an 800-pound boulder trapped him in a remote Utah canyon captured global headlines in 2003. In his New York Times bestseller, Between a Rock and a Hard Place , the Oscar-nominated film, 127 Hou...",
+          "description": "Door time: 6:00 PM Show time: 7:00 PM Please note that the documentary No Way Out: Turning Adversity into Advantage will not be screened as part of this event. Aron Ralston’s appearance is a speaker presentation focused on sharing his personal story and experience. Aron Ralston Aron Ralston’s ext...",
           "location": {
             "address": "100 Morning Glory Dr., Boulder, CO 80302"
           },
@@ -3989,129 +3992,12 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
-        {
-          "id": "64a214b63415",
-          "title": "Double Feature: The Incredible Sun & One Sky",
-          "start": "2026-11-29T13:00:00-07:00",
-          "end": "2026-11-29T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "family-friendly"
-          ],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/double-feature-the-incredible-sun-one-sky-8371",
-          "description": "Join us for our family-friendly Double Features where we combine our favorite fulldome shows. The Incredible Sun - Every second the Sun emits million times more energy than the world consumes every year. Where does such a huge amount of power come from? Discover our star through the breathtaking...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/double-feature-the-incredible-sun-one-sky-8371",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "97282897bf83",
-          "title": "The Nutcracker Suite",
-          "start": "2026-11-29T13:00:00-07:00",
-          "end": "2026-11-29T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Macky Auditorium",
-          "venueKey": "macky-auditorium",
-          "city": "Boulder",
-          "category": "holiday-seasonal",
-          "tags": [
-            "kids",
-            "nutcracker"
-          ],
-          "size": "L",
-          "url": "https://calendar.colorado.edu/event/the-nutcracker-suite-1812",
-          "description": "A first-timer's introduction to a beloved holiday classic. New this season — not the full-length production What to expect : Curious about The Nutcracker but not sure where to start? This is your invitation. The Nutcracker Suite is a thoughtfully shortened version of the beloved holiday ballet —...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/the-nutcracker-suite-1812",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "07a1555bcc18",
-          "title": "Winchester '73",
-          "start": "2026-11-29T14:00:00-07:00",
-          "end": "2026-11-29T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Muenzinger Auditorium",
-          "venueKey": "muenzinger-auditorium",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/winchester-73",
-          "description": "Screening of Winchester '73 including a discussion with Boulder film critic Michael Casey! In a marksmanship contest, Lin McAdam wins a prized Winchester rifle, which is immediately stolen by the runner-up, Dutch Henry Brown. This \"story of a rifle\" then follows McAdams' pursuit, and the rifle as...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/winchester-73",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "8e1a0d8e6aa5",
-          "title": "Double Feature: Dream to Fly & CAPCOM Go! The Apollo Story",
-          "start": "2026-11-29T14:30:00-07:00",
-          "end": "2026-11-29T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Fiske Planetarium and Science Center",
-          "venueKey": "fiske-planetarium-and-science-center",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/double-feature-dream-to-fly-capcom-go-the-apollo-story-7296",
-          "description": "Join us for our Double Features where we combine our favorite fulldome shows. Dream to Fly - Have you ever dreamt you were flying? Have you ever thought how wonderful would it be to fly free as a bird? Discover the mystery of flight with Leonardo da Vinci, Montgolfier brothers, Wright brothers an...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/double-feature-dream-to-fly-capcom-go-the-apollo-story-7296",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "0d6cd2fd46f1",
-          "title": "The Nutcracker",
-          "start": "2026-11-29T16:00:00-07:00",
-          "end": "2026-11-29T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Macky Auditorium",
-          "venueKey": "macky-auditorium",
-          "city": "Boulder",
-          "category": "holiday-seasonal",
-          "tags": [
-            "nutcracker"
-          ],
-          "size": "L",
-          "url": "https://calendar.colorado.edu/event/the-nutcracker-2026",
-          "description": "Boulder Ballet and the Boulder Philharmonic Orchestra invite you to The Nutcracker —the beloved holiday ballet performed in its entirety with a full live orchestra. Follow Clara through a dreamworld of magic and wonder as Tchaikovsky's sweeping score fills the hall. From the shimmer of falling sn...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/the-nutcracker-2026",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
         {
           "id": "d6341b838695",
           "title": "Tombola!",
@@ -10029,7 +9915,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -14371,68 +14257,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
-        {
-          "id": "3ae2a5f4bda1",
-          "title": "Nova ’78 | Dec 29 – Jan 3",
-          "start": "2026-12-29T17:00:00-07:00",
-          "end": "2026-12-29T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
-          "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "82775ff38883",
-          "title": "On a String | Dec 29 – Jan 3",
-          "start": "2026-12-29T19:00:00-07:00",
-          "end": "2026-12-29T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
-          "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "b08afa700d00",
           "title": "On a String | Dec 29 – Jan 3",
@@ -17165,11 +16991,9 @@
           "venue": "Gordon Gamm Theater",
           "venueKey": "gordon-gamm-theater",
           "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [
-            "dance"
-          ],
-          "size": "M",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
           "costTier": "$$",
           "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-28/",
           "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
@@ -19329,7 +19153,7 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "84f8b848fa4a",
@@ -20337,6 +20161,28 @@
           ]
         },
         {
+          "id": "f21ca046cd4c",
+          "title": "PopUp @ Erie Library's Winter Wonderland",
+          "start": "2026-12-20T13:00:00-07:00",
+          "end": "2026-12-20T16:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/18255268",
+          "description": "Join the PopUp team at Erie’s Winter Wonderland and collect your PopUp Library stamp in your Passport! We can’t wait to celebrate the season with you at this festive community event, hosted by the wonderful staff at Erie Library. We hope to see you there!",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/18255268",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
           "id": "f6fcb22f427e",
           "title": "Winter Wonderland",
           "start": "2026-12-20T13:00:00-07:00",
@@ -20357,15 +20203,37 @@
               "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
+        },
+        {
+          "id": "f6fcb22f427e",
+          "title": "Winter Wonderland",
+          "start": "2026-12-20T14:45:00-07:00",
+          "end": "2026-12-20T15:45:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/16142258",
+          "description": "Please join us to create your very own family Winter Wonderland! Each family will work together to engineer a shared Winter Wonderland scene. Choose from two sessions starting at 1:00 and 2:45. All supplies provided. Bring your creativity! ONE registration registers the whole family.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/16142258",
+              "fetchedAt": "2026-12-29T07:00:25Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "55bc6281a73a",
@@ -20439,7 +20307,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "4d39cb5aa1ff",
@@ -31523,7 +31391,7 @@
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "a851b3262196",
@@ -31732,19 +31600,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -31901,7 +31769,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -31909,23 +31777,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -32040,11 +31908,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32295,35 +32163,120 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
-      "events": []
+      "fetchedAt": "2026-12-30T07:00:22Z",
+      "events": [
+        {
+          "id": "9c86b6845aec",
+          "title": "Boulder January Yoga Hike",
+          "start": "2027-01-02T10:00:00-07:00",
+          "end": "2027-01-02T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Chautauqua Park",
+          "venueKey": "chautauqua-park",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014730/",
+          "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+          "location": {
+            "address": "900 Baseline Rd &, 9th St, Boulder, CO 80302, USA, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-hiking-and-yoga-networking-group",
+              "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014730/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "78fe5caeef5b",
+          "title": "Boulder February Yoga Hike",
+          "start": "2027-02-13T10:00:00-07:00",
+          "end": "2027-02-13T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Chautauqua Park",
+          "venueKey": "chautauqua-park",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014739/",
+          "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+          "location": {
+            "address": "900 Baseline Rd &, 9th St, Boulder, CO 80302, USA, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-hiking-and-yoga-networking-group",
+              "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014739/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
+          "id": "8f81cc20a207",
+          "title": "Boulder March Yoga Hike",
+          "start": "2027-03-06T10:00:00-07:00",
+          "end": "2027-03-06T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Chautauqua Park",
+          "venueKey": "chautauqua-park",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014743/",
+          "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+          "location": {
+            "address": "900 Baseline Rd &, 9th St, Boulder, CO 80302, USA, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-hiking-and-yoga-networking-group",
+              "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014743/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        }
+      ]
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32353,33 +32306,8 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
-        {
-          "id": "4169f55303ff",
-          "title": "Weekly In-town: Chautauqua... Enchanted Mesa to McClintock",
-          "start": "2026-12-29T13:00:00-07:00",
-          "end": "2026-12-29T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Chataqua Park",
-          "venueKey": "chataqua-park",
-          "city": "Boulder",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
-          "description": "For those of you/us who only have a couple hours, this is super pretty - maybe 75 minutes. Lots of woods and Forest. I cant figure out the mileage, but I expect 3.5 to 4.... Too many little trails to keep track, but I promise not to get too lost. We will be hiking at a 2 to 2.25 moh pace. our usu...",
-          "location": {
-            "address": "Baseline Road, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-wilderness-hiking",
-              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
-              "fetchedAt": "2026-12-15T07:17:02Z"
-            }
-          ]
-        },
         {
           "id": "b8c333645f19",
           "title": "Weekly ~in town: Pella Crossing, Hygiene",
@@ -32577,11 +32505,37 @@
               "fetchedAt": "2026-12-04T07:13:55Z"
             }
           ]
+        },
+        {
+          "id": "7a5ada1ab782",
+          "title": "Caribou Ranch + option for Mud Lake Loop - 4.5 / 7.4 miles",
+          "start": "2027-01-25T10:00:00-07:00",
+          "end": "2027-01-25T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Caribou Ranch Trailhead",
+          "venueKey": "caribou-ranch-trailhead",
+          "city": "Nederland",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
+          "description": "By signing up for this hike you acknowledge that you participate at your own risk and are solely responsible for your safety. You release the hosts from all liabilities, claims and demands arising from your participation in this event. We are not professional guides but volunteers and have no med...",
+          "location": {
+            "address": "CR 126 at Peak to Peak Highway, Nederland, CO, Nederland, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "addb563c93e4",
@@ -32795,7 +32749,7 @@
           "category": "arts-culture",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbxb/",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/318005629/",
           "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
           "location": {
             "address": "1170 Hwy 287 N, Broomfield, CO, Broomfield, CO"
@@ -32803,48 +32757,23 @@
           "sources": [
             {
               "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbxb/",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/318005629/",
               "fetchedAt": "2026-12-25T07:00:23Z"
-            }
-          ]
-        },
-        {
-          "id": "65d3669d5e09",
-          "title": "Creative Writer's Critique Group",
-          "start": "2027-01-20T10:00:00-07:00",
-          "end": "2027-01-20T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Boulder Public Library",
-          "venueKey": "boulder-public-library",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
-          "description": "Calling all creative writers! The BWA Writing Critique Group is here to for you! Everyone has a story inside them; we’ll help you find your voice and help you keep going. Our participants range from novices to published authors. Participation is open to anyone working on a creative piece -- wheth...",
-          "location": {
-            "address": "1001 Arapahoe Ave, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
-              "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -32898,7 +32827,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -33023,15 +32952,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -33085,19 +33014,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "90037d7f514c",
@@ -33237,39 +33166,12 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
-        {
-          "id": "15bf5393693e",
-          "title": "St. Vrain Greenway Morning Nature Walk",
-          "start": "2026-12-29T09:00:00-07:00",
-          "end": "2026-12-29T11:00:00-07:00",
-          "allDay": false,
-          "venue": "St. Vrain Greenway trailhead",
-          "venueKey": "st-vrain-greenway-trailhead",
-          "city": "Longmont",
-          "category": "outdoors-recreation",
-          "tags": [
-            "hike"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/longmont-walks/events/316623520/",
-          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
-          "location": {
-            "address": "County Line Road 1 and Quicksilver Road,, Longmont, CO, Longmont, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-longmont-walks",
-              "url": "https://www.meetup.com/longmont-walks/events/316623520/",
-              "fetchedAt": "2026-12-02T07:22:43Z"
-            }
-          ]
-        },
         {
           "id": "e33089f60e14",
           "title": "Walk in the New Year with Intention!",
@@ -33510,15 +33412,42 @@
               "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
+        },
+        {
+          "id": "8f8bb4811d32",
+          "title": "Pella Crossing Noon Hour Nature Walk",
+          "start": "2027-01-29T12:00:00-07:00",
+          "end": "2027-01-29T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Pella Crossing",
+          "venueKey": "pella-crossing",
+          "city": "Longmont",
+          "category": "outdoors-recreation",
+          "tags": [
+            "hike"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
+          "location": {
+            "address": "11600 N 75th St, Longmont, CO, Longmont, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-longmont-walks",
+              "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
         }
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "0bbd06fae0ab",
@@ -33571,6 +33500,31 @@
           ]
         },
         {
+          "id": "15c59f405b0b",
+          "title": "Coffee Discussion at the FI Collective",
+          "start": "2027-01-10T09:00:00-07:00",
+          "end": "2027-01-10T11:00:00-07:00",
+          "allDay": false,
+          "venue": "MMM HQ Coworking",
+          "venueKey": "mmm-hq-coworking",
+          "city": "Longmont",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/nocomustachians/events/318005171/",
+          "description": "You're signing up for a thoughtful discussion with like-minded people, we hope to see you there! If you are curious what will happen when you arrive.... We form a huge circle and ask that everyone introduces themselves and we invite you to offer a question for discussion. Following introductions,...",
+          "location": {
+            "address": "712 Main St, Longmont, CO, Longmont, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-nocomustachians",
+              "url": "https://www.meetup.com/nocomustachians/events/318005171/",
+              "fetchedAt": "2026-12-30T07:00:22Z"
+            }
+          ]
+        },
+        {
           "id": "346fb4a2b780",
           "title": "4th Thursdays Book Club - Replaceable You: Adventures in Human Anatomy",
           "start": "2027-01-28T18:00:00-07:00",
@@ -33598,7 +33552,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "888895badec6",
@@ -33687,11 +33641,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -33721,7 +33675,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33753,7 +33707,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "30f33f8343c1",
@@ -34024,41 +33978,15 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
-      "events": [
-        {
-          "id": "ea9c8bc6cc99",
-          "title": "2:30 Start SVCG Tuesday Ride (46°)",
-          "start": "2026-12-29T14:30:00-07:00",
-          "end": "2026-12-29T16:30:00-07:00",
-          "allDay": false,
-          "venue": "Bearded Brewer Artisan Ales",
-          "venueKey": "bearded-brewer-artisan-ales",
-          "city": "Longmont",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
-          "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) SVCG Tuesday Night Rides - Spin Until Next Summer (SUNS) SVCG has added scheduled rides on Tuesday extending beyond the normal season! We plan to S******pin U**ntil N**ext S**ummer (SUNS), riding on every Thursd...",
-          "location": {
-            "address": "1425 S Airport Rd #100, Longmont, CO 80503, USA, Longmont, CO, Longmont, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-st-vrain-chain-gang",
-              "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
-              "fetchedAt": "2026-12-29T07:00:25Z"
-            }
-          ]
-        }
-      ]
+      "fetchedAt": "2026-12-30T07:00:22Z",
+      "events": []
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34089,7 +34017,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34142,7 +34070,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34172,7 +34100,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": [
         {
           "id": "0f54247e02e2",
@@ -38943,15 +38871,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-29T07:00:25Z",
+      "fetchedAt": "2026-12-30T07:00:22Z",
       "events": []
     }
   }
