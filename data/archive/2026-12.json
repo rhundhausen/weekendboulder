@@ -11138,6 +11138,28 @@
     ]
   },
   {
+    "id": "f21ca046cd4c",
+    "title": "PopUp @ Erie Library's Winter Wonderland",
+    "start": "2026-12-20T13:00:00-07:00",
+    "end": "2026-12-20T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/18255268",
+    "description": "Join the PopUp team at Erie’s Winter Wonderland and collect your PopUp Library stamp in your Passport! We can’t wait to celebrate the season with you at this festive community event, hosted by the wonderful staff at Erie Library. We hope to see you there!",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/18255268",
+        "fetchedAt": "2026-12-30T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "f6fcb22f427e",
     "title": "Winter Wonderland",
     "start": "2026-12-20T13:00:00-07:00",
@@ -13139,6 +13161,265 @@
       {
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/the-last-dive-dec-23-28/2026-12-28/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "15bf5393693e",
+    "title": "St. Vrain Greenway Morning Nature Walk",
+    "start": "2026-12-29T09:00:00-07:00",
+    "end": "2026-12-29T11:00:00-07:00",
+    "allDay": false,
+    "venue": "St. Vrain Greenway trailhead",
+    "venueKey": "st-vrain-greenway-trailhead",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/316623520/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/316623520/",
+        "fetchedAt": "2026-12-02T07:22:43Z"
+      }
+    ]
+  },
+  {
+    "id": "a37f62cbfaef",
+    "title": "Toddler Storytime",
+    "start": "2026-12-29T10:00:00-07:00",
+    "end": "2026-12-29T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
+    "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "0998552dbd42",
+    "title": "Wild Bear Storytime",
+    "start": "2026-12-29T10:30:00-07:00",
+    "end": "2026-12-29T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Nederland Community Library",
+    "venueKey": "nederland-community-library",
+    "city": "Nederland",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://nederland.libcal.com/event/15917175",
+    "description": "Connect with the natural world, yourself, and your community through children’s stories! Every Tuesday at 10:30 at the Nederland Library. Free program for littles and their grownups. See wildbear.org for more information.",
+    "sources": [
+      {
+        "name": "nederland-community-library",
+        "url": "https://nederland.libcal.com/event/15917175",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "2557c1d2d9a4",
+    "title": "Toddler Stay & Play",
+    "start": "2026-12-29T10:30:00-07:00",
+    "end": "2026-12-29T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
+    "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "4169f55303ff",
+    "title": "Weekly In-town: Chautauqua... Enchanted Mesa to McClintock",
+    "start": "2026-12-29T13:00:00-07:00",
+    "end": "2026-12-29T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Chataqua Park",
+    "venueKey": "chataqua-park",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
+    "description": "For those of you/us who only have a couple hours, this is super pretty - maybe 75 minutes. Lots of woods and Forest. I cant figure out the mileage, but I expect 3.5 to 4.... Too many little trails to keep track, but I promise not to get too lost. We will be hiking at a 2 to 2.25 moh pace. our usu...",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
+        "fetchedAt": "2026-12-15T07:17:02Z"
+      }
+    ]
+  },
+  {
+    "id": "ea9c8bc6cc99",
+    "title": "2:30 Start SVCG Tuesday Ride (46°)",
+    "start": "2026-12-29T14:30:00-07:00",
+    "end": "2026-12-29T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Bearded Brewer Artisan Ales",
+    "venueKey": "bearded-brewer-artisan-ales",
+    "city": "Longmont",
+    "category": "sports",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
+    "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) SVCG Tuesday Night Rides - Spin Until Next Summer (SUNS) SVCG has added scheduled rides on Tuesday extending beyond the normal season! We plan to S******pin U**ntil N**ext S**ummer (SUNS), riding on every Thursd...",
+    "sources": [
+      {
+        "name": "meetup-st-vrain-chain-gang",
+        "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
+        "fetchedAt": "2026-12-29T07:00:25Z"
+      }
+    ]
+  },
+  {
+    "id": "ad025c24941f",
+    "title": "Snacks & Antojitos",
+    "start": "2026-12-29T16:00:00-07:00",
+    "end": "2026-12-29T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Youth Center",
+    "venueKey": "longmont-youth-center",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
+    "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "3ae2a5f4bda1",
+    "title": "Nova ’78 | Dec 29 – Jan 3",
+    "start": "2026-12-29T17:00:00-07:00",
+    "end": "2026-12-29T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
+    "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "5bd5d088cb02",
+    "title": "Open Chess Night @ the Library",
+    "start": "2026-12-29T17:30:00-07:00",
+    "end": "2026-12-29T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
+    "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
+        "fetchedAt": "2026-12-22T07:12:09Z"
+      }
+    ]
+  },
+  {
+    "id": "67935e6b93a6",
+    "title": "[Online] English Conversation Group",
+    "start": "2026-12-29T18:00:00-07:00",
+    "end": "2026-12-29T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Virtual Meeting",
+    "venueKey": "virtual-meeting",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
+    "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
+        "fetchedAt": "2026-12-23T07:12:33Z"
+      }
+    ]
+  },
+  {
+    "id": "82775ff38883",
+    "title": "On a String | Dec 29 – Jan 3",
+    "start": "2026-12-29T19:00:00-07:00",
+    "end": "2026-12-29T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
+    "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
         "fetchedAt": "2026-11-13T18:03:35Z"
       }
     ]

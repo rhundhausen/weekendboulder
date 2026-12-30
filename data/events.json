@@ -24,265 +24,6 @@
     ]
   },
   {
-    "id": "15bf5393693e",
-    "title": "St. Vrain Greenway Morning Nature Walk",
-    "start": "2026-12-29T09:00:00-07:00",
-    "end": "2026-12-29T11:00:00-07:00",
-    "allDay": false,
-    "venue": "St. Vrain Greenway trailhead",
-    "venueKey": "st-vrain-greenway-trailhead",
-    "city": "Longmont",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/longmont-walks/events/316623520/",
-    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
-    "sources": [
-      {
-        "name": "meetup-longmont-walks",
-        "url": "https://www.meetup.com/longmont-walks/events/316623520/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "a37f62cbfaef",
-    "title": "Toddler Storytime",
-    "start": "2026-12-29T10:00:00-07:00",
-    "end": "2026-12-29T10:20:00-07:00",
-    "allDay": false,
-    "venue": "City of Longmont",
-    "venueKey": "city-of-longmont",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [
-      "kids",
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
-    "description": "Library Meeting Rooms No registration required This program is in English A lively storytime designed for ages 2 to 3 years old and their grownup. Enjoy 20 minutes of books, songs, movement and fun for children to build fine motor and literacy skills! All storytimes require a dedicated adult care...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/toddler-storytime/2026-12-29/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "0998552dbd42",
-    "title": "Wild Bear Storytime",
-    "start": "2026-12-29T10:30:00-07:00",
-    "end": "2026-12-29T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Nederland Community Library",
-    "venueKey": "nederland-community-library",
-    "city": "Nederland",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://nederland.libcal.com/event/15917175",
-    "description": "Connect with the natural world, yourself, and your community through children’s stories! Every Tuesday at 10:30 at the Nederland Library. Free program for littles and their grownups. See wildbear.org for more information.",
-    "sources": [
-      {
-        "name": "nederland-community-library",
-        "url": "https://nederland.libcal.com/event/15917175",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "2557c1d2d9a4",
-    "title": "Toddler Stay & Play",
-    "start": "2026-12-29T10:30:00-07:00",
-    "end": "2026-12-29T11:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
-    "description": "Library Meeting Rooms No registration required This program is presented in English This event happens weekly on Tuesdays Join us for open play time for 2 to 3-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Me...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-29/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "4169f55303ff",
-    "title": "Weekly In-town: Chautauqua... Enchanted Mesa to McClintock",
-    "start": "2026-12-29T13:00:00-07:00",
-    "end": "2026-12-29T14:30:00-07:00",
-    "allDay": false,
-    "venue": "Chataqua Park",
-    "venueKey": "chataqua-park",
-    "city": "Boulder",
-    "category": "outdoors-recreation",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
-    "description": "For those of you/us who only have a couple hours, this is super pretty - maybe 75 minutes. Lots of woods and Forest. I cant figure out the mileage, but I expect 3.5 to 4.... Too many little trails to keep track, but I promise not to get too lost. We will be hiking at a 2 to 2.25 moh pace. our usu...",
-    "sources": [
-      {
-        "name": "meetup-boulder-wilderness-hiking",
-        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317827197/",
-        "fetchedAt": "2026-12-15T07:17:02Z"
-      }
-    ]
-  },
-  {
-    "id": "ea9c8bc6cc99",
-    "title": "2:30 Start SVCG Tuesday Ride (46°)",
-    "start": "2026-12-29T14:30:00-07:00",
-    "end": "2026-12-29T16:30:00-07:00",
-    "allDay": false,
-    "venue": "Bearded Brewer Artisan Ales",
-    "venueKey": "bearded-brewer-artisan-ales",
-    "city": "Longmont",
-    "category": "sports",
-    "tags": [],
-    "size": "M",
-    "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
-    "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) SVCG Tuesday Night Rides - Spin Until Next Summer (SUNS) SVCG has added scheduled rides on Tuesday extending beyond the normal season! We plan to S******pin U**ntil N**ext S**ummer (SUNS), riding on every Thursd...",
-    "sources": [
-      {
-        "name": "meetup-st-vrain-chain-gang",
-        "url": "https://www.meetup.com/st-vrain-chain-gang/events/317994987/",
-        "fetchedAt": "2026-12-29T07:00:25Z"
-      }
-    ]
-  },
-  {
-    "id": "ad025c24941f",
-    "title": "Snacks & Antojitos",
-    "start": "2026-12-29T16:00:00-07:00",
-    "end": "2026-12-29T17:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Youth Center",
-    "venueKey": "longmont-youth-center",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
-    "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "3ae2a5f4bda1",
-    "title": "Nova ’78 | Dec 29 – Jan 3",
-    "start": "2026-12-29T17:00:00-07:00",
-    "end": "2026-12-29T18:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
-    "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-29/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "5bd5d088cb02",
-    "title": "Open Chess Night @ the Library",
-    "start": "2026-12-29T17:30:00-07:00",
-    "end": "2026-12-29T19:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Library",
-    "venueKey": "longmont-public-library",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
-    "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
-        "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "67935e6b93a6",
-    "title": "[Online] English Conversation Group",
-    "start": "2026-12-29T18:00:00-07:00",
-    "end": "2026-12-29T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Virtual Meeting",
-    "venueKey": "virtual-meeting",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
-    "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
-    "sources": [
-      {
-        "name": "city-of-longmont",
-        "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
-        "fetchedAt": "2026-12-23T07:12:33Z"
-      }
-    ]
-  },
-  {
-    "id": "82775ff38883",
-    "title": "On a String | Dec 29 – Jan 3",
-    "start": "2026-12-29T19:00:00-07:00",
-    "end": "2026-12-29T20:30:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
-    "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
     "id": "695fa520498a",
     "title": "Baby Storytime",
     "start": "2026-12-30T10:00:00-07:00",
@@ -1083,6 +824,31 @@
         "name": "boulder-county",
         "url": "https://bouldercounty.gov/event/hammering-on-the-farm-jan-2/",
         "fetchedAt": "2026-11-18T07:13:48Z"
+      }
+    ]
+  },
+  {
+    "id": "9c86b6845aec",
+    "title": "Boulder January Yoga Hike",
+    "start": "2027-01-02T10:00:00-07:00",
+    "end": "2027-01-02T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua Park",
+    "venueKey": "chautauqua-park",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014730/",
+    "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+    "sources": [
+      {
+        "name": "meetup-boulder-hiking-and-yoga-networking-group",
+        "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014730/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -2046,6 +1812,30 @@
     ]
   },
   {
+    "id": "5bb0e90be6d8",
+    "title": "Teen Dungeons & Dragons",
+    "start": "2027-01-05T18:00:00-07:00",
+    "end": "2027-01-05T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/dungeons-dragons/2027-01-05/",
+    "description": "For 6th-12th graders Teen Room Registration is not required This program is in English Calling all D&D lovers! 6th-12th graders who have some experience playing Dungeons & Dragons are invited to come and play friendly campaigns. The most experienced players will Dungeon Master and more experience...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/dungeons-dragons/2027-01-05/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "ea63a205914e",
     "title": "1/5 Femme Musicians Meetup (& jam)",
     "start": "2027-01-05T18:30:00-07:00",
@@ -2070,6 +1860,30 @@
     ]
   },
   {
+    "id": "af377222c243",
+    "title": "Baby Storytime",
+    "start": "2027-01-06T10:00:00-07:00",
+    "end": "2027-01-06T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-storytime/2027-01-06/",
+    "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-storytime/2027-01-06/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "db6d3e70a3da",
     "title": "Around the Town Book Group",
     "start": "2027-01-06T10:00:00-07:00",
@@ -2088,6 +1902,30 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/AroundtheTown2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "352054516d82",
+    "title": "Baby Stay & Play",
+    "start": "2027-01-06T10:30:00-07:00",
+    "end": "2027-01-06T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2027-01-06/",
+    "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2027-01-06/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -2209,6 +2047,30 @@
     ]
   },
   {
+    "id": "105928701c88",
+    "title": "Kids Club",
+    "start": "2027-01-06T16:00:00-07:00",
+    "end": "2027-01-06T16:45:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/kids-club-9/2027-01-06/",
+    "description": "For 1st-2nd graders No registration required This program is presented in English Join us in Kids Club on 1st and 3rd Wednesdays of each month to make crafts, play games, and enjoy other fun activities. Participants will practice working with peers, explore their creativity, and exercise critical...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/kids-club-9/2027-01-06/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "4d919f9e21e7",
     "title": "Minotaur",
     "start": "2027-01-06T16:00:00-07:00",
@@ -2230,6 +2092,28 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/minotaur/2027-01-06/",
         "fetchedAt": "2026-12-22T01:38:36Z"
+      }
+    ]
+  },
+  {
+    "id": "53dba7a89a17",
+    "title": "Teen Anime Club",
+    "start": "2027-01-06T17:00:00-07:00",
+    "end": "2027-01-06T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/teen-anime-club-11/",
+    "description": "Teen Room 6th-12th graders No registration necessary This program is in English We’re watching: The Seven Deadly Sins (TV-14) Hang out and connect with friends while eating Japanese snacks and watching anime! We will sample the first couple episodes of different anime each time. All shows are rat...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/teen-anime-club-11/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -3288,6 +3172,28 @@
         "name": "boulder-county",
         "url": "https://bouldercounty.gov/event/front-range-agility-club-uki-dog-agility-5/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "15c59f405b0b",
+    "title": "Coffee Discussion at the FI Collective",
+    "start": "2027-01-10T09:00:00-07:00",
+    "end": "2027-01-10T11:00:00-07:00",
+    "allDay": false,
+    "venue": "MMM HQ Coworking",
+    "venueKey": "mmm-hq-coworking",
+    "city": "Longmont",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nocomustachians/events/318005171/",
+    "description": "You're signing up for a thoughtful discussion with like-minded people, we hope to see you there! If you are curious what will happen when you arrive.... We form a huge circle and ask that everyone introduces themselves and we invite you to offer a question for discussion. Following introductions,...",
+    "sources": [
+      {
+        "name": "meetup-nocomustachians",
+        "url": "https://www.meetup.com/nocomustachians/events/318005171/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -5133,12 +5039,12 @@
     "category": "arts-culture",
     "tags": [],
     "size": "S",
-    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbxb/",
+    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/318005629/",
     "description": "Come write and work together! We're a small group (usually two to four), but always looking for more writers of all stripes. Time is focused on writing/working on our own projects, and a bit of conversation peppered throughout. We meet each week at La Belle Coffee and Bakery in Broomfield, off Hi...",
     "sources": [
       {
         "name": "meetup-boulder-writers-alliance-meetup",
-        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/kghdbvykccbxb/",
+        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/318005629/",
         "fetchedAt": "2026-12-25T07:00:23Z"
       }
     ]
@@ -5509,28 +5415,6 @@
         "name": "meetup-boulder-wilderness-hiking",
         "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317916035/",
         "fetchedAt": "2026-12-22T07:12:09Z"
-      }
-    ]
-  },
-  {
-    "id": "65d3669d5e09",
-    "title": "Creative Writer's Critique Group",
-    "start": "2027-01-20T10:00:00-07:00",
-    "end": "2027-01-20T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Boulder Public Library",
-    "venueKey": "boulder-public-library",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
-    "description": "Calling all creative writers! The BWA Writing Critique Group is here to for you! Everyone has a story inside them; we’ll help you find your voice and help you keep going. Our participants range from novices to published authors. Participation is open to anyone working on a creative piece -- wheth...",
-    "sources": [
-      {
-        "name": "meetup-boulder-writers-alliance-meetup",
-        "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
-        "fetchedAt": "2026-12-29T07:00:25Z"
       }
     ]
   },
@@ -6214,6 +6098,29 @@
     ]
   },
   {
+    "id": "7a5ada1ab782",
+    "title": "Caribou Ranch + option for Mud Lake Loop - 4.5 / 7.4 miles",
+    "start": "2027-01-25T10:00:00-07:00",
+    "end": "2027-01-25T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Caribou Ranch Trailhead",
+    "venueKey": "caribou-ranch-trailhead",
+    "city": "Nederland",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
+    "description": "By signing up for this hike you acknowledge that you participate at your own risk and are solely responsible for your safety. You release the hosts from all liabilities, claims and demands arising from your participation in this event. We are not professional guides but volunteers and have no med...",
+    "sources": [
+      {
+        "name": "meetup-boulder-wilderness-hiking",
+        "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317902623/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
+      }
+    ]
+  },
+  {
     "id": "e1231a51edc5",
     "title": "Monday Nederland Writers",
     "start": "2027-01-25T13:00:00-07:00",
@@ -6871,6 +6778,30 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "8f8bb4811d32",
+    "title": "Pella Crossing Noon Hour Nature Walk",
+    "start": "2027-01-29T12:00:00-07:00",
+    "end": "2027-01-29T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Pella Crossing",
+    "venueKey": "pella-crossing",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -9794,6 +9725,31 @@
         "name": "boulder-county",
         "url": "https://bouldercounty.gov/event/front-range-agility-club-cpe-dog-agility-9/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "78fe5caeef5b",
+    "title": "Boulder February Yoga Hike",
+    "start": "2027-02-13T10:00:00-07:00",
+    "end": "2027-02-13T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua Park",
+    "venueKey": "chautauqua-park",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014739/",
+    "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+    "sources": [
+      {
+        "name": "meetup-boulder-hiking-and-yoga-networking-group",
+        "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014739/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -13337,11 +13293,9 @@
     "venue": "Gordon Gamm Theater",
     "venueKey": "gordon-gamm-theater",
     "city": "Boulder",
-    "category": "performing-arts",
-    "tags": [
-      "dance"
-    ],
-    "size": "M",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
     "costTier": "$$",
     "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-28/",
     "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
@@ -14405,6 +14359,31 @@
         "name": "boulder-county",
         "url": "https://bouldercounty.gov/event/hammering-on-the-farm-march-6/",
         "fetchedAt": "2026-12-12T07:13:59Z"
+      }
+    ]
+  },
+  {
+    "id": "8f81cc20a207",
+    "title": "Boulder March Yoga Hike",
+    "start": "2027-03-06T10:00:00-07:00",
+    "end": "2027-03-06T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Chautauqua Park",
+    "venueKey": "chautauqua-park",
+    "city": "Boulder",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014743/",
+    "description": "Come get outside, move your body, and meet some good people! We get together about once a month for a little yoga and hiking around Boulder. Dates and times vary, but we generally meet on weekends or weeknights. We'll mix things up depending on the weather and group size. Sometimes we'll hike fir...",
+    "sources": [
+      {
+        "name": "meetup-boulder-hiking-and-yoga-networking-group",
+        "url": "https://www.meetup.com/boulder-yoga-hikes-group/events/318014743/",
+        "fetchedAt": "2026-12-30T07:00:22Z"
       }
     ]
   },
@@ -15826,7 +15805,7 @@
     "size": "L",
     "costTier": "$$",
     "url": "https://www.chautauqua.com/event/aron-ralston/",
-    "description": "Door time: 6:00 PM Show time: 7:00 PM Aron Ralston Aron Ralston’s extraordinary story of survival after an 800-pound boulder trapped him in a remote Utah canyon captured global headlines in 2003. In his New York Times bestseller, Between a Rock and a Hard Place , the Oscar-nominated film, 127 Hou...",
+    "description": "Door time: 6:00 PM Show time: 7:00 PM Please note that the documentary No Way Out: Turning Adversity into Advantage will not be screened as part of this event. Aron Ralston’s appearance is a speaker presentation focused on sharing his personal story and experience. Aron Ralston Aron Ralston’s ext...",
     "sources": [
       {
         "name": "colorado-chautauqua",
