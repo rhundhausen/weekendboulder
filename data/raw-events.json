@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-30T07:00:00Z",
+  "asOf": "2026-12-31T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -654,6 +654,32 @@
           ]
         },
         {
+          "id": "410d233af624",
+          "title": "Denver Postcard and Paper Show",
+          "start": "2027-01-22T11:00:00-07:00",
+          "end": "2027-01-22T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Barn A",
+          "venueKey": "barn-a",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/denver-postcard-and-paper-show/",
+          "location": {
+            "lat": 40.155727,
+            "lon": -105.127717,
+            "address": "9595 Nelson Road, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/denver-postcard-and-paper-show/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "2fad5c2f4f57",
           "title": "Wolf Moon Night Hike",
           "start": "2027-01-22T16:45:00-07:00",
@@ -705,6 +731,32 @@
               "name": "boulder-county",
               "url": "https://bouldercounty.gov/event/retromania/",
               "fetchedAt": "2026-12-01T07:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "9e1f9923dd33",
+          "title": "Denver Postcard and Paper Show",
+          "start": "2027-01-23T10:00:00-07:00",
+          "end": "2027-01-23T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Barn A",
+          "venueKey": "barn-a",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/denver-postcard-and-paper-show-2/",
+          "location": {
+            "lat": 40.155727,
+            "lon": -105.127717,
+            "address": "9595 Nelson Road, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/denver-postcard-and-paper-show-2/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -1247,34 +1299,6 @@
           "id": "2701ea4b9d45",
           "title": "Just Between Friends Huge Kids Sale",
           "start": "2027-02-20T09:00:00-07:00",
-          "end": "2027-02-20T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Exhibit Building",
-          "venueKey": "exhibit-building",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
-          "location": {
-            "lat": 40.155579,
-            "lon": -105.129117,
-            "address": "9595 Nelson Road, Longmont, CO 80501"
-          },
-          "sources": [
-            {
-              "name": "boulder-county",
-              "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
-              "fetchedAt": "2026-12-03T07:22:40Z"
-            }
-          ]
-        },
-        {
-          "id": "2701ea4b9d45",
-          "title": "Just Between Friends Huge Kids Sale",
-          "start": "2027-02-20T09:00:00-07:00",
           "end": "2027-02-20T14:00:00-07:00",
           "allDay": false,
           "venue": "Exhibit Building",
@@ -1295,6 +1319,34 @@
             {
               "name": "boulder-county",
               "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-36/",
+              "fetchedAt": "2026-12-03T07:22:40Z"
+            }
+          ]
+        },
+        {
+          "id": "2701ea4b9d45",
+          "title": "Just Between Friends Huge Kids Sale",
+          "start": "2027-02-20T09:00:00-07:00",
+          "end": "2027-02-20T19:00:00-07:00",
+          "allDay": false,
+          "venue": "Exhibit Building",
+          "venueKey": "exhibit-building",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
+          "location": {
+            "lat": 40.155579,
+            "lon": -105.129117,
+            "address": "9595 Nelson Road, Longmont, CO 80501"
+          },
+          "sources": [
+            {
+              "name": "boulder-county",
+              "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
               "fetchedAt": "2026-12-03T07:22:40Z"
             }
           ]
@@ -2686,7 +2738,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2819,7 +2871,7 @@
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "d0e6981520bf",
@@ -2842,122 +2894,6 @@
               "name": "city-of-longmont",
               "url": "https://longmontcolorado.gov/event/christmas-tree-recycling/",
               "fetchedAt": "2026-12-20T07:12:13Z"
-            }
-          ]
-        },
-        {
-          "id": "ad025c24941f",
-          "title": "Snacks & Antojitos",
-          "start": "2026-12-29T16:00:00-07:00",
-          "end": "2026-12-29T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
-          "description": "Snack & Cooking is a culinary adventure. All participants can learn to make different snacks/dishes and then bond as they enjoy their creations as a group! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 pm Drop-in time: 5-5:30 pm We offer a small lunch/snack every day. Please bring your own w...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/snacks-antojitos/2026-12-29/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "5bd5d088cb02",
-          "title": "Open Chess Night @ the Library",
-          "start": "2026-12-29T17:30:00-07:00",
-          "end": "2026-12-29T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
-          "description": "Unquiet Study Area (Library, second floor) Open to all ages Open to all levels and abilities No registration required This program is in English Tuesdays are Open Chess Night at the Longmont Public Library! We will have tables set up for playing and chess sets available. You may bring your own se...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/open-chess-night/2026-12-29/",
-              "fetchedAt": "2026-12-22T07:12:09Z"
-            }
-          ]
-        },
-        {
-          "id": "67935e6b93a6",
-          "title": "[Online] English Conversation Group",
-          "start": "2026-12-29T18:00:00-07:00",
-          "end": "2026-12-29T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Virtual Meeting",
-          "venueKey": "virtual-meeting",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
-          "description": "Zoom (Online) Registration is not required This program is presented in English Every Tuesday (unless the Library is closed) Practice English conversation with others online via Zoom. You can join from anywhere you have access to the internet. We recommend attendees have some previous English exp...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/online-english-conversation-group-5/2026-12-29/",
-              "fetchedAt": "2026-12-23T07:12:33Z"
-            }
-          ]
-        },
-        {
-          "id": "695fa520498a",
-          "title": "Baby Storytime",
-          "start": "2026-12-30T10:00:00-07:00",
-          "end": "2026-12-30T10:20:00-07:00",
-          "allDay": false,
-          "venue": "City of Longmont",
-          "venueKey": "city-of-longmont",
-          "city": "Longmont",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
-          "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
-              "fetchedAt": "2026-12-23T07:12:33Z"
-            }
-          ]
-        },
-        {
-          "id": "9cf9de47950e",
-          "title": "Baby Stay & Play",
-          "start": "2026-12-30T10:30:00-07:00",
-          "end": "2026-12-30T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
-          "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
-              "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
         },
@@ -3478,11 +3414,148 @@
               "fetchedAt": "2026-12-30T07:00:22Z"
             }
           ]
+        },
+        {
+          "id": "6b503e0d26ec",
+          "title": "Craft Storytime",
+          "start": "2027-01-07T10:00:00-07:00",
+          "end": "2027-01-07T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/craft-storytime-7/2027-01-07/",
+          "description": "For ages 3-5 Library Meeting Rooms No registration required This program is in English Enjoy stories, songs, movement, and a hands-on craft while building social-emotional, early literacy, and fine motor skills. Craft storytime is open for all ages, but the crafting portion is best for preschoole...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/craft-storytime-7/2027-01-07/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "36d2d5a4c423",
+          "title": "Spanish-English Conversation Group",
+          "start": "2027-01-07T13:00:00-07:00",
+          "end": "2027-01-07T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/spanish-english-conversation-group/2027-01-07/",
+          "description": "Unquiet Study Area, upstairs No registration required This program is presented in English and Spanish This event happens weekly, every Thursday Practice Spanish or English conversation with others in an informal, conversational setting. We recommend attendees have at least an intermediate level...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/spanish-english-conversation-group/2027-01-07/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "78a3279d0af4",
+          "title": "First Thursdays Book Group",
+          "start": "2027-01-07T14:00:00-07:00",
+          "end": "2027-01-07T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/first-thursdays-book-group-9/2027-01-07/",
+          "description": "The First Thursdays Book Group meets in-person in the Library’s Conference Room starting at 2 pm on the first Thursday of each month, unless that day falls on a holiday. For more information, please email Josie or call the Library at 303-651-8472. What are we reading? Newcomers are always welcome...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/first-thursdays-book-group-9/2027-01-07/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "7a9734974e21",
+          "title": "The Great Ideas Reading and Discussion Group",
+          "start": "2027-01-07T15:00:00-07:00",
+          "end": "2027-01-07T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2027-01-07/",
+          "description": "Unquiet Study Room upstairs No registration required This program is in English Participants will be asked to complete a brief reading and then join us to discuss readings from “Great Books of the Western World,” compiled by Mortimer J. Adler, an American philosopher. Some of the topics will incl...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2027-01-07/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "15048fa236fe",
+          "title": "Tween Gaming Club",
+          "start": "2027-01-07T16:00:00-07:00",
+          "end": "2027-01-07T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/tween-gaming-club-8/2027-01-07/",
+          "description": "For 3rd-5th graders Library Meeting Rooms No registration required This program is in English New time and date! Join our gaming club just for 3rd-5th graders! We’ll play on the Library’s Nintendo Switch on the big projector screen in the Library Meeting Rooms. Feel free to bring your own Switch...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/tween-gaming-club-8/2027-01-07/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "130b590bea1c",
+          "title": "All Ages Storytime: Friday",
+          "start": "2027-01-08T10:00:00-07:00",
+          "end": "2027-01-08T10:30:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2027-01-08/",
+          "description": "All ages welcome (ideal for birth-5) Library Meeting Rooms No registration required This program is in English A 30-minute Friday morning storytime designed for children and their grown-ups! Join us as we share picture books, move, dance and sing together. All storytimes require a dedicated adult...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-ages-storytime-friday/2027-01-08/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -3992,11 +4065,11 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "d6341b838695",
@@ -5021,30 +5094,6 @@
           ]
         },
         {
-          "id": "81446582f65d",
-          "title": "Roser Piano and Keyboard Alum Series: Spring 2027 Concert",
-          "start": "2027-01-15T19:30:00-07:00",
-          "end": "2027-01-15T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-spring-2027-concert",
-          "description": "From orchestras, bands and choirs to jazz, world music and opera to world-class faculty and guest performances, the CU Boulder College of Music brings hundreds of stunning performances to Boulder audiences throughout the academic year. This event will be livestreamed by CU Boulder: https://cupres...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-spring-2027-concert",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
           "id": "ab5a6ffc37f8",
           "title": "Flashback at Fiske A Laser Show for the Decades",
           "start": "2027-01-15T20:30:00-07:00",
@@ -5152,28 +5201,6 @@
             {
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/copy-of-stars-planets",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "97d501fb1a9b",
-          "title": "Faculty Tuesdays: Jennifer DeDominici, Mezzo-Soprano, and Andrew Garland, Baritone",
-          "start": "2027-01-19T19:30:00-07:00",
-          "end": "2027-01-19T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://calendar.colorado.edu/event/faculty-tuesdays-jennifer-dedominici-mezzo-soprano-and-andrew-garland-baritone",
-          "description": "Renowned CU Boulder College of Music faculty artists perform with students and colleagues in chamber music recitals featuring world premieres and beloved classics. Join us for this free series in person at Grusin Music Hall or via livestream most Tuesdays from August through March. This event wil...",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/faculty-tuesdays-jennifer-dedominici-mezzo-soprano-and-andrew-garland-baritone",
               "fetchedAt": "2026-12-08T07:13:29Z"
             }
           ]
@@ -6717,30 +6744,6 @@
             {
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/takacs-quartet-febmarch-2027",
-              "fetchedAt": "2026-12-08T07:13:29Z"
-            }
-          ]
-        },
-        {
-          "id": "2ebca8bdda6a",
-          "title": "Songwriter's Concert: Spring 2027",
-          "start": "2027-02-28T19:30:00-07:00",
-          "end": "2027-02-28T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/songwriters-concert-spring-2027",
-          "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
-          "sources": [
-            {
-              "name": "cu-boulder-events",
-              "url": "https://calendar.colorado.edu/event/songwriters-concert-spring-2027",
               "fetchedAt": "2026-12-08T07:13:29Z"
             }
           ]
@@ -9915,7 +9918,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -10169,52 +10172,6 @@
             {
               "name": "cu-presents",
               "url": "https://calendar.colorado.edu/event/faculty-tuesdays-dan-silver-clarinet",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "81446582f65d",
-          "title": "Roser Piano and Keyboard Alum Series: Spring 2027 Concert",
-          "start": "2027-01-15T19:30:00-07:00",
-          "end": "2027-01-15T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-spring-2027-concert",
-          "description": "From orchestras, bands and choirs to jazz, world music and opera to world-class faculty and guest performances, the CU Boulder College of Music brings hundreds of stunning performances to Boulder audiences throughout the academic year. This event will be livestreamed by CU Boulder: https://cupres...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-spring-2027-concert",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "97d501fb1a9b",
-          "title": "Faculty Tuesdays: Jennifer DeDominici, Mezzo-Soprano, and Andrew Garland, Baritone",
-          "start": "2027-01-19T19:30:00-07:00",
-          "end": "2027-01-19T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "performing-arts",
-          "tags": [],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/faculty-tuesdays-jennifer-dedominici-mezzo-soprano-and-andrew-garland-baritone",
-          "description": "Renowned CU Boulder College of Music faculty artists perform with students and colleagues in chamber music recitals featuring world premieres and beloved classics. Join us for this free series in person at Grusin Music Hall or via livestream most Tuesdays from August through March. This event wil...",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/faculty-tuesdays-jennifer-dedominici-mezzo-soprano-and-andrew-garland-baritone",
               "fetchedAt": "2026-11-13T18:03:35Z"
             }
           ]
@@ -11439,30 +11396,6 @@
               "name": "cu-presents",
               "url": "https://calendar.colorado.edu/event/takacs-quartet-febmarch-2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "2ebca8bdda6a",
-          "title": "Songwriter's Concert: Spring 2027",
-          "start": "2027-02-28T19:30:00-07:00",
-          "end": "2027-02-28T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Imig Music",
-          "venueKey": "imig-music",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://calendar.colorado.edu/event/songwriters-concert-spring-2027",
-          "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
-          "sources": [
-            {
-              "name": "cu-presents",
-              "url": "https://calendar.colorado.edu/event/songwriters-concert-spring-2027",
-              "fetchedAt": "2026-12-08T07:13:29Z"
             }
           ]
         },
@@ -14257,68 +14190,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "b08afa700d00",
-          "title": "On a String | Dec 29 – Jan 3",
-          "start": "2026-12-30T17:00:00-07:00",
-          "end": "2026-12-30T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-30/",
-          "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-30/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "f063e06d231f",
-          "title": "Nova ’78 | Dec 29 – Jan 3",
-          "start": "2026-12-30T19:00:00-07:00",
-          "end": "2026-12-30T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-30/",
-          "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-30/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "a5f3e0fcd0e5",
           "title": "Nova ’78 | Dec 29 – Jan 3",
@@ -15811,7 +15684,7 @@
           ],
           "size": "S",
           "costTier": "$",
-          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/1/",
           "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
           "location": {
             "lat": 40.0193115,
@@ -15821,7 +15694,7 @@
           "sources": [
             {
               "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/1/",
               "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
@@ -15883,6 +15756,36 @@
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/mariposa-collective-resilience/2027-02-13/",
               "fetchedAt": "2026-11-20T07:13:46Z"
+            }
+          ]
+        },
+        {
+          "id": "b03224be555d",
+          "title": "The Friend’s House Is Here",
+          "start": "2027-02-13T20:30:00-07:00",
+          "end": "2027-02-13T22:00:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/2/",
+          "description": "TICKETS Feb 10-14 In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly bu...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/the-friends-house-is-here/2027-02-13/2/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
         },
@@ -16305,8 +16208,8 @@
         {
           "id": "3b9e42820921",
           "title": "High Ground",
-          "start": "2027-02-20T17:00:00-07:00",
-          "end": "2027-02-20T19:00:00-07:00",
+          "start": "2027-02-20T15:30:00-07:00",
+          "end": "2027-02-20T17:00:00-07:00",
           "allDay": false,
           "venue": "Boedecker Theater",
           "venueKey": "boedecker-theater",
@@ -16328,6 +16231,36 @@
             {
               "name": "dairy-arts-center",
               "url": "https://thedairy.org/event/high-ground/2027-02-20/",
+              "fetchedAt": "2026-12-22T01:38:36Z"
+            }
+          ]
+        },
+        {
+          "id": "e2ce63778908",
+          "title": "Bunker",
+          "start": "2027-02-20T18:00:00-07:00",
+          "end": "2027-02-20T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://thedairy.org/event/bunker/2027-02-20/",
+          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/bunker/2027-02-20/",
               "fetchedAt": "2026-12-22T01:38:36Z"
             }
           ]
@@ -16391,22 +16324,22 @@
           ]
         },
         {
-          "id": "e2ce63778908",
-          "title": "Bunker",
-          "start": "2027-02-20T19:30:00-07:00",
-          "end": "2027-02-20T21:30:00-07:00",
+          "id": "c64361fb2dea",
+          "title": "Dairy Comedy in The Boe",
+          "start": "2027-02-20T20:30:00-07:00",
+          "end": "2027-02-20T22:00:00-07:00",
           "allDay": false,
           "venue": "Boedecker Theater",
           "venueKey": "boedecker-theater",
           "city": "Boulder",
-          "category": "arts-culture",
+          "category": "performing-arts",
           "tags": [
-            "film"
+            "comedy"
           ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/bunker/2027-02-20/",
-          "description": "TICKETS Feb 17-21 Miguel (Javier Bardem), a successful London architect, considers a prestigious offer to build a survivalist bunker for a tech billionaire (Paul Dano). This project causes his wife, Sofia (Penélope Cruz), to question their relationship of 17 years as they are drawn deeper into a...",
+          "size": "M",
+          "costTier": "$$",
+          "url": "https://thedairy.org/event/dairy-comedy-in-the-boe-3/",
+          "description": "TICKETS Janae Burris (Just For Laughs/NBC First Look) is a comedian, actor and event host in Denver Colorado. In 2020 Janae was also a house sitter, nanny and dog walker who performed lots of Zoom comedy from the comfort of her well-lit bathroom. (It was a weird year y’all.) She is a South Los An...",
           "location": {
             "lat": 40.0193115,
             "lon": -105.261067,
@@ -16415,8 +16348,8 @@
           "sources": [
             {
               "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/bunker/2027-02-20/",
-              "fetchedAt": "2026-12-22T01:38:36Z"
+              "url": "https://thedairy.org/event/dairy-comedy-in-the-boe-3/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -16991,9 +16924,11 @@
           "venue": "Gordon Gamm Theater",
           "venueKey": "gordon-gamm-theater",
           "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
+          "category": "performing-arts",
+          "tags": [
+            "dance"
+          ],
+          "size": "M",
           "costTier": "$$",
           "url": "https://thedairy.org/event/nosilla-dance-project-presents-what-if-february-26-28-2027/2027-02-28/",
           "description": "TICKETS What if we approached one another differently? What if we spoke less, listened a little longer, responded a little differently, or chose curiosity over frustration? Returning for its sixth annual production, Nosilla Dance Project explores what brings us together, what gets lost in transla...",
@@ -19153,77 +19088,8 @@
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "84f8b848fa4a",
-          "title": "Erie Twinkle Babies",
-          "start": "2026-11-30T09:30:00-07:00",
-          "end": "2026-11-30T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17605791",
-          "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17605791",
-              "fetchedAt": "2026-12-06T07:12:01Z"
-            }
-          ]
-        },
-        {
-          "id": "accacda269dc",
-          "title": "Erie Family Storytime",
-          "start": "2026-11-30T10:30:00-07:00",
-          "end": "2026-11-30T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17605825",
-          "description": "Family storytime is designed for toddlers and preschoolers, though all are welcome to join the fun! Features books, songs, and activities that support early literacy and a love for reading. Space will be first come, first seated, so please plan to arrive early.",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17605825",
-              "fetchedAt": "2026-12-06T07:12:01Z"
-            }
-          ]
-        },
-        {
-          "id": "84f8b848fa4a",
-          "title": "Erie Twinkle Babies",
-          "start": "2026-11-30T13:15:00-07:00",
-          "end": "2026-11-30T13:45:00-07:00",
-          "allDay": false,
-          "venue": "Erie Community Library",
-          "venueKey": "erie-community-library",
-          "city": "Erie",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://highplains.libcal.com/event/17605845",
-          "description": "Twinkle Babies is a lap-sit storytime designed for adult caregivers and babies up to 18 months old. Age-appropriate actions, songs, and books are presented to promote early literacy skills. Registration is required. Please note, you are registering for the entire 8 week session, not individual st...",
-          "sources": [
-            {
-              "name": "erie-community-library",
-              "url": "https://highplains.libcal.com/event/17605845",
-              "fetchedAt": "2026-12-06T07:12:01Z"
-            }
-          ]
-        },
         {
           "id": "425d84db022d",
           "title": "Erie Tales for Tots Storytime",
@@ -20225,39 +20091,60 @@
               "fetchedAt": "2026-12-29T07:00:25Z"
             }
           ]
+        },
+        {
+          "id": "f1f1a38c6d57",
+          "title": "Pokemon Club",
+          "start": "2026-12-22T13:00:00-07:00",
+          "end": "2026-12-22T14:30:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+          "description": "School is out! Pokémon is in! Join Pokémon Club to battle against other players and trade cards. There will be snacks. Multiple sessions available. You must sign up for each session. Open to Grades 4-8. Registration required for all sessions.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "f7360317c3b9",
+          "title": "Bookmobile: Erie",
+          "start": "2026-12-22T13:30:00-07:00",
+          "end": "2026-12-22T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Library",
+          "venueKey": "erie-community-library",
+          "city": "Erie",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://highplains.libcal.com/event/17497589",
+          "description": "Bookmobile stop: open to the public for checkout, returns, computer use, printing service, and other library services.",
+          "sources": [
+            {
+              "name": "erie-community-library",
+              "url": "https://highplains.libcal.com/event/17497589",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "55bc6281a73a",
-          "title": "The Infamous Stringdusters",
-          "start": "2026-12-30T20:00:00-07:00",
-          "allDay": false,
-          "venue": "Boulder Theater",
-          "venueKey": "boulder-theater",
-          "city": "Boulder",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "url": "https://kbco.iheart.com/calendar/content/2026-12-30-the-infamous-stringdusters",
-          "description": "New Year's Eve Run! Wednesday, December 30 & Thursday, December 31, 2026. All Ages. Doors: 7PM | Show: 8PM. Presale: Thursday, August 27 at 10AM. PW: LIFEMOVESON. Public On-Sale: Friday, August 28 at 10AM.",
-          "sources": [
-            {
-              "name": "kbco-calendar",
-              "url": "https://kbco.iheart.com/calendar/content/2026-12-30-the-infamous-stringdusters",
-              "fetchedAt": "2026-11-15T03:54:54Z"
-            }
-          ]
-        },
         {
           "id": "5b6d71a4adaf",
           "title": "Daniel Donato's Cosmic Country",
@@ -20307,75 +20194,8 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "4d39cb5aa1ff",
-          "title": "Denver Art Museum - Free Tickets to DIVA - Register",
-          "start": "2026-11-01",
-          "allDay": true,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "arts-culture",
-          "tags": [
-            "museum"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
-          "description": "The Denver Art Museum (DAM) has generously provided a limited number of free tickets to visit the DIVA exhibition, organized by the Victoria and Albert Museum, London and on display in Denver until Jan. 31, 2027. Step 1: Use the Begin Registration button on this page. You will receive an automate...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/DIVAtix",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "d5dc44e9bca0",
-          "title": "Teen Maker Hangout - Drop In",
-          "start": "2026-11-30T16:30:00-07:00",
-          "end": "2026-11-30T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutSepDec2026",
-          "description": "Teens in grades 6-12 - Drop in to use and explore the Library's Makerspace! Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or special programs. We encourage you to check the calendar or call 303-661-1...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutSepDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "6d6fa18b32f3",
-          "title": "Writers Group - Drop In",
-          "start": "2026-11-30T18:00:00-07:00",
-          "end": "2026-11-30T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
-          "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/WritersSepDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "0f2c8c231bb0",
           "title": "Community Collections - Register",
@@ -22219,6 +22039,28 @@
           ]
         },
         {
+          "id": "7c96304d321f",
+          "title": "Makerspace - Reserve",
+          "start": "2027-01-08T14:30:00-07:00",
+          "end": "2027-01-08T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "2a23d51dd19d",
           "title": "Coffee and Conversation",
           "start": "2027-01-09T10:00:00-07:00",
@@ -22639,6 +22481,28 @@
           ]
         },
         {
+          "id": "d579b377a5c5",
+          "title": "Makerspace - Reserve",
+          "start": "2027-01-15T14:30:00-07:00",
+          "end": "2027-01-15T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "abb464086243",
           "title": "Coffee and Conversation",
           "start": "2027-01-16T10:00:00-07:00",
@@ -23010,6 +22874,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "8d10839f769a",
+          "title": "Makerspace - Reserve",
+          "start": "2027-01-22T14:30:00-07:00",
+          "end": "2027-01-22T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -23428,6 +23314,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "7ad1e8df520a",
+          "title": "Makerspace - Reserve",
+          "start": "2027-01-29T14:30:00-07:00",
+          "end": "2027-01-29T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -24013,6 +23921,28 @@
           ]
         },
         {
+          "id": "4a008e02b5da",
+          "title": "Makerspace - Reserve",
+          "start": "2027-02-05T14:30:00-07:00",
+          "end": "2027-02-05T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "b7605a3ebc01",
           "title": "Coffee and Conversation: Harriet Tubman Discussion",
           "start": "2027-02-06T10:00:00-07:00",
@@ -24455,6 +24385,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "ef6db8f45d07",
+          "title": "Makerspace - Reserve",
+          "start": "2027-02-12T14:30:00-07:00",
+          "end": "2027-02-12T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -24926,6 +24878,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "846e6fa63948",
+          "title": "Makerspace - Reserve",
+          "start": "2027-02-19T14:30:00-07:00",
+          "end": "2027-02-19T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -25416,6 +25390,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "760d28844223",
+          "title": "Makerspace - Reserve",
+          "start": "2027-02-26T14:30:00-07:00",
+          "end": "2027-02-26T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -25979,6 +25975,28 @@
           ]
         },
         {
+          "id": "d3d0d71fb4c5",
+          "title": "Makerspace - Reserve",
+          "start": "2027-03-05T14:30:00-07:00",
+          "end": "2027-03-05T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "c13a7a6b1a10",
           "title": "Coffee and Conversation",
           "start": "2027-03-06T10:00:00-07:00",
@@ -26349,6 +26367,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "5c0277ccb921",
+          "title": "Makerspace - Reserve",
+          "start": "2027-03-12T14:30:00-07:00",
+          "end": "2027-03-12T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -26793,6 +26833,28 @@
           ]
         },
         {
+          "id": "8b077f33e07a",
+          "title": "Makerspace - Reserve",
+          "start": "2027-03-19T14:30:00-06:00",
+          "end": "2027-03-19T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "32697f5f73b8",
           "title": "Coffee and Conversation",
           "start": "2027-03-20T10:00:00-06:00",
@@ -27161,6 +27223,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "70af8568927c",
+          "title": "Makerspace - Reserve",
+          "start": "2027-03-26T14:30:00-06:00",
+          "end": "2027-03-26T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -27606,6 +27690,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "9efc2a3495a4",
+          "title": "Makerspace - Reserve",
+          "start": "2027-04-02T14:30:00-06:00",
+          "end": "2027-04-02T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -28247,6 +28353,28 @@
           ]
         },
         {
+          "id": "3f4abd46c56a",
+          "title": "Makerspace - Reserve",
+          "start": "2027-04-09T14:30:00-06:00",
+          "end": "2027-04-09T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "36681d748f1a",
           "title": "Coffee and Conversation",
           "start": "2027-04-10T10:00:00-06:00",
@@ -28695,6 +28823,28 @@
           ]
         },
         {
+          "id": "1ed1d2d1db5d",
+          "title": "Makerspace - Reserve",
+          "start": "2027-04-16T14:30:00-06:00",
+          "end": "2027-04-16T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "bbcc338bd2b7",
           "title": "Coffee and Conversation",
           "start": "2027-04-17T10:00:00-06:00",
@@ -29137,6 +29287,28 @@
           ]
         },
         {
+          "id": "28ae33cb12e0",
+          "title": "Makerspace - Reserve",
+          "start": "2027-04-23T14:30:00-06:00",
+          "end": "2027-04-23T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "0e944c4b8020",
           "title": "Coffee and Conversation",
           "start": "2027-04-24T10:00:00-06:00",
@@ -29529,6 +29701,28 @@
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/familystorytimeFriJan-Apr2027",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "fec0200d3d83",
+          "title": "Makerspace - Reserve",
+          "start": "2027-04-30T14:30:00-06:00",
+          "end": "2027-04-30T16:30:00-06:00",
+          "allDay": false,
+          "venue": "Lafayette Public Library",
+          "venueKey": "lafayette-public-library",
+          "city": "Lafayette",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+          "description": "Reserve the Makerspace for yourself and up to three additional people. When reserving, select which machines you want to use: laser cutter, sewing and embroidery machines, Cricut machines, and more! (At this time, 3D printers are not available for use during Makerspace reservation sessions.) Rese...",
+          "sources": [
+            {
+              "name": "lafayette-public-library",
+              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerReservationsJan-Apr2027",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -31108,290 +31302,11 @@
               "fetchedAt": "2026-12-09T07:15:36Z"
             }
           ]
-        },
-        {
-          "id": "fcdef4939dfe",
-          "title": "Baby Storytime",
-          "start": "2027-06-08T10:30:00-06:00",
-          "end": "2027-06-08T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-          "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "b81c25d11468",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-08T14:30:00-06:00",
-          "end": "2027-06-08T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "fbb5df4031f2",
-          "title": "Friends of the Library Meeting",
-          "start": "2027-06-08T17:00:00-06:00",
-          "end": "2027-06-08T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/event/17304171",
-          "description": "Monthly meetings of the Friends of the Lafayette Library Foundation are open to the public. For more information on the Friends, or how to become a member, visit the Friends home page.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/event/17304171",
-              "fetchedAt": "2026-12-10T07:16:46Z"
-            }
-          ]
-        },
-        {
-          "id": "5cea3d5bd48f",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-09T14:30:00-06:00",
-          "end": "2027-06-09T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInWedJun-Aug2027",
-              "fetchedAt": "2026-12-13T07:13:58Z"
-            }
-          ]
-        },
-        {
-          "id": "914d18420b5f",
-          "title": "Conversations in Spanish - Drop In",
-          "start": "2027-06-09T18:00:00-06:00",
-          "end": "2027-06-09T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-          "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027",
-              "fetchedAt": "2026-12-13T07:13:58Z"
-            }
-          ]
-        },
-        {
-          "id": "72ac062dc732",
-          "title": "Makerspace - Drop In",
-          "start": "2027-06-10T14:30:00-06:00",
-          "end": "2027-06-10T18:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-          "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027",
-              "fetchedAt": "2026-12-13T07:13:58Z"
-            }
-          ]
-        },
-        {
-          "id": "f6faeb47cf67",
-          "title": "Second Friday Book Club",
-          "start": "2027-06-11T10:00:00-06:00",
-          "end": "2027-06-11T11:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Sr2nFridayBookClub2027",
-          "description": "This independent book club, co-sponsored by the Senior Center, meets at the Library on the second Friday of each month. For any questions on book selections or the club, contact Pat by email. Visit the Library Book Group page for more information: lafayetteco.gov/LibraryBookGroups.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Sr2nFridayBookClub2027",
-              "fetchedAt": "2026-12-14T07:25:48Z"
-            }
-          ]
-        },
-        {
-          "id": "619c5d1b39a6",
-          "title": "Family Storytime",
-          "start": "2027-06-11T10:30:00-06:00",
-          "end": "2027-06-11T11:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-          "description": "Stories, songs, rhymes, and fun designed for toddlers and active walkers through preschool age. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/FamilyStorytimeFriJunJuly2027",
-              "fetchedAt": "2026-12-14T07:25:48Z"
-            }
-          ]
-        },
-        {
-          "id": "ef0e66200e67",
-          "title": "Conversations in English - Drop In",
-          "start": "2027-06-12T11:00:00-06:00",
-          "end": "2027-06-12T12:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-          "description": "Adults - join other English language learners in a weekly conversation group designed to improve speaking and listening skills in a friendly, informal, and non-judgmental environment. These weekly drop-in conversations are facilitated by a native English speaker.",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/conversationsinenglishJun-Jul2027",
-              "fetchedAt": "2026-12-15T07:17:02Z"
-            }
-          ]
-        },
-        {
-          "id": "334bb6c631c4",
-          "title": "Lotería Mexicana - Family Bingo",
-          "start": "2027-06-12T11:30:00-06:00",
-          "end": "2027-06-12T12:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "food-drink",
-          "tags": [
-            "bingo"
-          ],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
-          "description": "All ages - please drop in to the Kid Zone for bilingual family bingo fun in the traditional Mexican style!",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/Loteria2027",
-              "fetchedAt": "2026-12-28T07:00:24Z"
-            }
-          ]
-        },
-        {
-          "id": "d859e833b397",
-          "title": "Teen Maker Hangout - Drop In",
-          "start": "2027-06-14T16:30:00-06:00",
-          "end": "2027-06-14T19:30:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-          "description": "Teens in grades 6-12 - Drop in to use and explore the Library's Makerspace! Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or special programs. We encourage you to check the calendar or call 303-661-1...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJunAug2027",
-              "fetchedAt": "2026-12-17T07:12:11Z"
-            }
-          ]
-        },
-        {
-          "id": "705ac7cf1164",
-          "title": "Writers Group - Drop In",
-          "start": "2027-06-14T18:00:00-06:00",
-          "end": "2027-06-14T19:00:00-06:00",
-          "allDay": false,
-          "venue": "Lafayette Public Library",
-          "venueKey": "lafayette-public-library",
-          "city": "Lafayette",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-          "description": "Adults - drop by the Library to chat with fellow writers of all levels about your projects, share experiences with writing and getting published, get ideas for development of a piece, and learn from each other in a casual atmosphere. Questions? Contact the Programs Staff. Location: upstairs at th...",
-          "sources": [
-            {
-              "name": "lafayette-public-library",
-              "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/writersgroupJun-Jul2027",
-              "fetchedAt": "2026-12-17T07:12:11Z"
-            }
-          ]
         }
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "a851b3262196",
@@ -31600,19 +31515,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -31769,7 +31684,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -31777,23 +31692,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -31908,11 +31823,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32163,11 +32078,11 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "9c86b6845aec",
@@ -32256,27 +32171,27 @@
       ]
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32306,7 +32221,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "b8c333645f19",
@@ -32531,11 +32446,36 @@
               "fetchedAt": "2026-12-30T07:00:22Z"
             }
           ]
+        },
+        {
+          "id": "e04448025c62",
+          "title": "Weekly In-town:Sage and Eagle Trail Lollipop",
+          "start": "2027-01-26T13:00:00-07:00",
+          "end": "2027-01-26T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Eagle Trailhead",
+          "venueKey": "eagle-trailhead",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977912/",
+          "description": "Let's keep our weekly trend going! 4.5 (a quick climb up for heart rate) easy country miles, rolling fields, ponds, views, horses. This time we will add an extra mile, wind depending. Check day of, in case of cold weather. 2.25 mph pace, and 100 ft elevation, watch out! Parking is just past Bould...",
+          "location": {
+            "address": "51st St, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977912/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "addb563c93e4",
@@ -32765,15 +32705,15 @@
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -32827,7 +32767,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -32952,15 +32892,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -33014,48 +32954,20 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "90037d7f514c",
-          "title": "Improv drop-in workshop: Six Month Rule with Annie Remack",
-          "start": "2026-12-30T19:00:00-07:00",
-          "end": "2026-12-30T21:00:00-07:00",
-          "allDay": false,
-          "venue": "The Louisville Underground",
-          "venueKey": "the-louisville-underground",
-          "city": "Louisville",
-          "category": "performing-arts",
-          "tags": [
-            "comedy",
-            "workshop"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/improvbouldermeetup/events/317902435/",
-          "description": "Join us for an instructive and fun workshop with Annie Remack! Wednesday workshop December 30th 7pm at Louisville Underground: Six month rule. In this improv workshop, we’ll explore how to establish relationships and create shared history between characters. Instead of meeting someone for the fir...",
-          "location": {
-            "address": "640 Main St, Louisville, CO, Louisville, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-improvbouldermeetup",
-              "url": "https://www.meetup.com/improvbouldermeetup/events/317902435/",
-              "fetchedAt": "2026-12-21T07:13:46Z"
-            }
-          ]
-        },
         {
           "id": "278fea9e3542",
           "title": "Improv 201 Class - Character - with Andrew Long- Mondays January 11th",
@@ -33166,11 +33078,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "e33089f60e14",
@@ -33275,6 +33187,31 @@
               "name": "meetup-longmont-walks",
               "url": "https://www.meetup.com/longmont-walks/events/317381904/",
               "fetchedAt": "2026-12-09T07:15:36Z"
+            }
+          ]
+        },
+        {
+          "id": "c6388edd9acc",
+          "title": "Lyons Walk: New Year Looking Back, Walking Forward",
+          "start": "2027-01-09T09:30:00-07:00",
+          "end": "2027-01-09T12:30:00-07:00",
+          "allDay": false,
+          "venue": "Bohn Park",
+          "venueKey": "bohn-park",
+          "city": "Lyons",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/longmont-walks/events/318023187/",
+          "description": "### Details TYPE: Walk | PACE: Easy–Moderate | TERRAIN: Dirt & Paved | DISTANCE: Approx. 3 miles We will meet at 9:30 AM in [Bohn Park](https://maps.app.goo.gl/PBNAnij7sSL8vidn8) in Lyons, by the gazebo next to the skate park. Please read the parking instructions below. We’ll start the new year w...",
+          "location": {
+            "address": "199 2nd Avenue, Lyons, CO, Lyons, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-longmont-walks",
+              "url": "https://www.meetup.com/longmont-walks/events/318023187/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
         },
@@ -33412,68 +33349,16 @@
               "fetchedAt": "2026-12-23T07:12:33Z"
             }
           ]
-        },
-        {
-          "id": "8f8bb4811d32",
-          "title": "Pella Crossing Noon Hour Nature Walk",
-          "start": "2027-01-29T12:00:00-07:00",
-          "end": "2027-01-29T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Pella Crossing",
-          "venueKey": "pella-crossing",
-          "city": "Longmont",
-          "category": "outdoors-recreation",
-          "tags": [
-            "hike"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/longmont-walks/events/317381921/",
-          "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
-          "location": {
-            "address": "11600 N 75th St, Longmont, CO, Longmont, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-longmont-walks",
-              "url": "https://www.meetup.com/longmont-walks/events/317381921/",
-              "fetchedAt": "2026-12-30T07:00:22Z"
-            }
-          ]
         }
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "0bbd06fae0ab",
-          "title": "Personal Year End Review (Handwritten and Chatbot-Free)",
-          "start": "2026-12-30T18:00:00-07:00",
-          "end": "2026-12-30T20:00:00-07:00",
-          "allDay": false,
-          "venue": "720 Main Street",
-          "venueKey": "720-main-street",
-          "city": "Longmont",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/nocomustachians/events/317947204/",
-          "description": "Hello and happy holidays, all you wonderful people! I'm a big fan of the personal year-end review. Some of my greatest insights have come when I've blocked time to sit quietly with a pen and paper at the end of the year, with no devices to distract me, and asked myself \"how has this year gone?\" a...",
-          "location": {
-            "address": "720 Main St, Longmont, CO 80501, USA, Longmont, CO, Longmont, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-nocomustachians",
-              "url": "https://www.meetup.com/nocomustachians/events/317947204/",
-              "fetchedAt": "2026-12-25T07:00:23Z"
-            }
-          ]
-        },
         {
           "id": "85bbf16e6d17",
           "title": "Sunday Morning Discussions: Community Brainstorming Session",
@@ -33552,36 +33437,8 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "888895badec6",
-          "title": "MDN at Nissi’s with Rex Peoples & X Factr",
-          "start": "2026-12-30T18:30:00-07:00",
-          "end": "2026-12-30T21:30:00-07:00",
-          "allDay": false,
-          "venue": "Nissi's Entertainment Venue & Event Center",
-          "venueKey": "nissis-entertainment-venue-and-event-center",
-          "city": "Lafayette",
-          "category": "nightlife-social",
-          "tags": [
-            "free-admission"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
-          "description": "Sneaking in a Music & Dance Night before the end of the year. Feeling bad about not having anything on the last two Thursday’s in December so if you’ve got nothing else going on - join us! FREE ADMISSION [Rex Peoples & Xfactr](https://youtu.be/CM-M4uOuomA)",
-          "location": {
-            "address": "1455 Coal Creek Dr Unit T, Lafayette, CO 80026, USA, Lafayette, CO, Lafayette, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-northern-burbs-active-adults",
-              "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
-              "fetchedAt": "2026-12-28T07:00:24Z"
-            }
-          ]
-        },
         {
           "id": "cec9ba900fa9",
           "title": "MDN (Music & Dance Night) at Nissi’s with The Saints",
@@ -33641,11 +33498,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -33675,7 +33532,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33707,7 +33564,7 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "30f33f8343c1",
@@ -33978,15 +33835,41 @@
       ]
     },
     "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
-      "events": []
+      "fetchedAt": "2026-12-31T07:00:21Z",
+      "events": [
+        {
+          "id": "234ee063ea4f",
+          "title": "SVCG Thursday Night Gravel Ride at Fritz ***Start time is 2:30/58°***",
+          "start": "2026-12-31T14:30:00-07:00",
+          "end": "2026-12-31T16:30:00-07:00",
+          "allDay": false,
+          "venue": "Fritz Family Brewers",
+          "venueKey": "fritz-family-brewers",
+          "city": "Niwot",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://www.meetup.com/st-vrain-chain-gang/events/318015447/",
+          "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) ****Start time is 2:30 p.m ****Start location is Fritz Family Brewery * ****THIS WEEK'S RIDE IS GRAVEL RIDE!* \"A/B\" Group Ride 20.1 miles 941 ft [B Ride shortened route](https://ridewithgps.com/routes/54682866)...",
+          "location": {
+            "address": "6778 N 79th Street, Niwot, CO, Niwot, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-st-vrain-chain-gang",
+              "url": "https://www.meetup.com/st-vrain-chain-gang/events/318015447/",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
+        }
+      ]
     },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -34017,7 +33900,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -34070,7 +33953,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -34100,29 +33983,8 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": [
-        {
-          "id": "0f54247e02e2",
-          "title": "Monday Nederland Writers",
-          "start": "2026-11-30T13:00:00-07:00",
-          "end": "2026-11-30T15:15:00-07:00",
-          "allDay": false,
-          "venue": "Nederland Community Library",
-          "venueKey": "nederland-community-library",
-          "city": "Nederland",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nederland.libcal.com/event/15820331",
-          "sources": [
-            {
-              "name": "nederland-community-library",
-              "url": "https://nederland.libcal.com/event/15820331",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "848b0bd504fd",
           "title": "Wild Bear Storytime",
@@ -38567,6 +38429,31 @@
               "fetchedAt": "2026-12-28T07:00:24Z"
             }
           ]
+        },
+        {
+          "id": "255cc20fc93d",
+          "title": "STORYTIME!",
+          "start": "2027-12-31T10:15:00-07:00",
+          "end": "2027-12-31T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Nederland Community Library",
+          "venueKey": "nederland-community-library",
+          "city": "Nederland",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://nederland.libcal.com/event/18000849",
+          "description": "Stories! Song! Movement! Music! Play! Every Friday morning from 10:15am - 11:30am we hold Storytimes for ages 0-4 year olds. From 10:15am-10:45am we read books, sing songs, learn some ASL, and get the wiggles out! From 10:45m - 11:30 am we have free play, bring out the toys (and sometimes bubbles...",
+          "sources": [
+            {
+              "name": "nederland-community-library",
+              "url": "https://nederland.libcal.com/event/18000849",
+              "fetchedAt": "2026-12-31T07:00:21Z"
+            }
+          ]
         }
       ]
     },
@@ -38871,15 +38758,15 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-30T07:00:22Z",
+      "fetchedAt": "2026-12-31T07:00:21Z",
       "events": []
     }
   }
