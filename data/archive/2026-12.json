@@ -11891,6 +11891,50 @@
     ]
   },
   {
+    "id": "f1f1a38c6d57",
+    "title": "Pokemon Club",
+    "start": "2026-12-22T13:00:00-07:00",
+    "end": "2026-12-22T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+    "description": "School is out! Pokémon is in! Join Pokémon Club to battle against other players and trade cards. There will be snacks. Multiple sessions available. You must sign up for each session. Open to Grades 4-8. Registration required for all sessions.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/pkcaecl",
+        "fetchedAt": "2026-12-31T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "f7360317c3b9",
+    "title": "Bookmobile: Erie",
+    "start": "2026-12-22T13:30:00-07:00",
+    "end": "2026-12-22T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17497589",
+    "description": "Bookmobile stop: open to the public for checkout, returns, computer use, printing service, and other library services.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17497589",
+        "fetchedAt": "2026-12-31T07:00:21Z"
+      }
+    ]
+  },
+  {
     "id": "9b042f480b07",
     "title": "Open LEGO Build!",
     "start": "2026-12-22T14:00:00-07:00",
@@ -13421,6 +13465,221 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-29/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "695fa520498a",
+    "title": "Baby Storytime",
+    "start": "2026-12-30T10:00:00-07:00",
+    "end": "2026-12-30T10:20:00-07:00",
+    "allDay": false,
+    "venue": "City of Longmont",
+    "venueKey": "city-of-longmont",
+    "city": "Longmont",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
+    "description": "For ages birth-2 Library Meeting Rooms No registration required This program is in English Get ready for an interactive storytime designed for infants to age 2 and their grownup! Enjoy 20 minutes of short stories, songs, rhymes, bouncing, and fun for child and grownup. Baby Storytime is a great w...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-storytime/2026-12-30/",
+        "fetchedAt": "2026-12-23T07:12:33Z"
+      }
+    ]
+  },
+  {
+    "id": "9cf9de47950e",
+    "title": "Baby Stay & Play",
+    "start": "2026-12-30T10:30:00-07:00",
+    "end": "2026-12-30T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Longmont Public Library",
+    "venueKey": "longmont-public-library",
+    "city": "Longmont",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
+    "description": "Library Meeting Rooms No registration required This program is in English This event happens weekly on Wednesdays Join us for open play time for birth through 2-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. M...",
+    "sources": [
+      {
+        "name": "city-of-longmont",
+        "url": "https://longmontcolorado.gov/event/baby-stay-play-38/2026-12-30/",
+        "fetchedAt": "2026-12-23T07:12:33Z"
+      }
+    ]
+  },
+  {
+    "id": "b08afa700d00",
+    "title": "On a String | Dec 29 – Jan 3",
+    "start": "2026-12-30T17:00:00-07:00",
+    "end": "2026-12-30T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-30/",
+    "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-30/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "0bbd06fae0ab",
+    "title": "Personal Year End Review (Handwritten and Chatbot-Free)",
+    "start": "2026-12-30T18:00:00-07:00",
+    "end": "2026-12-30T20:00:00-07:00",
+    "allDay": false,
+    "venue": "720 Main Street",
+    "venueKey": "720-main-street",
+    "city": "Longmont",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nocomustachians/events/317947204/",
+    "description": "Hello and happy holidays, all you wonderful people! I'm a big fan of the personal year-end review. Some of my greatest insights have come when I've blocked time to sit quietly with a pen and paper at the end of the year, with no devices to distract me, and asked myself \"how has this year gone?\" a...",
+    "sources": [
+      {
+        "name": "meetup-nocomustachians",
+        "url": "https://www.meetup.com/nocomustachians/events/317947204/",
+        "fetchedAt": "2026-12-25T07:00:23Z"
+      }
+    ]
+  },
+  {
+    "id": "38f9cafc4e39",
+    "title": "Conversations in Spanish - Drop In",
+    "start": "2026-12-30T18:00:00-07:00",
+    "end": "2026-12-30T19:15:00-07:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConversationsSpanishSeptDec2026",
+    "description": "Adults - join us for Conversaciones en español! Come practice and improve your Spanish skills with a native Spanish speaker as your facilitator. Questions? Contact the Programs Staff.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/ConversationsSpanishSeptDec2026",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "888895badec6",
+    "title": "MDN at Nissi’s with Rex Peoples & X Factr",
+    "start": "2026-12-30T18:30:00-07:00",
+    "end": "2026-12-30T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Nissi's Entertainment Venue & Event Center",
+    "venueKey": "nissis-entertainment-venue-and-event-center",
+    "city": "Lafayette",
+    "category": "nightlife-social",
+    "tags": [
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
+    "description": "Sneaking in a Music & Dance Night before the end of the year. Feeling bad about not having anything on the last two Thursday’s in December so if you’ve got nothing else going on - join us! FREE ADMISSION [Rex Peoples & Xfactr](https://youtu.be/CM-M4uOuomA)",
+    "sources": [
+      {
+        "name": "meetup-northern-burbs-active-adults",
+        "url": "https://www.meetup.com/northern-burbs-active-adults/events/317985300/",
+        "fetchedAt": "2026-12-28T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "90037d7f514c",
+    "title": "Improv drop-in workshop: Six Month Rule with Annie Remack",
+    "start": "2026-12-30T19:00:00-07:00",
+    "end": "2026-12-30T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Louisville Underground",
+    "venueKey": "the-louisville-underground",
+    "city": "Louisville",
+    "category": "performing-arts",
+    "tags": [
+      "comedy",
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/improvbouldermeetup/events/317902435/",
+    "description": "Join us for an instructive and fun workshop with Annie Remack! Wednesday workshop December 30th 7pm at Louisville Underground: Six month rule. In this improv workshop, we’ll explore how to establish relationships and create shared history between characters. Instead of meeting someone for the fir...",
+    "sources": [
+      {
+        "name": "meetup-improvbouldermeetup",
+        "url": "https://www.meetup.com/improvbouldermeetup/events/317902435/",
+        "fetchedAt": "2026-12-21T07:13:46Z"
+      }
+    ]
+  },
+  {
+    "id": "f063e06d231f",
+    "title": "Nova ’78 | Dec 29 – Jan 3",
+    "start": "2026-12-30T19:00:00-07:00",
+    "end": "2026-12-30T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Boedecker Theater",
+    "venueKey": "boedecker-theater",
+    "city": "Boulder",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-30/",
+    "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
+    "sources": [
+      {
+        "name": "dairy-arts-center",
+        "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-30/",
+        "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "55bc6281a73a",
+    "title": "The Infamous Stringdusters",
+    "start": "2026-12-30T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Boulder Theater",
+    "venueKey": "boulder-theater",
+    "city": "Boulder",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://kbco.iheart.com/calendar/content/2026-12-30-the-infamous-stringdusters",
+    "description": "New Year's Eve Run! Wednesday, December 30 & Thursday, December 31, 2026. All Ages. Doors: 7PM | Show: 8PM. Presale: Thursday, August 27 at 10AM. PW: LIFEMOVESON. Public On-Sale: Friday, August 28 at 10AM.",
+    "sources": [
+      {
+        "name": "kbco-calendar",
+        "url": "https://kbco.iheart.com/calendar/content/2026-12-30-the-infamous-stringdusters",
+        "fetchedAt": "2026-11-15T03:54:54Z"
       }
     ]
   }
