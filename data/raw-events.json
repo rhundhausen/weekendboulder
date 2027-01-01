@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-31T07:00:00Z",
+  "asOf": "2027-01-01T07:00:00Z",
   "sources": {
     "boulder-county": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "e7661cfc2d69",
@@ -2738,7 +2738,7 @@
       ]
     },
     "boulder-university-womens-club": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "2dc295316f90",
@@ -2871,7 +2871,7 @@
       "events": []
     },
     "city-of-longmont": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "d0e6981520bf",
@@ -2898,72 +2898,27 @@
           ]
         },
         {
-          "id": "97c8f4fe7942",
-          "title": "Noon Year's Eve Party",
-          "start": "2026-12-31T11:00:00-07:00",
-          "end": "2026-12-31T12:00:00-07:00",
+          "id": "80d55f1b0625",
+          "title": "Free Document Shredding Event",
+          "start": "2027-01-02T09:00:00-07:00",
+          "end": "2027-01-02T13:00:00-07:00",
           "allDay": false,
-          "venue": "Longmont Public Library",
-          "venueKey": "longmont-public-library",
+          "venue": "Green Girl Recycling",
+          "venueKey": "green-girl-recycling",
           "city": "Longmont",
           "category": "community-civic",
           "tags": [
-            "kids"
+            "free-admission"
           ],
           "size": "S",
-          "url": "https://longmontcolorado.gov/event/noon-years-party-2/",
-          "description": "For K-5th graders Meeting Room A/B No registration required This program is in English Join us for a special kids’ Noon Year’s Eve Party! We’ll ring in 2027 with a dance party, photo booth, and different New Year’s traditions, crafts, and activities from around the world.",
+          "costTier": "free",
+          "url": "https://longmontcolorado.gov/event/free-document-shredding-event/2027-01-02/",
+          "description": "Shred up to three file-size boxes of personal documents for free at Green Girl Recycling (1801 Boston Avenue). Open to City of Longmont residents only – please bring a current utility bill and photo ID. This free event supports the recycling of shredded paper because shredded paper is not accepte...",
           "sources": [
             {
               "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/noon-years-party-2/",
-              "fetchedAt": "2026-12-23T07:12:33Z"
-            }
-          ]
-        },
-        {
-          "id": "4136720f84ec",
-          "title": "Noon Year's Eve Ice Skating Party",
-          "start": "2026-12-31T11:30:00-07:00",
-          "end": "2026-12-31T12:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Ice Pavilion",
-          "venueKey": "longmont-ice-pavilion",
-          "city": "Longmont",
-          "category": "sports",
-          "tags": [
-            "ice-skating"
-          ],
-          "size": "M",
-          "url": "https://longmontcolorado.gov/event/noon-years-eve-ice-skating-party-2/",
-          "description": "Enjoy festive party favors during this holiday open skate! Arrive at the Longmont Ice Pavilion by 11:30 am to participate in the noon countdown. Regular admission fees apply. Open skate is from 10 am to 4 pm on Dec. 31.",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/noon-years-eve-ice-skating-party-2/",
-              "fetchedAt": "2026-12-23T07:12:33Z"
-            }
-          ]
-        },
-        {
-          "id": "dd3fe7f951a1",
-          "title": "Make it Better",
-          "start": "2026-12-31T15:00:00-07:00",
-          "end": "2026-12-31T17:30:00-07:00",
-          "allDay": false,
-          "venue": "Longmont Youth Center",
-          "venueKey": "longmont-youth-center",
-          "city": "Longmont",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-31/",
-          "description": "The world can be a cruel place, right? So what are you willing to do to Make It Better? In this weekly club, we cheer up the depressed and lonely, improve our natural environment, run kindness campaigns, and spread happiness to those around us! The Zone opens: 3 pm Snack: 3-4 pm Activities: 4-5 p...",
-          "sources": [
-            {
-              "name": "city-of-longmont",
-              "url": "https://longmontcolorado.gov/event/make-it-better/2026-12-31/",
-              "fetchedAt": "2026-12-24T07:00:19Z"
+              "url": "https://longmontcolorado.gov/event/free-document-shredding-event/2027-01-02/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -3551,11 +3506,57 @@
               "fetchedAt": "2026-12-31T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "687c86c45093",
+          "title": "All Ages Stay & Play Friday",
+          "start": "2027-01-08T10:30:00-07:00",
+          "end": "2027-01-08T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2027-01-08/",
+          "description": "Library Meeting Rooms All ages (best for birth-4 years old) No registration required This program is presented in English Join us for open play for birth-4-year-olds and their caregivers. We will provide the toys, sensory experiences, music, and all the room you need to learn through play. Meet n...",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2027-01-08/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "afd777f1782f",
+          "title": "Drop-in Jigsaw Puzzle Group",
+          "start": "2027-01-08T14:00:00-07:00",
+          "end": "2027-01-08T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Longmont Public Library",
+          "venueKey": "longmont-public-library",
+          "city": "Longmont",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://longmontcolorado.gov/event/drop-in-jigsaw-puzzle-group/2027-01-08/",
+          "description": "Unquiet Study Area Every Friday Puzzle alone or with friends at one of four reserved tables in the Unquiet Study Area. Please note, the Library doesn’t have a way to save unfinished puzzles, so please plan to clean up by the 5 pm closing time.",
+          "sources": [
+            {
+              "name": "city-of-longmont",
+              "url": "https://longmontcolorado.gov/event/drop-in-jigsaw-puzzle-group/2027-01-08/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "colorado-chautauqua": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "b1c0b61bc38a",
@@ -4065,11 +4066,11 @@
       ]
     },
     "colorado-music-festival": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "cu-boulder-events": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "d6341b838695",
@@ -5094,6 +5095,28 @@
           ]
         },
         {
+          "id": "f109b968b24e",
+          "title": "Roser Piano and Keyboard Alum Series: Cultural Identity, Belonging and Rediscovery Featuring Piano Selections by Tan Dun and Chen Yi",
+          "start": "2027-01-15T19:30:00-07:00",
+          "end": "2027-01-15T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-cultural-identity-belonging-and-rediscovery-featuring-piano-selections-by-tan-dun-and-chen-yi",
+          "description": "Dr. Lucy Tan returns to CU Boulder as part of the Roser Piano + Keyboard Alum Series to present a lecture recital on cultural identity and piano works by Chinese composers Tan Dun and Chen Yi. For complete information visit cupresents.org.",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-cultural-identity-belonging-and-rediscovery-featuring-piano-selections-by-tan-dun-and-chen-yi",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "ab5a6ffc37f8",
           "title": "Flashback at Fiske A Laser Show for the Decades",
           "start": "2027-01-15T20:30:00-07:00",
@@ -5202,6 +5225,28 @@
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/copy-of-stars-planets",
               "fetchedAt": "2026-12-08T07:13:29Z"
+            }
+          ]
+        },
+        {
+          "id": "80fbb1504afd",
+          "title": "Faculty Tuesdays: Songs and Sounds of the Silver Screen",
+          "start": "2027-01-19T19:30:00-07:00",
+          "end": "2027-01-19T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://calendar.colorado.edu/event/faculty-tuesdays-songs-and-sounds-of-the-silver-screen",
+          "description": "Lights, Camera, Music! The CU Boulder College of Music welcomes the inaugural Boulder Sundance Film Festival with an unforgettable celebration of film music—featuring the iconic scores you already know and love alongside captivating new discoveries you’re sure to fall for. Spend an evening with t...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/faculty-tuesdays-songs-and-sounds-of-the-silver-screen",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -6749,6 +6794,30 @@
           ]
         },
         {
+          "id": "dfa825b64bd3",
+          "title": "CU SoundWorks Songwriter's Concert: Spring 2027",
+          "start": "2027-02-28T19:30:00-07:00",
+          "end": "2027-02-28T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027",
+          "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "77301b3bee7e",
           "title": "Takács Quartet: Feb./March 2027",
           "start": "2027-03-01T19:30:00-07:00",
@@ -7182,6 +7251,30 @@
               "name": "cu-boulder-events",
               "url": "https://calendar.colorado.edu/event/cu-boulder-soundworks-third-spring-2027-concert",
               "fetchedAt": "2026-12-08T07:13:29Z"
+            }
+          ]
+        },
+        {
+          "id": "c2fd33b32e7c",
+          "title": "Electronic Music Ensemble: Spring 2027 Concert",
+          "start": "2027-03-25T19:30:00-06:00",
+          "end": "2027-03-25T20:30:00-06:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/electronic-music-ensemble-spring-2027-concert",
+          "description": "The Electronic Music Ensemble brings technology and musical improvisation together to create innovative listening experiences. Equipped with laptops, hemispherical speakers and a variety of control devices, performers create music using everything from traditional instruments and MIDI controllers...",
+          "sources": [
+            {
+              "name": "cu-boulder-events",
+              "url": "https://calendar.colorado.edu/event/electronic-music-ensemble-spring-2027-concert",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -8325,7 +8418,7 @@
           ],
           "size": "M",
           "url": "https://calendar.colorado.edu/event/cu-at-boettcher-cu-boulder-symphony-orchestra-and-choirs",
-          "description": "Celebrate the conclusion of a year of music making with the CU Boulder College of Music at Boettcher. Top student ensembles travel to Boettcher Concert Hall at the Denver Performing Arts Complex for a showcase concert featuring grand works heard best in the iconic, longtime home of the Colorado S...",
+          "description": "Celebrate another great year of music making as the CU Boulder College of Music takes the stage at Denver’s iconic Boettcher Concert Hall! The CU Symphony Orchestra and CU Choirs present a spectacular showcase featuring Berlioz’s Symphonie Fantastique and Florence Price’s Abraham Lincoln Walks at...",
           "sources": [
             {
               "name": "cu-boulder-events",
@@ -9918,7 +10011,7 @@
       ]
     },
     "cu-presents": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "535801b7b94d",
@@ -10173,6 +10266,50 @@
               "name": "cu-presents",
               "url": "https://calendar.colorado.edu/event/faculty-tuesdays-dan-silver-clarinet",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "f109b968b24e",
+          "title": "Roser Piano and Keyboard Alum Series: Cultural Identity, Belonging and Rediscovery Featuring Piano Selections by Tan Dun and Chen Yi",
+          "start": "2027-01-15T19:30:00-07:00",
+          "end": "2027-01-15T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-cultural-identity-belonging-and-rediscovery-featuring-piano-selections-by-tan-dun-and-chen-yi",
+          "description": "Dr. Lucy Tan returns to CU Boulder as part of the Roser Piano + Keyboard Alum Series to present a lecture recital on cultural identity and piano works by Chinese composers Tan Dun and Chen Yi. For complete information visit cupresents.org.",
+          "sources": [
+            {
+              "name": "cu-presents",
+              "url": "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-cultural-identity-belonging-and-rediscovery-featuring-piano-selections-by-tan-dun-and-chen-yi",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "80fbb1504afd",
+          "title": "Faculty Tuesdays: Songs and Sounds of the Silver Screen",
+          "start": "2027-01-19T19:30:00-07:00",
+          "end": "2027-01-19T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "performing-arts",
+          "tags": [],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/faculty-tuesdays-songs-and-sounds-of-the-silver-screen",
+          "description": "Lights, Camera, Music! The CU Boulder College of Music welcomes the inaugural Boulder Sundance Film Festival with an unforgettable celebration of film music—featuring the iconic scores you already know and love alongside captivating new discoveries you’re sure to fall for. Spend an evening with t...",
+          "sources": [
+            {
+              "name": "cu-presents",
+              "url": "https://calendar.colorado.edu/event/faculty-tuesdays-songs-and-sounds-of-the-silver-screen",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -11400,6 +11537,30 @@
           ]
         },
         {
+          "id": "dfa825b64bd3",
+          "title": "CU SoundWorks Songwriter's Concert: Spring 2027",
+          "start": "2027-02-28T19:30:00-07:00",
+          "end": "2027-02-28T20:30:00-07:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027",
+          "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
+          "sources": [
+            {
+              "name": "cu-presents",
+              "url": "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
           "id": "77301b3bee7e",
           "title": "Takács Quartet: Feb./March 2027",
           "start": "2027-03-01T19:30:00-07:00",
@@ -11763,6 +11924,30 @@
               "name": "cu-presents",
               "url": "https://calendar.colorado.edu/event/cu-boulder-soundworks-third-spring-2027-concert",
               "fetchedAt": "2026-11-13T18:03:35Z"
+            }
+          ]
+        },
+        {
+          "id": "c2fd33b32e7c",
+          "title": "Electronic Music Ensemble: Spring 2027 Concert",
+          "start": "2027-03-25T19:30:00-06:00",
+          "end": "2027-03-25T20:30:00-06:00",
+          "allDay": false,
+          "venue": "Imig Music",
+          "venueKey": "imig-music",
+          "city": "Boulder",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://calendar.colorado.edu/event/electronic-music-ensemble-spring-2027-concert",
+          "description": "The Electronic Music Ensemble brings technology and musical improvisation together to create innovative listening experiences. Equipped with laptops, hemispherical speakers and a variety of control devices, performers create music using everything from traditional instruments and MIDI controllers...",
+          "sources": [
+            {
+              "name": "cu-presents",
+              "url": "https://calendar.colorado.edu/event/electronic-music-ensemble-spring-2027-concert",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -14190,98 +14375,8 @@
       ]
     },
     "dairy-arts-center": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
-        {
-          "id": "a5f3e0fcd0e5",
-          "title": "Nova ’78 | Dec 29 – Jan 3",
-          "start": "2026-12-31T17:00:00-07:00",
-          "end": "2026-12-31T18:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-31/",
-          "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2026-12-31/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "3569f5337836",
-          "title": "Boulder Ensemble Theatre Company (BETC): New Year’s Eve Spectacular",
-          "start": "2026-12-31T19:00:00-07:00",
-          "end": "2026-12-31T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Gordon Gamm Theater",
-          "venueKey": "gordon-gamm-theater",
-          "city": "Boulder",
-          "category": "holiday-seasonal",
-          "tags": [
-            "new-years"
-          ],
-          "size": "L",
-          "costTier": "$$",
-          "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
-          "description": "TICKETS Join our New Year’s Eve tradition! Chat over drinks then laugh to the novel, nifty, 1940s-era improv comedy of The King Penny Radio Show – directed by Libby Zambrano and Matt Zambrano. We’ll toast 2027 at 9pm (Nova Scotia time!) then kick up our heels to the music of the Dave Fulker Band!",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-new-years-eve-spectacular/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
-        {
-          "id": "9fae9712449c",
-          "title": "On a String | Dec 29 – Jan 3",
-          "start": "2026-12-31T19:00:00-07:00",
-          "end": "2026-12-31T20:30:00-07:00",
-          "allDay": false,
-          "venue": "Boedecker Theater",
-          "venueKey": "boedecker-theater",
-          "city": "Boulder",
-          "category": "arts-culture",
-          "tags": [
-            "film"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-31/",
-          "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
-          "location": {
-            "lat": 40.0193115,
-            "lon": -105.261067,
-            "address": "Walnut Street, Boulder, CO 80302"
-          },
-          "sources": [
-            {
-              "name": "dairy-arts-center",
-              "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2026-12-31/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "eeca8d34a56c",
           "title": "Boulder Magic Show: New Year Celebration | Jan. 1, 2PM & 7PM",
@@ -19084,11 +19179,40 @@
               "fetchedAt": "2026-12-04T07:13:55Z"
             }
           ]
+        },
+        {
+          "id": "371e36a6edef",
+          "title": "Cinema Youth Advisory Board: Movie Monday & Meeting",
+          "start": "2029-01-01T19:00:00-07:00",
+          "end": "2029-01-01T21:30:00-07:00",
+          "allDay": false,
+          "venue": "Boedecker Theater",
+          "venueKey": "boedecker-theater",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [
+            "film"
+          ],
+          "size": "S",
+          "url": "https://thedairy.org/event/cinema-youth-advisory-board-movie-monday/2029-01-01/",
+          "description": "🍿 Movie Monday & Meeting A free movie night, the first Monday of most months, chosen by the Dairy Arts Center’s Cinema Youth Advisory Board! Each month, young movie lovers ages 14–24 are invited to join us for a film selected by the Youth Advisory Board, followed by a casual post-film discussion...",
+          "location": {
+            "lat": 40.0193115,
+            "lon": -105.261067,
+            "address": "Walnut Street, Boulder, CO 80302"
+          },
+          "sources": [
+            {
+              "name": "dairy-arts-center",
+              "url": "https://thedairy.org/event/cinema-youth-advisory-board-movie-monday/2029-01-01/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "erie-community-library": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "425d84db022d",
@@ -20139,11 +20263,11 @@
       ]
     },
     "historic-boulder": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "kbco-calendar": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "5b6d71a4adaf",
@@ -20194,7 +20318,7 @@
       ]
     },
     "lafayette-public-library": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "0f2c8c231bb0",
@@ -21395,8 +21519,8 @@
           ]
         },
         {
-          "id": "673ada65c467",
-          "title": "Makerspace Closed Dec. 21-Jan. 1",
+          "id": "e760c80c5ccc",
+          "title": "Makerspace Closed Dec. 21-Jan. 3",
           "start": "2026-12-21",
           "allDay": true,
           "venue": "Lafayette Public Library",
@@ -21406,12 +21530,12 @@
           "tags": [],
           "size": "S",
           "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerspaceClosureDec2026",
-          "description": "The Studio 775 Makerspace is closed for scheduled downtime and maintenance. Makerspace drop-in hours resume starting Tuesday, Jan. 2. Visit the Makerspace online at https://lafayetteco.gov/Makerspace to learn about the equipment we have, programs we offer, and tools available for making designs.",
+          "description": "The Studio 775 Makerspace is closed for scheduled downtime and maintenance. Makerspace drop-in hours resume starting Tuesday, Jan. 5. Visit the Makerspace online at https://lafayetteco.gov/Makerspace to learn about the equipment we have, programs we offer, and tools available for making designs.",
           "sources": [
             {
               "name": "lafayette-public-library",
               "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerspaceClosureDec2026",
-              "fetchedAt": "2026-11-13T18:03:35Z"
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -31306,7 +31430,7 @@
       ]
     },
     "longmont-public-media": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "a851b3262196",
@@ -31515,19 +31639,19 @@
       ]
     },
     "meetup-40ish-childfree-meet-up": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-ai-for-small-business-boulder-denver": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-analyze-boulder": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-bdnewtech": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "341a3165ce76",
@@ -31684,7 +31808,7 @@
       ]
     },
     "meetup-beerandcameras": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-bniintegrity": {
@@ -31692,23 +31816,23 @@
       "events": []
     },
     "meetup-boulder-20s-30s-hiking-travel-local-activities": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-birds-and-brew": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-board-games": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-board-games-galore": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-bookaholics": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "aab84ad59deb",
@@ -31823,11 +31947,11 @@
       ]
     },
     "meetup-boulder-county-fun-with-french": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-dance": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "0316f97c5396",
@@ -32078,11 +32202,11 @@
       ]
     },
     "meetup-boulder-experiments-in-art-and-technology": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-hiking-and-yoga-networking-group": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "9c86b6845aec",
@@ -32171,27 +32295,27 @@
       ]
     },
     "meetup-boulder-independent-film-club": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-mountain-bikers": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-photo-center": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-rock-climbing-meetup-group": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-shambhala-center": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulder-tech-connect": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "79ce9e914418",
@@ -32221,7 +32345,7 @@
       ]
     },
     "meetup-boulder-wilderness-hiking": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "b8c333645f19",
@@ -32245,6 +32369,29 @@
               "name": "meetup-boulder-wilderness-hiking",
               "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317842253/",
               "fetchedAt": "2026-12-16T07:12:42Z"
+            }
+          ]
+        },
+        {
+          "id": "16d5299c77d3",
+          "title": "North Shore Trail - Button Rock Preserve, Lyons",
+          "start": "2027-01-06T09:30:00-07:00",
+          "end": "2027-01-06T13:30:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Wilderness Hiking",
+          "venueKey": "boulder-wilderness-hiking",
+          "city": "Boulder",
+          "category": "outdoors-recreation",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/318036556/",
+          "description": "North Shore Trail is a quiet 7.6-mile out-and-back hike that follows the shoreline of Ralph Price Reservoir. To reach the trail, park at the Button Rock trailhead, and follow the main roadway to a prominent intersection near the second vault toilet. Proceed right and climb a steep hill next to th...",
+          "sources": [
+            {
+              "name": "meetup-boulder-wilderness-hiking",
+              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/318036556/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         },
@@ -32446,62 +32593,12 @@
               "fetchedAt": "2026-12-30T07:00:22Z"
             }
           ]
-        },
-        {
-          "id": "e04448025c62",
-          "title": "Weekly In-town:Sage and Eagle Trail Lollipop",
-          "start": "2027-01-26T13:00:00-07:00",
-          "end": "2027-01-26T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Eagle Trailhead",
-          "venueKey": "eagle-trailhead",
-          "city": "Boulder",
-          "category": "outdoors-recreation",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977912/",
-          "description": "Let's keep our weekly trend going! 4.5 (a quick climb up for heart rate) easy country miles, rolling fields, ponds, views, horses. This time we will add an extra mile, wind depending. Check day of, in case of cold weather. 2.25 mph pace, and 100 ft elevation, watch out! Parking is just past Bould...",
-          "location": {
-            "address": "51st St, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-wilderness-hiking",
-              "url": "https://www.meetup.com/boulder-wilderness-hiking/events/317977912/",
-              "fetchedAt": "2026-12-31T07:00:21Z"
-            }
-          ]
         }
       ]
     },
     "meetup-boulder-writers-alliance-meetup": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
-        {
-          "id": "addb563c93e4",
-          "title": "Children's Fiction Group",
-          "start": "2026-12-31T09:00:00-07:00",
-          "end": "2026-12-31T12:00:00-07:00",
-          "allDay": false,
-          "venue": "The District",
-          "venueKey": "the-district",
-          "city": "Lafayette",
-          "category": "arts-culture",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317790209/",
-          "description": "If you're writing anything from board books to middle grade books (ages 0-12), join us every other Thursday, 9 AM to 12 noon at Lafayette's The District at 400 W. South Boulder Rd. Together we'll work on our writing projects, share resources, and provide feedback and support, etc.. Around the mid...",
-          "location": {
-            "address": "400 W South Boulder Rd, Lafayette, CO 80026, USA, Lafayette, CO, Lafayette, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-boulder-writers-alliance-meetup",
-              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317790209/",
-              "fetchedAt": "2026-12-14T07:25:48Z"
-            }
-          ]
-        },
         {
           "id": "fde2699e1c62",
           "title": "Writers Who Read: Transcription - Ben Lerner",
@@ -32701,19 +32798,44 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
+        },
+        {
+          "id": "65d3669d5e09",
+          "title": "Creative Writer's Critique Group",
+          "start": "2027-01-20T10:00:00-07:00",
+          "end": "2027-01-20T12:00:00-07:00",
+          "allDay": false,
+          "venue": "Boulder Public Library",
+          "venueKey": "boulder-public-library",
+          "city": "Boulder",
+          "category": "arts-culture",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
+          "description": "Calling all creative writers! The BWA Writing Critique Group is here to for you! Everyone has a story inside them; we’ll help you find your voice and help you keep going. Our participants range from novices to published authors. Participation is open to anyone working on a creative piece -- wheth...",
+          "location": {
+            "address": "1001 Arapahoe Ave, Boulder, CO, Boulder, CO"
+          },
+          "sources": [
+            {
+              "name": "meetup-boulder-writers-alliance-meetup",
+              "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boulder-writers-directors-filmmaking-photographers-show": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulderpython": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulderramblers": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -32767,7 +32889,7 @@
       ]
     },
     "meetup-boulderstartups": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "fc4111174a62",
@@ -32892,15 +33014,15 @@
       ]
     },
     "meetup-bouldertoddlerparents": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulderveganfamilies": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-boulderwalks": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "c92f39c7f41b",
@@ -32954,19 +33076,19 @@
       ]
     },
     "meetup-boulderwine": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-bvgt-family-activities": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-camerasandbeersboulder-thephotoshow": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-improvbouldermeetup": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "278fea9e3542",
@@ -33078,11 +33200,11 @@
       ]
     },
     "meetup-longmont-game-night-society": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-longmont-walks": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "e33089f60e14",
@@ -33353,11 +33475,11 @@
       ]
     },
     "meetup-meetup-group-rebelbookclub": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-nocomustachians": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "85bbf16e6d17",
@@ -33437,7 +33559,7 @@
       ]
     },
     "meetup-northern-burbs-active-adults": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "cec9ba900fa9",
@@ -33498,11 +33620,11 @@
       ]
     },
     "meetup-pugs-of-colorado": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-rmaiig": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "92d600f7535d",
@@ -33532,7 +33654,7 @@
       ]
     },
     "meetup-silent-book-club-lafayette": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "d8c7208a8b30",
@@ -33564,35 +33686,8 @@
       ]
     },
     "meetup-solidstatedepot": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
-        {
-          "id": "30f33f8343c1",
-          "title": "Makerspace Open House and Tours",
-          "start": "2026-12-31T17:00:00-07:00",
-          "end": "2026-12-31T18:00:00-07:00",
-          "allDay": false,
-          "venue": "5765 Arapahoe Ave unit b",
-          "venueKey": "5765-arapahoe-ave-unit-b",
-          "city": "Boulder",
-          "category": "community-civic",
-          "tags": [
-            "public-meeting"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/solidstatedepot/events/317795144/",
-          "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
-          "location": {
-            "address": "5765 Arapahoe Ave unit b, Boulder, CO, Boulder, CO"
-          },
-          "sources": [
-            {
-              "name": "meetup-solidstatedepot",
-              "url": "https://www.meetup.com/solidstatedepot/events/317795144/",
-              "fetchedAt": "2026-11-13T18:03:35Z"
-            }
-          ]
-        },
         {
           "id": "e4dbac7d8102",
           "title": "Wood CNC Router Training: Learn to ShopBot!",
@@ -33831,45 +33926,46 @@
               "fetchedAt": "2026-12-25T07:00:23Z"
             }
           ]
-        }
-      ]
-    },
-    "meetup-st-vrain-chain-gang": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
-      "events": [
+        },
         {
-          "id": "234ee063ea4f",
-          "title": "SVCG Thursday Night Gravel Ride at Fritz ***Start time is 2:30/58°***",
-          "start": "2026-12-31T14:30:00-07:00",
-          "end": "2026-12-31T16:30:00-07:00",
+          "id": "c96e2a083dc5",
+          "title": "Makerspace Open House and Tours",
+          "start": "2027-02-18T17:00:00-07:00",
+          "end": "2027-02-18T18:00:00-07:00",
           "allDay": false,
-          "venue": "Fritz Family Brewers",
-          "venueKey": "fritz-family-brewers",
-          "city": "Niwot",
-          "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://www.meetup.com/st-vrain-chain-gang/events/318015447/",
-          "description": "WEEKLY RIDE ON THURSDAY NIGHTS FOR THE SVCG FAITHFUL! - Spin Until Next Summer (SUNS) ****Start time is 2:30 p.m ****Start location is Fritz Family Brewery * ****THIS WEEK'S RIDE IS GRAVEL RIDE!* \"A/B\" Group Ride 20.1 miles 941 ft [B Ride shortened route](https://ridewithgps.com/routes/54682866)...",
+          "venue": "5765 Arapahoe Ave unit b",
+          "venueKey": "5765-arapahoe-ave-unit-b",
+          "city": "Boulder",
+          "category": "community-civic",
+          "tags": [
+            "public-meeting"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykcdbxb/",
+          "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
           "location": {
-            "address": "6778 N 79th Street, Niwot, CO, Niwot, CO"
+            "address": "5765 Arapahoe Ave unit b, Boulder, CO, Boulder, CO"
           },
           "sources": [
             {
-              "name": "meetup-st-vrain-chain-gang",
-              "url": "https://www.meetup.com/st-vrain-chain-gang/events/318015447/",
-              "fetchedAt": "2026-12-31T07:00:21Z"
+              "name": "meetup-solidstatedepot",
+              "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykcdbxb/",
+              "fetchedAt": "2027-01-01T07:00:21Z"
             }
           ]
         }
       ]
     },
+    "meetup-st-vrain-chain-gang": {
+      "fetchedAt": "2027-01-01T07:00:21Z",
+      "events": []
+    },
     "meetup-startup-longmont": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "meetup-women-in-ai-colorado": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "916c9dd85d3b",
@@ -33900,7 +33996,7 @@
       ]
     },
     "meetup-womens-open-jam-at-dog-house-music-studios": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "ea63a205914e",
@@ -33953,7 +34049,7 @@
       ]
     },
     "museum-of-boulder": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "685bce5558a2",
@@ -33983,7 +34079,7 @@
       ]
     },
     "nederland-community-library": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": [
         {
           "id": "848b0bd504fd",
@@ -38758,15 +38854,149 @@
       ]
     },
     "town-of-erie": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
-      "events": []
+      "fetchedAt": "2027-01-01T07:00:21Z",
+      "events": [
+        {
+          "id": "4ab91a93d3c6",
+          "title": "Themed Skate Night at Erie Ice Rink",
+          "start": "2027-01-09T17:00:00-07:00",
+          "end": "2027-01-09T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Erie Ice Rink",
+          "venueKey": "erie-ice-rink",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5533",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5533",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "8f1a50c59557",
+          "title": "Council & Town Manager Welcome Reception",
+          "start": "2027-01-12T18:45:00-07:00",
+          "end": "2027-01-12T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Town Hall",
+          "venueKey": "town-hall",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5737",
+          "description": "Join the Town in welcoming three new Council Members and the new Town Manager with a reception at Town Hall.",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5737",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "5aa02e130179",
+          "title": "Boundless: Art in the Round Community Engagement Event",
+          "start": "2027-01-18T12:00:00-07:00",
+          "end": "2027-01-18T15:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Center",
+          "venueKey": "erie-community-center",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [
+            "family-friendly"
+          ],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5703",
+          "description": "Meet the artist behind Erie's upcoming roundabout sculpture project, learn about the inspiration for the artwork, and get creative with a family-friendly craft.",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5703",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "f0da0e454d9a",
+          "title": "Dinner and Concert with Whiskey Sky",
+          "start": "2027-01-22T18:00:00-07:00",
+          "end": "2027-01-22T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Community Center",
+          "venueKey": "erie-community-center",
+          "city": "Erie",
+          "category": "music",
+          "tags": [
+            "concert"
+          ],
+          "size": "M",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5634",
+          "description": "Whiskey Sky brings decades of experience, powerhouse vocals, 40+ years of guitar expertise, and a rock-solid rhythm section. From Stevie Wonder and Fleetwood Mac to CCR, Janis Joplin, Pat Benatar — the songs you know and love.",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5634",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "e3087dacd0e2",
+          "title": "Sponsor Skate at Erie Ice Rink",
+          "start": "2027-01-23T11:00:00-07:00",
+          "end": "2027-01-23T13:00:00-07:00",
+          "allDay": false,
+          "venue": "Erie Ice Rink",
+          "venueKey": "erie-ice-rink",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5531",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5531",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        },
+        {
+          "id": "6ea1ed02fd3d",
+          "title": "Themed Skate Night at Erie Ice Rink",
+          "start": "2027-01-23T17:00:00-07:00",
+          "end": "2027-01-23T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Erie Ice Rink",
+          "venueKey": "erie-ice-rink",
+          "city": "Erie",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.erieco.gov/Calendar.aspx?EID=5534",
+          "sources": [
+            {
+              "name": "town-of-erie",
+              "url": "https://www.erieco.gov/Calendar.aspx?EID=5534",
+              "fetchedAt": "2027-01-01T07:00:21Z"
+            }
+          ]
+        }
+      ]
     },
     "town-of-lyons": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     },
     "upslope-brewing": {
-      "fetchedAt": "2026-12-31T07:00:21Z",
+      "fetchedAt": "2027-01-01T07:00:21Z",
       "events": []
     }
   }
