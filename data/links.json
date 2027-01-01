@@ -3,13 +3,13 @@
     "https://bouldercounty.gov/event/4-h-open-house-2/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/4-h-spring-carnival/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/7th-annual-knight-riders-charity-car-show-hosted-by-knights-of-columbus-council-1313/": {
@@ -136,12 +136,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-26T07:04:27Z",
-      "failures": 0
-    },
-    "https://bouldercounty.gov/event/boulder-county-commissioners-monthly-public-comment-hybrid-4-2/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/boulder-county-farmers-market-winter-market-4/": {
@@ -477,7 +471,7 @@
     "https://bouldercounty.gov/event/longmont-quilt-guild-20th-annual-quilt-show/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/mile-hi-golden-retriever-club-agility-trials-2/": {
@@ -675,7 +669,7 @@
     "https://bouldercounty.gov/event/retromania/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/roller-derby-bouts-2/": {
@@ -693,7 +687,7 @@
     "https://bouldercounty.gov/event/super-duper-garage-sale-antiques-vintage-sale/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://bouldercounty.gov/event/the-wonder-of-winter-2/": {
@@ -885,25 +879,25 @@
     "https://calendar.colorado.edu/event/classical-guitar-summer-festival-summer-2027-performance-i": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/classical-guitar-summer-festival-summer-2027-performance-ii": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/classical-guitar-summer-festival-summer-2027-performance-iii": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/classical-guitar-summer-festival-summer-2027-performance-iv": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/climate-change-in-our-backyard-1636": {
@@ -1062,6 +1056,12 @@
       "checkedAt": "2026-12-31T07:04:17Z",
       "failures": 0
     },
+    "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
     "https://calendar.colorado.edu/event/destroy": {
       "verdict": "ok",
       "status": 200,
@@ -1084,6 +1084,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-31T07:04:17Z",
+      "failures": 0
+    },
+    "https://calendar.colorado.edu/event/electronic-music-ensemble-spring-2027-concert": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/faculty-tuesdays-andrew-cooperstock-piano": {
@@ -1120,6 +1126,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-29T07:04:35Z",
+      "failures": 0
+    },
+    "https://calendar.colorado.edu/event/faculty-tuesdays-songs-and-sounds-of-the-silver-screen": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/faculty-tuesdays-tres-intime-a-night-of-jazz-and-cabaret": {
@@ -1197,7 +1209,7 @@
     "https://calendar.colorado.edu/event/graduate-woodwind-quintet-in-residence-spring-2026-recital": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/grateful-dead-on-the-dome-liquid-sky-show": {
@@ -1251,7 +1263,7 @@
     "https://calendar.colorado.edu/event/guest-artist-recital-sergei-glavatskih-piano": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/guest-artist-recital-sergei-nakariakov-trumpet-and-maria-meerovitch-piano": {
@@ -1335,7 +1347,7 @@
     "https://calendar.colorado.edu/event/latine-royale-watch-party-sp27": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/mother": {
@@ -1371,7 +1383,7 @@
     "https://calendar.colorado.edu/event/persevering-legacy-spring-2027-concert": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/pippin": {
@@ -1384,6 +1396,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-31T07:04:17Z",
+      "failures": 0
+    },
+    "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-cultural-identity-belonging-and-rediscovery-featuring-piano-selections-by-tan-dun-and-chen-yi": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://calendar.colorado.edu/event/roser-piano-and-keyboard-alum-series-spring-2027-concert": {
@@ -1635,7 +1653,7 @@
     "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsJan-May2027": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/CoffeeConversationsSept-Dec": {
@@ -1677,7 +1695,7 @@
     "https://lafayettepubliclibrary.libcal.com/calendar/main/ConvosinSpanishJun-Jul2027": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/DandelionFlipAnimation": {
@@ -1737,7 +1755,7 @@
     "https://lafayettepubliclibrary.libcal.com/calendar/main/FIbookgroup2027": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/GED2026_AprilDec": {
@@ -1809,7 +1827,7 @@
     "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInThursJun-Aug2027": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJanMay2027": {
@@ -2121,7 +2139,7 @@
     "https://lafayettepubliclibrary.libcal.com/event/17303966": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/event/17304164": {
@@ -2151,7 +2169,7 @@
     "https://lafayettepubliclibrary.libcal.com/event/17304170": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://lafayettepubliclibrary.libcal.com/event/17304171": {
@@ -2190,6 +2208,12 @@
       "checkedAt": "2026-12-15T07:21:56Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/all-ages-stay-play-friday/2027-01-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2026-12-21/": {
       "verdict": "ok",
       "status": 200,
@@ -2205,7 +2229,7 @@
     "https://longmontcolorado.gov/event/all-ages-stay-play-monday/2027-01-04/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/all-ages-storytime-friday/2026-12-04/": {
@@ -2310,12 +2334,6 @@
       "checkedAt": "2026-12-20T07:15:34Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/art-sip-watercolor-citrus-still-life/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/art-sip-winter-solstice-paper-garland/": {
       "verdict": "ok",
       "status": 200,
@@ -2409,7 +2427,7 @@
     "https://longmontcolorado.gov/event/bilingual-storytime/2027-01-04/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/boulder-international-film-festival-short-films-ii/": {
@@ -2514,12 +2532,6 @@
       "checkedAt": "2026-12-10T07:20:31Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/discovery-days-music-movement-4/2026-12-01/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/discovery-days-music-movement-4/2026-12-08/": {
       "verdict": "ok",
       "status": 200,
@@ -2530,6 +2542,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-10T07:20:31Z",
+      "failures": 0
+    },
+    "https://longmontcolorado.gov/event/drop-in-jigsaw-puzzle-group/2027-01-08/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/drop-in-writers-group-3/2026-12-07/": {
@@ -2634,6 +2652,12 @@
       "checkedAt": "2026-12-02T07:26:50Z",
       "failures": 0
     },
+    "https://longmontcolorado.gov/event/free-document-shredding-event/2027-01-02/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
     "https://longmontcolorado.gov/event/friday-afternoon-concert-boulder-philharmonic-winter-winderland/": {
       "verdict": "ok",
       "status": 200,
@@ -2700,12 +2724,6 @@
       "checkedAt": "2026-12-27T07:03:32Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/holiday-open-house-at-callahan-house/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/holiday-toy-making-ice-skating-show/": {
       "verdict": "ok",
       "status": 200,
@@ -2757,7 +2775,7 @@
     "https://longmontcolorado.gov/event/last-day-of-winter-bingo-for-kids-and-teens/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/longmont-lights-holiday-parade-2/": {
@@ -2782,12 +2800,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-12T07:17:51Z",
-      "failures": 0
-    },
-    "https://longmontcolorado.gov/event/make-it-better/2026-12-03/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/make-it-better/2026-12-10/": {
@@ -2818,12 +2830,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-10T07:20:31Z",
-      "failures": 0
-    },
-    "https://longmontcolorado.gov/event/navigators-4/2026-12-03/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/navigators-4/2026-12-07/": {
@@ -2988,22 +2994,10 @@
       "checkedAt": "2026-12-31T07:04:17Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/steam-labs-science-program-glow-paint/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/teen-anime-club-11/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-30T07:04:15Z",
-      "failures": 0
-    },
-    "https://longmontcolorado.gov/event/teen-craft-create-club-5/2026-12-01/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/teen-craft-create-club-5/2026-12-08/": {
@@ -3054,12 +3048,6 @@
       "checkedAt": "2026-12-03T07:26:51Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2026-12-03/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/the-great-ideas-reading-and-discussion-group-19/2026-12-17/": {
       "verdict": "ok",
       "status": 200,
@@ -3076,12 +3064,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T07:15:20Z",
-      "failures": 0
-    },
-    "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-01/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/toddler-stay-play-22/2026-12-08/": {
@@ -3114,12 +3096,6 @@
       "checkedAt": "2026-12-29T07:04:35Z",
       "failures": 0
     },
-    "https://longmontcolorado.gov/event/toddler-storytime/2026-12-01/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://longmontcolorado.gov/event/toddler-storytime/2026-12-08/": {
       "verdict": "ok",
       "status": 200,
@@ -3148,12 +3124,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-28T07:03:46Z",
-      "failures": 0
-    },
-    "https://longmontcolorado.gov/event/tween-club-12/2026-12-03/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontcolorado.gov/event/tween-club-12/2026-12-17/": {
@@ -3214,12 +3184,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-27T07:03:32Z",
-      "failures": 0
-    },
-    "https://longmontpublicmedia.org/events/goddess-gala/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/": {
@@ -3306,12 +3270,6 @@
       "checkedAt": "2026-12-26T07:04:27Z",
       "failures": 0
     },
-    "https://member.superiorchamber.com/events/details/money-education-craft-chocolate-tasting-12-02-2026-16850": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://member.superiorchamber.com/events/details/small-business-ai-academy-16831": {
       "verdict": "blocked",
       "status": 403,
@@ -3382,12 +3340,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T07:15:20Z",
-      "failures": 0
-    },
-    "https://museumofboulder.org/events/natural-highs-winter-craft-market-3/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
       "failures": 0
     },
     "https://museumofboulder.org/events/valmont-hidden-in-plain-sight-panel-discussion/": {
@@ -4131,7 +4083,7 @@
     "https://nederland.libcal.com/event/18000816": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://nederland.libcal.com/event/18000817": {
@@ -4314,6 +4266,12 @@
       "checkedAt": "2026-12-26T07:04:27Z",
       "failures": 0
     },
+    "https://nederland.libcal.com/event/18000849": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
     "https://nederland.libcal.com/event/18000967": {
       "verdict": "ok",
       "status": 200,
@@ -4407,7 +4365,7 @@
     "https://nederland.libcal.com/event/18273668": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://nederland.libcal.com/event/18317431": {
@@ -4689,7 +4647,7 @@
     "https://thedairy.org/event/boulder-ballet-presents-vital-may-14-16-2027/2027-05-14/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://thedairy.org/event/boulder-ballet-presents-vital-may-14-16-2027/2027-05-15/1/": {
@@ -5055,13 +5013,13 @@
     "https://thedairy.org/event/classics-with-jeffrey-kash-an-american-in-paris/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://thedairy.org/event/classics-with-jeffrey-kash-the-umbrellas-of-cherbourg/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://thedairy.org/event/compass-resonance-journey-of-a-thousand-pipes-featuring-christopher-holman/": {
@@ -5235,7 +5193,7 @@
     "https://thedairy.org/event/havana-nights-new-years-do-over/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://thedairy.org/event/high-ground/2027-02-17/": {
@@ -5475,7 +5433,7 @@
     "https://thedairy.org/event/move-by-morelli-the-club-showcase/2027-01-10/1/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://thedairy.org/event/music-at-the-dairy-presents-alash/": {
@@ -5976,16 +5934,10 @@
       "checkedAt": "2026-12-13T07:17:04Z",
       "failures": 0
     },
-    "https://townoflyons.com/Calendar.aspx?EID=6738": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://www.chautauqua.com/event/aron-ralston/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/bluebird/": {
@@ -6009,13 +5961,13 @@
     "https://www.chautauqua.com/event/history-tours/2027-01-25/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/history-tours/2027-01-28/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/hot-chocolate-hikes/2026-12-03/": {
@@ -6057,19 +6009,19 @@
     "https://www.chautauqua.com/event/meadow-loop-hike/2027-01-23/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/meadow-loop-hike/2027-01-29/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/mountains-of-the-moon/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/new-year-qigong-and-yoga/2027-01-01/": {
@@ -6087,7 +6039,7 @@
     "https://www.chautauqua.com/event/rising-appalachia-4/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/swan-lake-reimagined/": {
@@ -6105,7 +6057,7 @@
     "https://www.chautauqua.com/event/the-moth-mainstage-3/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/the-wailin-jennys-2/": {
@@ -6141,7 +6093,7 @@
     "https://www.chautauqua.com/event/wolf-moon-hike/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.chautauqua.com/event/wreath-making-class/": {
@@ -6156,22 +6108,52 @@
       "checkedAt": "2026-12-09T07:19:37Z",
       "failures": 0
     },
-    "https://www.erieco.gov/Calendar.aspx?EID=5484": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://www.erieco.gov/Calendar.aspx?EID=5530": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-17T07:15:35Z",
       "failures": 0
     },
+    "https://www.erieco.gov/Calendar.aspx?EID=5531": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
+    "https://www.erieco.gov/Calendar.aspx?EID=5533": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
+    "https://www.erieco.gov/Calendar.aspx?EID=5534": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
     "https://www.erieco.gov/Calendar.aspx?EID=5552": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-02T07:26:50Z",
+      "failures": 0
+    },
+    "https://www.erieco.gov/Calendar.aspx?EID=5634": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
+    "https://www.erieco.gov/Calendar.aspx?EID=5703": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
+      "failures": 0
+    },
+    "https://www.erieco.gov/Calendar.aspx?EID=5737": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/bdnewtech/events/317731060/": {
@@ -6243,7 +6225,7 @@
     "https://www.meetup.com/boulder-bookaholics/events/317402205/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-bookaholics/events/317511095/": {
@@ -6396,12 +6378,6 @@
       "checkedAt": "2026-12-03T07:26:51Z",
       "failures": 0
     },
-    "https://www.meetup.com/boulder-wilderness-hiking/events/317432615/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-12-01T07:26:56Z",
-      "failures": 0
-    },
     "https://www.meetup.com/boulder-wilderness-hiking/events/317502320/": {
       "verdict": "ok",
       "status": 200,
@@ -6495,7 +6471,7 @@
     "https://www.meetup.com/boulder-wilderness-hiking/events/317948515/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-wilderness-hiking/events/317977665/": {
@@ -6508,6 +6484,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-31T07:04:17Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boulder-wilderness-hiking/events/318036556/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/314635509/": {
@@ -6585,7 +6567,7 @@
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/317619169/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/317658211/": {
@@ -6597,7 +6579,7 @@
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680719/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/boulder-writers-alliance-meetup/events/317680764/": {
@@ -6813,7 +6795,7 @@
     "https://www.meetup.com/improvbouldermeetup/events/317643168/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/improvbouldermeetup/events/317791455/": {
@@ -6897,7 +6879,7 @@
     "https://www.meetup.com/longmont-walks/events/317381904/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/longmont-walks/events/317381906/": {
@@ -6915,7 +6897,7 @@
     "https://www.meetup.com/longmont-walks/events/317381912/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/longmont-walks/events/317381917/": {
@@ -7149,13 +7131,13 @@
     "https://www.meetup.com/solidstatedepot/events/klpdmtykcdbpb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-25T07:03:44Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/solidstatedepot/events/klpdmtykcdbxb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-18T07:17:25Z",
+      "checkedAt": "2027-01-01T07:04:24Z",
       "failures": 0
     },
     "https://www.meetup.com/solidstatedepot/events/lcsxvtykccbjb/": {
