@@ -11982,6 +11982,28 @@
     ]
   },
   {
+    "id": "8bff7df8f05b",
+    "title": "DNDoggos - a TTRPG One-Shot for 3rd-5th Grade",
+    "start": "2026-12-22T15:00:00-07:00",
+    "end": "2026-12-22T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/18010462",
+    "description": "In the graphic novel DnDoggos: Get the Party Started by Scout Underhill, four awesome doggos play an adventure game of storytelling and imagination—fighting monsters and saving the town, while cheering dice rolls and eating plenty of snacks. In this DnDoggos game, you’ll play through one of their...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/18010462",
+        "fetchedAt": "2027-01-02T07:00:30Z"
+      }
+    ]
+  },
+  {
     "id": "140c6d798e0a",
     "title": "Snacks & Antojitos",
     "start": "2026-12-22T16:00:00-07:00",
@@ -12192,6 +12214,28 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/new-york-international-childrens-film-festival-shorts-little-kid-flicks-dec-23-28/2026-12-23/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "5f5305ee773d",
+    "title": "Catch a Kaiju on Canvas",
+    "start": "2026-12-23T16:30:00-07:00",
+    "end": "2026-12-23T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://highplains.libcal.com/event/17870838",
+    "description": "Paint a kaiju inspired by the big screen monster. This program is for ages 9 to 18. Registration required.",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/event/17870838",
+        "fetchedAt": "2027-01-02T07:00:30Z"
       }
     ]
   },
@@ -12716,6 +12760,30 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/boulder-ensemble-theatre-company-betc-the-fair-maid-of-the-west-dec-3-27-2/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "fcdd67c783b8",
+    "title": "Pokemon Hang Out!",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T14:45:00-07:00",
+    "allDay": false,
+    "venue": "Erie Community Library",
+    "venueKey": "erie-community-library",
+    "city": "Erie",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
+    "description": "Kids in elementary school are invited to Pokemon Hang Out. Talk about Pokemon! Trade Cards! Play the game! Meet kids who love Pokemon as much as you do! Note-this is an unstructured event. No guidance will be provided on playing the card game or trading practices. The library will not be responsi...",
+    "sources": [
+      {
+        "name": "erie-community-library",
+        "url": "https://highplains.libcal.com/calendar/hpld/elpokemonhang",
+        "fetchedAt": "2027-01-02T07:00:30Z"
       }
     ]
   },

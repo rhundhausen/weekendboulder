@@ -24,287 +24,6 @@
     ]
   },
   {
-    "id": "8a5bb9c75284",
-    "title": "Community Collections - Register",
-    "start": "2027-01-01",
-    "allDay": true,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/collectionsdisplay2027",
-    "description": "All ages - have a cool collection you would like to show off? Sign up using the Begin Registration button to display it for a month in one of our two display cases upstairs! We encourage kids and teens to sign up, but all are welcome! We have a horizontal and a vertical display case. Please state...",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/collectionsdisplay2027",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "ac84249709af",
-    "title": "Library closed: book drops locked",
-    "start": "2027-01-01",
-    "allDay": true,
-    "venue": "Lafayette Public Library",
-    "venueKey": "lafayette-public-library",
-    "city": "Lafayette",
-    "category": "learning-business",
-    "tags": [
-      "library-program"
-    ],
-    "size": "S",
-    "url": "https://lafayettepubliclibrary.libcal.com/event/15033299",
-    "description": "The Library is closed in recognition of New Year's Day. The book drops will be locked from 8pm on Thursday until 9am on Saturday.",
-    "sources": [
-      {
-        "name": "lafayette-public-library",
-        "url": "https://lafayettepubliclibrary.libcal.com/event/15033299",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "b1c0b61bc38a",
-    "title": "Kick Off the New Year with Qigong and Yoga",
-    "start": "2027-01-01T08:00:00-07:00",
-    "end": "2027-01-01T09:00:00-07:00",
-    "allDay": false,
-    "venue": "Chautauqua Community House",
-    "venueKey": "chautauqua-community-house",
-    "city": "Boulder",
-    "category": "performing-arts",
-    "tags": [],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://www.chautauqua.com/event/new-year-qigong-and-yoga/2027-01-01/",
-    "description": "Join us on New Year’s Day at Chautauqua for an uplifting community class led by Shanti Medina, blending the ancient healing art of Qigong with a gentle, flowing Yoga practice suitable for all levels. Accompanied by live music, this rejuvenating session is designed to inspire and restore. Advance...",
-    "sources": [
-      {
-        "name": "colorado-chautauqua",
-        "url": "https://www.chautauqua.com/event/new-year-qigong-and-yoga/2027-01-01/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "e7661cfc2d69",
-    "title": "Niwot Auction New Years Day Auction",
-    "start": "2027-01-01T08:00:00-07:00",
-    "end": "2027-01-01T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Exhibit Building",
-    "venueKey": "exhibit-building",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/niwot-auction-new-years-day-auction/",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/niwot-auction-new-years-day-auction/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "11d462d044e4",
-    "title": "Mountain Dog Sports NADAC Agility Trial",
-    "start": "2027-01-01T09:00:00-07:00",
-    "end": "2027-01-01T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Indoor Arena",
-    "venueKey": "indoor-arena",
-    "city": "Longmont",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://bouldercounty.gov/event/mountain-dog-sports-nadac-agility-trial-7/",
-    "sources": [
-      {
-        "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/mountain-dog-sports-nadac-agility-trial-7/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "e33089f60e14",
-    "title": "Walk in the New Year with Intention!",
-    "start": "2027-01-01T09:30:00-07:00",
-    "end": "2027-01-01T11:30:00-07:00",
-    "allDay": false,
-    "venue": "Sandstone Soccer Complex",
-    "venueKey": "sandstone-soccer-complex",
-    "city": "Longmont",
-    "category": "outdoors-recreation",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/longmont-walks/events/317581197/",
-    "description": "TYPE: Special Event | PACE: Conversational | TERRAIN: paved and gravel trail | DISTANCE: ~4.0 miles | Join others on an impromptu intention setting and New Year affirmation walk! Why not celebrate the New Year with others through movement? Everyone will get an inspirational quote to reflect over...",
-    "sources": [
-      {
-        "name": "meetup-longmont-walks",
-        "url": "https://www.meetup.com/longmont-walks/events/317581197/",
-        "fetchedAt": "2026-12-02T07:22:43Z"
-      }
-    ]
-  },
-  {
-    "id": "709e50992086",
-    "title": "Pella Crossing Noon Hour Nature Walk",
-    "start": "2027-01-01T12:00:00-07:00",
-    "end": "2027-01-01T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Pella Crossing",
-    "venueKey": "pella-crossing",
-    "city": "Longmont",
-    "category": "outdoors-recreation",
-    "tags": [
-      "hike"
-    ],
-    "size": "S",
-    "url": "https://www.meetup.com/longmont-walks/events/316623523/",
-    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
-    "sources": [
-      {
-        "name": "meetup-longmont-walks",
-        "url": "https://www.meetup.com/longmont-walks/events/316623523/",
-        "fetchedAt": "2026-12-05T07:12:04Z"
-      }
-    ]
-  },
-  {
-    "id": "0316f97c5396",
-    "title": "English Country Dance",
-    "start": "2027-01-01T14:00:00-07:00",
-    "end": "2027-01-01T16:00:00-07:00",
-    "allDay": false,
-    "venue": "The Avalon",
-    "venueKey": "the-avalon",
-    "city": "Boulder",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/boulder-dance/events/317317474/",
-    "description": "Free special New Year’s Day dance, followed by community potluck and contra 6-9pm. Live music: Avourneen Caller: Christa Torrens Ballroom at the Avalon No experience or partner necessary, wear non marking shoes and bring a water bottle. See [CFOOTMAD](https://cfootmad.org/) for full calendar!",
-    "sources": [
-      {
-        "name": "meetup-boulder-dance",
-        "url": "https://www.meetup.com/boulder-dance/events/317317474/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "eeca8d34a56c",
-    "title": "Boulder Magic Show: New Year Celebration | Jan. 1, 2PM & 7PM",
-    "start": "2027-01-01T14:00:00-07:00",
-    "end": "2027-01-01T15:00:00-07:00",
-    "allDay": false,
-    "venue": "Gordon Gamm Theater",
-    "venueKey": "gordon-gamm-theater",
-    "city": "Boulder",
-    "category": "performing-arts",
-    "tags": [
-      "family-friendly",
-      "kids",
-      "magic"
-    ],
-    "size": "M",
-    "costTier": "$$",
-    "url": "https://thedairy.org/event/boulder-magic-show-new-year-celebration-2/2027-01-01/3/",
-    "description": "TICKETS “Beautifully Done!” – Penn & Teller Come to the Dairy Arts Center for this very special FAMILY FRIENDLY event to welcome in the New Year the right way – with an absolutely amazing magic show designed to delight the whole family! Tickets are very limited and expected to sell out, so book n...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/boulder-magic-show-new-year-celebration-2/2027-01-01/3/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "c2cbc712aef2",
-    "title": "On a String | Dec 29 – Jan 3",
-    "start": "2027-01-01T16:30:00-07:00",
-    "end": "2027-01-01T18:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-01/",
-    "description": "TICKETS Isabel (Isabel Hagen) is a young, Juilliard-trained violist still living at home with her parents in the heart of New York City. She’s trying to make a living playing gigs with her friends but when her toxic ex- boyfriend reappears, who also happens to be the Philharmonic’s “newest, hotte...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/on-a-string-dec-29-jan-3/2027-01-01/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "763660a3515b",
-    "title": "Nova ’78 | Dec 29 – Jan 3",
-    "start": "2027-01-01T18:30:00-07:00",
-    "end": "2027-01-01T20:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-01/",
-    "description": "TICKETS NOVA ’78 is an electrifying journey into the heart of 1970s counterculture, built around never-before-seen footage from the legendary Nova Convention. This explosive three-day event in New York City celebrated William S. Burroughs’ return to America after living over twenty years in Latin...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/nova-78-dec-29-jan-3/2027-01-01/",
-        "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "44640c5e81ab",
-    "title": "Friday Night Weird: The Last Anniversary",
-    "start": "2027-01-01T20:30:00-07:00",
-    "end": "2027-01-01T22:00:00-07:00",
-    "allDay": false,
-    "venue": "Boedecker Theater",
-    "venueKey": "boedecker-theater",
-    "city": "Boulder",
-    "category": "arts-culture",
-    "tags": [
-      "film"
-    ],
-    "size": "S",
-    "costTier": "$",
-    "url": "https://thedairy.org/event/friday-night-weird-the-last-anniversary/",
-    "description": "TICKETS From The Butler Brothers, a couple reunites with their wedding party at an abandoned hotel on the eve of the apocalypse, only to confront the mysterious disappearance of their Maid of Honor. Let’s start the year with a pre-apocalyptic ensemble horror! (Brett & Jason Butler, 2025, Canada,...",
-    "sources": [
-      {
-        "name": "dairy-arts-center",
-        "url": "https://thedairy.org/event/friday-night-weird-the-last-anniversary/",
-        "fetchedAt": "2026-12-16T07:12:42Z"
-      }
-    ]
-  },
-  {
     "id": "64c13ea3ab3b",
     "title": "Mountain Dog Sports NADAC Agility Trial",
     "start": "2027-01-02T08:30:00-07:00",
@@ -924,28 +643,6 @@
     ]
   },
   {
-    "id": "a851b3262196",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-04T12:00:00-07:00",
-    "end": "2027-01-04T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
-      }
-    ]
-  },
-  {
     "id": "6950b80b4200",
     "title": "Monday Nederland Writers",
     "start": "2027-01-04T13:00:00-07:00",
@@ -989,29 +686,6 @@
     ]
   },
   {
-    "id": "1860a4c7b651",
-    "title": "Canva 101",
-    "start": "2027-01-04T14:30:00-07:00",
-    "end": "2027-01-04T15:30:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/canva-101/",
-    "description": "About the Class: Want to create eye-catching graphics but don’t know where to start? In Canva for Beginners, you’ll learn the basics of this powerful, free design tool to create professional-looking visuals—no graphic design experience required! In this hands-on class, we’ll cover: ✅ Navigating C...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/canva-101/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
-      }
-    ]
-  },
-  {
     "id": "1e09c82a02d9",
     "title": "Teen Maker Hangout - Drop In",
     "start": "2027-01-04T16:30:00-07:00",
@@ -1030,29 +704,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/TeenMakerHangoutMonJanMay2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "08a184e0afc5",
-    "title": "Audio Studio Orientation",
-    "start": "2027-01-04T18:00:00-07:00",
-    "end": "2027-01-04T19:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-    "description": "New to Longmont Public Media’s Audio Studio? This required orientation is a high-level introduction to the space so you can book and use it confidently. Greg Stone, LPM's audio studio co-captain, will cover what the studio is for, what’s available to members, basic workflow expectations, and the...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/audio-studio-orientation/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -1240,29 +891,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "591c180e456e",
-    "title": "Intro to Davinci Resolve Editing Class",
-    "start": "2027-01-05T12:00:00-07:00",
-    "end": "2027-01-05T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -2892,16 +2520,16 @@
       "symphony"
     ],
     "size": "L",
-    "costTier": "$",
-    "url": "https://calendar.colorado.edu/event/firebird-suite-with-boulder-philharmonic-frequent-flyers",
-    "description": "Experience the soaring sounds of Stravinsky’s Firebird Suite as the Boulder Philharmonic joins forces with Frequent Flyers Aerial Dance for an extraordinary evening of live orchestral music and breathtaking aerial artistry! Led by Music Director Michael Butterman, this spectacular program also fe...",
+    "url": "https://calendar.colorado.edu/event/firebird-suite-with-boulder-philharmonic-frequent-flyers-2749",
+    "description": "Join us for a remarkable collaboration that brings the power of a full symphony orchestra and the artistry of aerial dance together on the Macky stage! Experience the soaring sounds of Stravinsky’s Firebird Suite as the Boulder Philharmonic joins forces with Frequent Flyers Aerial Dance for an ex...",
     "sources": [
       {
         "name": "cu-boulder-events",
-        "url": "https://calendar.colorado.edu/event/firebird-suite-with-boulder-philharmonic-frequent-flyers",
+        "url": "https://calendar.colorado.edu/event/firebird-suite-with-boulder-philharmonic-frequent-flyers-2749",
         "fetchedAt": "2026-12-11T07:15:58Z"
       }
-    ]
+    ],
+    "costTier": "$"
   },
   {
     "id": "fcaaa5533bf3",
@@ -3276,28 +2904,6 @@
         "name": "meetup-boulder-writers-alliance-meetup",
         "url": "https://www.meetup.com/boulder-writers-alliance-meetup/events/317920844/",
         "fetchedAt": "2026-12-18T07:12:55Z"
-      }
-    ]
-  },
-  {
-    "id": "6ce3e10a25c5",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-11T12:00:00-07:00",
-    "end": "2027-01-11T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -4100,29 +3706,6 @@
     ]
   },
   {
-    "id": "6440632b8f19",
-    "title": "Orientation: Intro to Podcasting at Longmont Public Media",
-    "start": "2027-01-14T12:30:00-07:00",
-    "end": "2027-01-14T14:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-    "description": "New to podcasting? This hands-on orientation is your starting point for making great audio and video content at Longmont Public Media. In just 90 minutes, you'll get comfortable in the studio and walk away ready to book your first session. What we'll cover: Studio Setup — Learn how the studio is...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/orientation-podcasting/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
-      }
-    ]
-  },
-  {
     "id": "59f085d1dc49",
     "title": "Updating and Tailoring Your Resume",
     "start": "2027-01-14T13:00:00-07:00",
@@ -4191,6 +3774,28 @@
         "name": "meetup-solidstatedepot",
         "url": "https://www.meetup.com/solidstatedepot/events/317961080/",
         "fetchedAt": "2026-11-24T07:14:12Z"
+      }
+    ]
+  },
+  {
+    "id": "1b400935d054",
+    "title": "Thirsty Thursday at Remi's Cajun Creole Cafe",
+    "start": "2027-01-14T17:30:00-07:00",
+    "end": "2027-01-14T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Remi's Cajun Creole Cafe",
+    "venueKey": "remis-cajun-creole-cafe",
+    "city": "Lafayette",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/northern-burbs-active-adults/events/318048908/",
+    "description": "## The food that makes you stay a little longer. Born from a love of big, honest flavors and the kind of warmth you only find in places that mean it, Remi's brings Louisiana to Lafayette. Bold Cajun-Creole cooking. Walk through that door and something shifts. Pull up a chair. The bayou came to yo...",
+    "sources": [
+      {
+        "name": "meetup-northern-burbs-active-adults",
+        "url": "https://www.meetup.com/northern-burbs-active-adults/events/318048908/",
+        "fetchedAt": "2027-01-02T07:00:30Z"
       }
     ]
   },
@@ -4489,7 +4094,7 @@
     "tags": [],
     "size": "S",
     "url": "https://calendar.colorado.edu/event/go-fish-american-psycho-with-guinevere-turner-in-person",
-    "description": "CU BOULDER’S INTERNATIONAL FILM SERIES (IFS) LAUNCHING INAUGURAL PRE-SUNDANCE KICKOFF: SUNDANCE SUNRISE Presented in part by the Boulder County Film Commission and sponsored by KGNU, join local filmmaker/author Mathew Klickstein and special guest Guinevere Turner for a unique double-feature event...",
+    "description": "CU BOULDER’S INTERNATIONAL FILM SERIES (IFS) LAUNCHING INAUGURAL PRE-SUNDANCE FILM FESTIVAL KICKOFF: SUNDANCE FILM FESTIVAL SUNRISE Presented in part by the Boulder County Film Commission and sponsored by KGNU, join local filmmaker/author Mathew Klickstein and special guest Guinevere Turner for a...",
     "sources": [
       {
         "name": "cu-boulder-events",
@@ -4956,29 +4561,6 @@
     ]
   },
   {
-    "id": "1896899f6951",
-    "title": "Speed Editing in DaVinci Resolve",
-    "start": "2027-01-18T12:00:00-07:00",
-    "end": "2027-01-18T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-    "description": "Want to take your editing skills on DaVinci Resolve to the next level? Join us for this hands-on class and discover how the Blackmagic Speed Editor Keyboard can revolutionize your workflow. Designed specifically for DaVinci Resolve, this powerful tool helps you edit your content faster and more e...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/speed-editing-in-davinci-resolve/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
-      }
-    ]
-  },
-  {
     "id": "5aa02e130179",
     "title": "Boundless: Art in the Round Community Engagement Event",
     "start": "2027-01-18T12:00:00-07:00",
@@ -4999,28 +4581,6 @@
         "name": "town-of-erie",
         "url": "https://www.erieco.gov/Calendar.aspx?EID=5703",
         "fetchedAt": "2027-01-01T07:00:21Z"
-      }
-    ]
-  },
-  {
-    "id": "7584a06ea9f7",
-    "title": "Tour Longmont Public Media",
-    "start": "2027-01-18T12:00:00-07:00",
-    "end": "2027-01-18T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-    "description": "Interested in learning more about Longmont Public Media and what you can do at our facility? Join us for an tour and info session where you’ll get an inside look at the media makerspace, our studios, equipment, and how you can use it for your media needs. Please register below to attend. Can’t ma...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/tour-longmont-public-media/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -5111,29 +4671,6 @@
         "name": "lafayette-public-library",
         "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/babystorytimeJan-May2027",
         "fetchedAt": "2026-11-13T18:03:35Z"
-      }
-    ]
-  },
-  {
-    "id": "5f19f0484bca",
-    "title": "Intro to Davinci Resolve Editing Class",
-    "start": "2027-01-19T12:00:00-07:00",
-    "end": "2027-01-19T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Longmont Public Media",
-    "venueKey": "longmont-public-media",
-    "city": "Longmont",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "costTier": "$$$",
-    "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-    "description": "Learn how to bring your videos to life with DaVinci Resolve! This beginner-friendly class will introduce you to the essential tools and techniques needed to edit your videos using this powerful, free software. Whether you’re a content creator, aspiring filmmaker, or just looking to polish your ho...",
-    "sources": [
-      {
-        "name": "longmont-public-media",
-        "url": "https://longmontpublicmedia.org/events/intro-to-davinci-resolve-editing-class/",
-        "fetchedAt": "2026-12-27T07:00:19Z"
       }
     ]
   },
@@ -5572,12 +5109,12 @@
       "public-meeting"
     ],
     "size": "S",
-    "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbcc/",
+    "url": "https://www.meetup.com/solidstatedepot/events/318050681/",
     "description": "Solid State Depot is a 100% volunteer run makerspace. The best way to find out about our makerspace, get questions answers, or sign-up to become a member is to swing by one of our Open Houses. Every Thursday evening from 5pm - 6pm (officially ends at 6pm, but feel free to swing by later and almos...",
     "sources": [
       {
         "name": "meetup-solidstatedepot",
-        "url": "https://www.meetup.com/solidstatedepot/events/klpdmtykccbcc/",
+        "url": "https://www.meetup.com/solidstatedepot/events/318050681/",
         "fetchedAt": "2026-11-27T07:14:11Z"
       }
     ]
@@ -6818,6 +6355,30 @@
     ]
   },
   {
+    "id": "8f8bb4811d32",
+    "title": "Pella Crossing Noon Hour Nature Walk",
+    "start": "2027-01-29T12:00:00-07:00",
+    "end": "2027-01-29T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Pella Crossing",
+    "venueKey": "pella-crossing",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: crushed gravel trail | DISTANCE 1.8 miles | Fridays at Noon at the Pella Crossing Open Space. With grasses, wildflowers and trees surrounding the wetlands, Pella Crossing areas are biologically diverse both in and out of the water. Need a walking brea...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/317381921/",
+        "fetchedAt": "2027-01-02T07:00:30Z"
+      }
+    ]
+  },
+  {
     "id": "7ad1e8df520a",
     "title": "Makerspace - Reserve",
     "start": "2027-01-29T14:30:00-07:00",
@@ -7368,6 +6929,30 @@
         "name": "cu-presents",
         "url": "https://calendar.colorado.edu/event/cu-boulder-philharmonia-orchestra-first-spring-2027-concert",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "f8229aed5039",
+    "title": "St. Vrain Greenway Morning Nature Walk",
+    "start": "2027-02-02T09:00:00-07:00",
+    "end": "2027-02-02T11:00:00-07:00",
+    "allDay": false,
+    "venue": "St. Vrain Greenway trailhead",
+    "venueKey": "st-vrain-greenway-trailhead",
+    "city": "Longmont",
+    "category": "outdoors-recreation",
+    "tags": [
+      "hike"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/longmont-walks/events/317381924/",
+    "description": "TYPE: Weekly walk | PACE: Moderate | TERRAIN: Paved and gravel trail | DISTANCE: Approximately 4 miles | 9:00 am start time beginning September 15th! Rise and shine with our St. Vrain Greenway nature walk! Join us for a fun and beautiful community walk along the St. Vrain Greenway Trail to the Sa...",
+    "sources": [
+      {
+        "name": "meetup-longmont-walks",
+        "url": "https://www.meetup.com/longmont-walks/events/317381924/",
+        "fetchedAt": "2027-01-02T07:00:30Z"
       }
     ]
   },
@@ -11386,7 +10971,7 @@
     "id": "2701ea4b9d45",
     "title": "Just Between Friends Huge Kids Sale",
     "start": "2027-02-20T09:00:00-07:00",
-    "end": "2027-02-20T14:00:00-07:00",
+    "end": "2027-02-20T19:00:00-07:00",
     "allDay": false,
     "venue": "Exhibit Building",
     "venueKey": "exhibit-building",
@@ -11396,11 +10981,11 @@
       "kids"
     ],
     "size": "S",
-    "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-36/",
+    "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
     "sources": [
       {
         "name": "boulder-county",
-        "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-36/",
+        "url": "https://bouldercounty.gov/event/just-between-friends-huge-kids-sale-35/",
         "fetchedAt": "2026-12-03T07:22:40Z"
       }
     ]
@@ -13625,7 +13210,7 @@
     ],
     "size": "M",
     "url": "https://calendar.colorado.edu/event/cu-soundworks-songwriters-concert-spring-2027",
-    "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Intro to Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
+    "description": "Join us for an evening of new original songs written and performed by students in the College of Music's Songwriting Program as well as students from the Basics of Songwriting class taught by Teaching Professor of Composition Mike Barnett. For complete information visit cupresents.org",
     "sources": [
       {
         "name": "cu-boulder-events",
@@ -24472,6 +24057,78 @@
         "name": "dairy-arts-center",
         "url": "https://thedairy.org/event/cinema-youth-advisory-board-movie-monday/2027-06-07/",
         "fetchedAt": "2026-11-13T18:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "fcdef4939dfe",
+    "title": "Baby Storytime",
+    "start": "2027-06-08T10:30:00-06:00",
+    "end": "2027-06-08T11:00:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
+    "description": "Babies birth-24 months and caregivers - share songs, rhymes, books and bounces. Please check the Storytime sign in the Lobby for the most updated location information and visit the Storytimes web page: https://lafayetteco.gov/Storytimes.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/BookBabiesJunJuly2027",
+        "fetchedAt": "2027-01-02T07:00:30Z"
+      }
+    ]
+  },
+  {
+    "id": "b81c25d11468",
+    "title": "Makerspace - Drop In",
+    "start": "2027-06-08T14:30:00-06:00",
+    "end": "2027-06-08T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+    "description": "Makerspace drop in is open to all ages; children in grades 5 and below must be under the direct supervision of a person over the age of 17 years old. Learn about the equipment we have, programs we offer, and tools available for making designs. Please note that hours can change due to staffing or...",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/calendar/main/MakerDropInTuesJun-Aug2027",
+        "fetchedAt": "2027-01-02T07:00:30Z"
+      }
+    ]
+  },
+  {
+    "id": "fbb5df4031f2",
+    "title": "Friends of the Library Meeting",
+    "start": "2027-06-08T17:00:00-06:00",
+    "end": "2027-06-08T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Lafayette Public Library",
+    "venueKey": "lafayette-public-library",
+    "city": "Lafayette",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://lafayettepubliclibrary.libcal.com/event/17304171",
+    "description": "Monthly meetings of the Friends of the Lafayette Library Foundation are open to the public. For more information on the Friends, or how to become a member, visit the Friends home page.",
+    "sources": [
+      {
+        "name": "lafayette-public-library",
+        "url": "https://lafayettepubliclibrary.libcal.com/event/17304171",
+        "fetchedAt": "2027-01-02T07:00:30Z"
       }
     ]
   },
